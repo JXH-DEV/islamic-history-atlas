@@ -1,4 +1,4 @@
-// Heavy caliphate data (over 2 MB raw, about 100 kB compressed). Import this
+// Heavy caliphate data (over 2 MB raw, about 220 kB compressed). Import this
 // module lazily so the prophets view starts without it; see useLazy in App.jsx.
 import caliphRows from './caliphs.json'
 import phaseRows from './phases.json'

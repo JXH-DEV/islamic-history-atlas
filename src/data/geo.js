@@ -35,7 +35,7 @@ export const PLACES = [
 
 export const STACK_ZOOM = 5.8
 
-export const OFFSETS = {
+const OFFSETS = {
   8: [0, 0],
   25: [0.06, 0.04],
   17: [0, 0],

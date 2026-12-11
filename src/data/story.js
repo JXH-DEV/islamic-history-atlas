@@ -13,7 +13,7 @@ export function eventBounds([lng, lat]) {
 
 // Events close to the chosen year on the History map. The open event always
 // stays, so a click never makes its own dot vanish when the year moves.
-export const EVENT_WINDOW = 12
+const EVENT_WINDOW = 12
 
 export function eventsNear(events, year, keepId = null, window = EVENT_WINDOW) {
   return events.filter((item) => item.id === keepId || Math.abs(item.year - year) <= window)

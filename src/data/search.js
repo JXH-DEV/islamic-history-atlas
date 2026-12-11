@@ -49,7 +49,7 @@ const ALIASES = {
 const FIELDS = ['name', 'nation', 'region', 'title', 'modern']
 const LANGS = ['en', 'sq', 'ar', 'tr']
 
-export function prophetHaystack(prophet) {
+function prophetHaystack(prophet) {
   const parts = []
   for (const field of FIELDS) {
     for (const lang of LANGS) parts.push(prophet[field]?.[lang])

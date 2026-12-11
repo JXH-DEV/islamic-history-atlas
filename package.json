@@ -29,7 +29,7 @@
     "vite": "^8.4.0",
     "vite-plugin-singlefile": "^2.3.4"
   },
-  "description": "Interactive map of the 25 prophets named in the Quran, with a geography quiz and a timeline of the caliphates.",
+  "description": "Interactive atlas of Islamic history: the 25 prophets named in the Quran, the caliphates and Seljuk and Ottoman states from 632 to 1924, guided story chapters and quizzes.",
   "engines": {
     "node": ">=20.19"
   }

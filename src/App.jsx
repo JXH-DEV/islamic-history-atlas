@@ -35,8 +35,8 @@ function reducedMotion() {
   return window.matchMedia('(prefers-reduced-motion: reduce)').matches
 }
 
-// The history data is about 400 kB and the story a little more, so each loads
-// only when a view that needs it opens.
+// The history data (over 2 MB of border frames) and the story text each load
+// only when a view that needs them opens.
 function useLazy(load, enabled) {
   const [state, setState] = useState({ data: null, failed: false })
   const [attempt, setAttempt] = useState(0)
@@ -63,7 +63,7 @@ const SEEN_KEY = 'pm-seen'
 const STORY_KEY = 'pm-story'
 
 // Where to open: an explicit link wins; first-time visitors get the story and
-// everyone else the prophets map, as before.
+// everyone else the prophets map.
 function startMode() {
   const asked = readParam('mode')
   if (MODES.includes(asked)) return asked

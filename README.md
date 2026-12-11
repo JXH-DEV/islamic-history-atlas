@@ -30,7 +30,7 @@ Arabic (right-to-left) and Turkish.
   borders and a card for every caliph, plus the Great Seljuks (1040–1157), the
   Seljuks of Rum (1077–1308) and the Ottoman state before the caliphate
   (1299–1516) beside them. Sultans and beys are labelled as such, never as
-  caliphs. It loads on demand (about 400 kB).
+  caliphs. It loads on demand (about 2.4 MB, 220 kB compressed).
 - Shareable links: `?p=14` opens Musa, `?mode=caliphs&y=900` opens the year 900,
   `lang=ar|sq|tr|en` sets the language.
 
