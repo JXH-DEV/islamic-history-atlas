@@ -1,0 +1,1055 @@
+[
+  {
+    "id": "hijra",
+    "year": 622,
+    "type": "founding",
+    "coords": [
+      39.611,
+      24.467
+    ],
+    "name": {
+      "en": "The Hijrah to Madinah",
+      "tr": "Medine’ye Hicret",
+      "ar": "الهجرة إلى المدينة",
+      "sq": "Hixhreti në Medinë"
+    },
+    "note": {
+      "en": "The Prophet and the Makkan believers migrate to Madinah; the Islamic calendar counts its years from here.",
+      "tr": "Peygamber ve Mekkeli müminler Medine’ye göç eder; hicrî takvim yıllarını buradan sayar.",
+      "ar": "هاجر النبي والمؤمنون من مكة إلى المدينة، ومنها يبدأ التقويم الهجري.",
+      "sq": "Pejgamberi dhe besimtarët e Mekës shpërngulen në Medinë; kalendari hixhri i numëron vitet që nga kjo ngjarje."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hicret"
+      }
+    ]
+  },
+  {
+    "id": "badr",
+    "year": 624,
+    "type": "battle",
+    "coords": [
+      38.78,
+      23.73
+    ],
+    "name": {
+      "en": "Battle of Badr",
+      "tr": "Bedir Gazvesi",
+      "ar": "غزوة بدر",
+      "sq": "Beteja e Bedrit"
+    },
+    "note": {
+      "en": "The first major battle between the Muslims of Madinah and the Quraysh, won by the Muslims.",
+      "tr": "Medine Müslümanları ile Kureyş arasındaki ilk büyük savaş; Müslümanlar kazanır.",
+      "ar": "أول معركة كبرى بين مسلمي المدينة وقريش، وانتصر فيها المسلمون.",
+      "sq": "Beteja e parë e madhe mes muslimanëve të Medinës dhe kurejshëve, e fituar nga muslimanët."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Bedir Gazvesi"
+      }
+    ]
+  },
+  {
+    "id": "makkah-conquest",
+    "year": 630,
+    "type": "conquest",
+    "coords": [
+      39.826,
+      21.423
+    ],
+    "name": {
+      "en": "Conquest of Makkah",
+      "tr": "Mekke’nin Fethi",
+      "ar": "فتح مكة",
+      "sq": "Çlirimi i Mekës"
+    },
+    "note": {
+      "en": "Makkah opens to the Prophet almost without fighting, and the Kaaba is cleared of idols.",
+      "tr": "Mekke neredeyse savaşsız Peygamber’e açılır ve Kâbe putlardan temizlenir.",
+      "ar": "فُتحت مكة للنبي دون قتال يُذكر، وطُهّرت الكعبة من الأصنام.",
+      "sq": "Meka i hapet Pejgamberit pothuajse pa luftë dhe Qabja pastrohet nga idhujt."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Mekke"
+      }
+    ]
+  },
+  {
+    "id": "yarmouk",
+    "year": 636,
+    "type": "battle",
+    "coords": [
+      35.95,
+      32.8
+    ],
+    "name": {
+      "en": "Battle of Yarmouk",
+      "tr": "Yermük Savaşı",
+      "ar": "معركة اليرموك",
+      "sq": "Beteja e Jermukut"
+    },
+    "note": {
+      "en": "The Byzantine army is defeated, opening Syria to the Muslims.",
+      "tr": "Bizans ordusu yenilir ve Suriye Müslümanlara açılır.",
+      "ar": "هُزم الجيش البيزنطي وانفتحت الشام أمام المسلمين.",
+      "sq": "Ushtria bizantine mundet dhe Siria u hapet muslimanëve."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Yermük Savaşı"
+      }
+    ]
+  },
+  {
+    "id": "qadisiyya",
+    "year": 636,
+    "type": "battle",
+    "coords": [
+      44.42,
+      31.85
+    ],
+    "name": {
+      "en": "Battle of al-Qadisiyyah",
+      "tr": "Kadisiye Savaşı",
+      "ar": "معركة القادسية",
+      "sq": "Beteja e Kadisijes"
+    },
+    "note": {
+      "en": "A decisive defeat of the Sasanian Persian army that opens Iraq.",
+      "tr": "Sâsânî ordusunun ağır yenilgisi; Irak’ın yolunu açar.",
+      "ar": "هزيمة حاسمة للجيش الساساني فتحت العراق.",
+      "sq": "Një disfatë vendimtare e ushtrisë sasanide që hap Irakun."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Kadisiye Savaşı"
+      }
+    ]
+  },
+  {
+    "id": "jerusalem-637",
+    "year": 637,
+    "type": "conquest",
+    "coords": [
+      35.235,
+      31.778
+    ],
+    "name": {
+      "en": "Jerusalem surrenders to Umar",
+      "tr": "Kudüs’ün Hz. Ömer’e Teslimi",
+      "ar": "تسليم القدس لعمر",
+      "sq": "Kudusi i dorëzohet Omerit"
+    },
+    "note": {
+      "en": "The city surrenders by treaty, and the caliph Umar comes in person to receive it.",
+      "tr": "Şehir antlaşmayla teslim olur; Halife Ömer onu bizzat teslim almaya gelir.",
+      "ar": "سلّمت المدينة صلحاً، وجاء الخليفة عمر بنفسه لتسلّمها.",
+      "sq": "Qyteti dorëzohet me marrëveshje dhe halifi Omer vjen vetë për ta pranuar."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Kudüs"
+      }
+    ]
+  },
+  {
+    "id": "nahavand",
+    "year": 642,
+    "type": "battle",
+    "coords": [
+      48.37,
+      34.19
+    ],
+    "name": {
+      "en": "Battle of Nahavand",
+      "tr": "Nihâvend Savaşı",
+      "ar": "معركة نهاوند",
+      "sq": "Beteja e Nehavendit"
+    },
+    "note": {
+      "en": "The last great Sasanian army is defeated; Arabs call it the victory of victories.",
+      "tr": "Son büyük Sâsânî ordusu yenilir; Araplar ona fetihlerin fethi der.",
+      "ar": "هُزم آخر جيش ساساني كبير، وسمّاها العرب فتح الفتوح.",
+      "sq": "Ushtria e fundit e madhe sasanide mundet; arabët e quajnë fitorja e fitoreve."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Nihâvend"
+      }
+    ]
+  },
+  {
+    "id": "karbala",
+    "year": 680,
+    "type": "battle",
+    "coords": [
+      44.03,
+      32.62
+    ],
+    "name": {
+      "en": "Karbala",
+      "tr": "Kerbelâ",
+      "ar": "كربلاء",
+      "sq": "Qerbelaja"
+    },
+    "note": {
+      "en": "Husayn ibn Ali, the Prophet’s grandson, is killed with his small company by Umayyad forces.",
+      "tr": "Peygamber’in torunu Hüseyin bin Ali, küçük topluluğuyla birlikte Emevî kuvvetlerince şehit edilir.",
+      "ar": "استُشهد الحسين بن علي، سبط النبي، مع أصحابه القليلين على يد الجيش الأموي.",
+      "sq": "Husejn ibn Aliu, nipi i Pejgamberit, vritet bashkë me grupin e tij të vogël nga forcat emevite."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Kerbelâ"
+      }
+    ]
+  },
+  {
+    "id": "dome-of-the-rock",
+    "year": 691,
+    "type": "founding",
+    "coords": [
+      35.2353,
+      31.778
+    ],
+    "name": {
+      "en": "Dome of the Rock completed",
+      "tr": "Kubbetüssahra Tamamlanır",
+      "ar": "اكتمال قبة الصخرة",
+      "sq": "Përfundon Kubeja e Shkëmbit"
+    },
+    "note": {
+      "en": "Abd al-Malik completes the Dome of the Rock in Jerusalem, the oldest surviving major Islamic monument.",
+      "tr": "Abdülmelik, Kudüs’te ayakta kalan en eski büyük İslâm eseri olan Kubbetüssahra’yı tamamlar.",
+      "ar": "أتمّ عبد الملك قبة الصخرة في القدس، وهي أقدم أثر إسلامي كبير قائم.",
+      "sq": "Abdulmeliku përfundon Kubenë e Shkëmbit në Kudus, monumenti më i vjetër i madh islam që ka mbijetuar."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Kubbetüssahra"
+      }
+    ]
+  },
+  {
+    "id": "guadalete",
+    "year": 711,
+    "type": "conquest",
+    "coords": [
+      -5.9,
+      36.6
+    ],
+    "name": {
+      "en": "Crossing into Iberia",
+      "tr": "Endülüs’e Geçiş",
+      "ar": "العبور إلى الأندلس",
+      "sq": "Kalimi në Iberi"
+    },
+    "note": {
+      "en": "Tariq ibn Ziyad crosses the strait and defeats the Visigothic king; most of Iberia follows within a few years.",
+      "tr": "Tarık bin Ziyad boğazı geçip Vizigot kralını yener; birkaç yıl içinde İber Yarımadası’nın çoğu alınır.",
+      "ar": "عبر طارق بن زياد المضيق وهزم ملك القوط الغربيين، وفُتح معظم الأندلس في سنوات قليلة.",
+      "sq": "Tarik ibn Zijadi kalon ngushticën dhe mund mbretin vizigot; shumica e Iberisë pason brenda pak vitesh."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Târık b. Ziyâd"
+      }
+    ]
+  },
+  {
+    "id": "tours",
+    "year": 732,
+    "type": "battle",
+    "coords": [
+      0.4,
+      46.7
+    ],
+    "name": {
+      "en": "Battle of Tours (Poitiers)",
+      "tr": "Puvatye Savaşı",
+      "ar": "معركة بلاط الشهداء",
+      "sq": "Beteja e Turit (Puatjesë)"
+    },
+    "note": {
+      "en": "A raid from al-Andalus is turned back by Charles Martel in central France.",
+      "tr": "Endülüs’ten gelen bir akın, Orta Fransa’da Charles Martel tarafından durdurulur.",
+      "ar": "رُدّت حملة من الأندلس على يد شارل مارتل في وسط فرنسا.",
+      "sq": "Një sulm nga Andaluzia zmbrapset nga Karl Marteli në Francën qendrore."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Puvatye Savaşı"
+      }
+    ]
+  },
+  {
+    "id": "talas",
+    "year": 751,
+    "type": "battle",
+    "coords": [
+      71.3,
+      42.5
+    ],
+    "name": {
+      "en": "Battle of Talas",
+      "tr": "Talas Savaşı",
+      "ar": "معركة طلاس",
+      "sq": "Beteja e Talasit"
+    },
+    "note": {
+      "en": "An Abbasid army defeats the Tang Chinese in Central Asia, bringing the region under Muslim influence.",
+      "tr": "Abbâsî ordusu Orta Asya’da Tang Çinlilerini yener; bölge Müslüman etkisine girer.",
+      "ar": "هزم جيش عباسي الصينيين من أسرة تانغ في آسيا الوسطى، فدخلت المنطقة في نفوذ المسلمين.",
+      "sq": "Një ushtri abaside mund kinezët Tang në Azinë Qendrore dhe rajoni bie nën ndikimin musliman."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Talas Savaşı"
+      }
+    ]
+  },
+  {
+    "id": "baghdad-founded",
+    "year": 762,
+    "type": "founding",
+    "coords": [
+      44.3661,
+      33.3152
+    ],
+    "name": {
+      "en": "Baghdad founded",
+      "tr": "Bağdat’ın Kuruluşu",
+      "ar": "تأسيس بغداد",
+      "sq": "Themelimi i Bagdadit"
+    },
+    "note": {
+      "en": "Al-Mansur founds the round city of Baghdad as the Abbasid capital.",
+      "tr": "Mansur, Abbâsî başkenti olarak yuvarlak şehir Bağdat’ı kurar.",
+      "ar": "أسس المنصور مدينة بغداد المدوّرة عاصمةً للعباسيين.",
+      "sq": "Mensuri themelon qytetin e rrumbullakët të Bagdadit si kryeqytet abasit."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Bağdat"
+      }
+    ]
+  },
+  {
+    "id": "cordoba-caliphate",
+    "year": 929,
+    "type": "founding",
+    "coords": [
+      -4.78,
+      37.88
+    ],
+    "name": {
+      "en": "Caliphate of Córdoba proclaimed",
+      "tr": "Kurtuba Hilafetinin İlanı",
+      "ar": "إعلان خلافة قرطبة",
+      "sq": "Shpallja e hilafetit të Kordovës"
+    },
+    "note": {
+      "en": "Abd al-Rahman III takes the title of caliph in al-Andalus.",
+      "tr": "III. Abdurrahman Endülüs’te halife unvanını alır.",
+      "ar": "اتخذ عبد الرحمن الثالث لقب الخليفة في الأندلس.",
+      "sq": "Abdurrahmani III merr titullin e halifit në Andaluzi."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Kurtuba"
+      }
+    ]
+  },
+  {
+    "id": "cairo-founded",
+    "year": 969,
+    "type": "founding",
+    "coords": [
+      31.2622,
+      30.0459
+    ],
+    "name": {
+      "en": "Cairo founded",
+      "tr": "Kahire’nin Kuruluşu",
+      "ar": "تأسيس القاهرة",
+      "sq": "Themelimi i Kajros"
+    },
+    "note": {
+      "en": "The Fatimid general Jawhar conquers Egypt and founds Cairo.",
+      "tr": "Fâtımî kumandanı Cevher Mısır’ı fethedip Kahire’yi kurar.",
+      "ar": "فتح القائد الفاطمي جوهر مصر وأسّس القاهرة.",
+      "sq": "Gjenerali fatimit Xhevheri pushton Egjiptin dhe themelon Kajron."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Kahire"
+      }
+    ]
+  },
+  {
+    "id": "dandanaqan",
+    "year": 1040,
+    "type": "battle",
+    "coords": [
+      61.9,
+      37.4
+    ],
+    "name": {
+      "en": "Battle of Dandanaqan",
+      "tr": "Dandanakan Savaşı",
+      "ar": "معركة دندانقان",
+      "sq": "Beteja e Dandanakanit"
+    },
+    "note": {
+      "en": "The Seljuks defeat the Ghaznavids near Merv and found the Great Seljuk state.",
+      "tr": "Selçuklular Merv yakınında Gazneliler’i yener ve Büyük Selçuklu Devleti kurulur.",
+      "ar": "هزم السلاجقة الغزنويين قرب مرو وأسّسوا دولة السلاجقة الكبرى.",
+      "sq": "Selxhukët mundin gaznevidët pranë Mervit dhe themelojnë shtetin e Selxhukëve të Mëdhenj."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Dandanakan Savaşı"
+      }
+    ]
+  },
+  {
+    "id": "tughril-baghdad",
+    "year": 1055,
+    "type": "conquest",
+    "coords": [
+      44.3661,
+      33.3152
+    ],
+    "name": {
+      "en": "Tughril Beg enters Baghdad",
+      "tr": "Tuğrul Bey Bağdat’a Girer",
+      "ar": "دخول طغرل بك بغداد",
+      "sq": "Tugrul Beu hyn në Bagdad"
+    },
+    "note": {
+      "en": "The Seljuk sultan replaces the Buyids as protector of the Abbasid caliph.",
+      "tr": "Selçuklu sultanı, Abbâsî halifesinin koruyucusu olarak Büveyhîler’in yerini alır.",
+      "ar": "حلّ السلطان السلجوقي محل البويهيين حامياً للخليفة العباسي.",
+      "sq": "Sulltani selxhuk zë vendin e Buidëve si mbrojtës i halifit abasit."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Tuğrul Bey"
+      }
+    ]
+  },
+  {
+    "id": "manzikert",
+    "year": 1071,
+    "type": "battle",
+    "coords": [
+      42.54,
+      39.14
+    ],
+    "name": {
+      "en": "Battle of Manzikert",
+      "tr": "Malazgirt Savaşı",
+      "ar": "معركة ملاذكرد",
+      "sq": "Beteja e Mancikertit"
+    },
+    "note": {
+      "en": "Sultan Alp Arslan defeats and captures the Byzantine emperor, opening Anatolia to Turkish settlement.",
+      "tr": "Sultan Alparslan Bizans imparatorunu yenip esir alır; Anadolu Türk yurdu olmaya açılır.",
+      "ar": "هزم السلطان ألب أرسلان الإمبراطور البيزنطي وأسره، فانفتحت الأناضول للاستيطان التركي.",
+      "sq": "Sulltan Alp Arslani mund dhe zë rob perandorin bizantin, duke ia hapur Anadollin vendosjes turke."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Malazgirt Savaşı"
+      }
+    ]
+  },
+  {
+    "id": "crusade-jerusalem",
+    "year": 1099,
+    "type": "conquest",
+    "coords": [
+      35.235,
+      31.778
+    ],
+    "name": {
+      "en": "Crusaders take Jerusalem",
+      "tr": "Haçlıların Kudüs’ü Alması",
+      "ar": "سقوط القدس بيد الصليبيين",
+      "sq": "Kryqtarët marrin Kudusin"
+    },
+    "note": {
+      "en": "The First Crusade captures Jerusalem and massacres much of its population.",
+      "tr": "Birinci Haçlı Seferi Kudüs’ü alır ve halkın büyük kısmını katleder.",
+      "ar": "استولت الحملة الصليبية الأولى على القدس وقتلت كثيراً من أهلها.",
+      "sq": "Kryqëzata e Parë merr Kudusin dhe masakron një pjesë të madhe të banorëve."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Haçlılar"
+      }
+    ]
+  },
+  {
+    "id": "hattin",
+    "year": 1187,
+    "type": "battle",
+    "coords": [
+      35.45,
+      32.8
+    ],
+    "name": {
+      "en": "Battle of Hattin",
+      "tr": "Hıttîn Savaşı",
+      "ar": "معركة حطين",
+      "sq": "Beteja e Hitinit"
+    },
+    "note": {
+      "en": "Saladin destroys the Crusader army and retakes Jerusalem the same year.",
+      "tr": "Selâhaddîn Haçlı ordusunu yok eder ve aynı yıl Kudüs’ü geri alır.",
+      "ar": "سحق صلاح الدين الجيش الصليبي واستعاد القدس في السنة نفسها.",
+      "sq": "Saladini shkatërron ushtrinë e kryqtarëve dhe e rimerr Kudusin po atë vit."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hıttîn Savaşı"
+      }
+    ]
+  },
+  {
+    "id": "kosedag",
+    "year": 1243,
+    "type": "battle",
+    "coords": [
+      38.4,
+      40.2
+    ],
+    "name": {
+      "en": "Battle of Köse Dağ",
+      "tr": "Kösedağ Savaşı",
+      "ar": "معركة كوسه داغ",
+      "sq": "Beteja e Kose Dagut"
+    },
+    "note": {
+      "en": "The Mongols defeat the Seljuks of Rum, who become Mongol vassals.",
+      "tr": "Moğollar Türkiye Selçukluları’nı yener; Selçuklular Moğol tâbiiyetine girer.",
+      "ar": "هزم المغول سلاجقة الروم فصاروا تابعين للمغول.",
+      "sq": "Mongolët mundin Selxhukët e Rumit, të cilët bëhen vasalë të mongolëve."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Kösedağ Savaşı"
+      }
+    ]
+  },
+  {
+    "id": "baghdad-falls",
+    "year": 1258,
+    "type": "fall",
+    "coords": [
+      44.3661,
+      33.3152
+    ],
+    "name": {
+      "en": "Fall of Baghdad",
+      "tr": "Bağdat’ın Düşüşü",
+      "ar": "سقوط بغداد",
+      "sq": "Rënia e Bagdadit"
+    },
+    "note": {
+      "en": "The Mongols under Hülegü sack Baghdad and kill the caliph al-Musta’sim.",
+      "tr": "Hülâgû komutasındaki Moğollar Bağdat’ı yağmalar ve Halife Müsta’sım’ı öldürür.",
+      "ar": "اجتاح المغول بقيادة هولاكو بغداد وقتلوا الخليفة المستعصم.",
+      "sq": "Mongolët nën Hulagun plaçkitin Bagdadin dhe vrasin halifin Mustasim."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Bağdat"
+      }
+    ]
+  },
+  {
+    "id": "ain-jalut",
+    "year": 1260,
+    "type": "battle",
+    "coords": [
+      35.35,
+      32.55
+    ],
+    "name": {
+      "en": "Battle of Ain Jalut",
+      "tr": "Aynicâlût Savaşı",
+      "ar": "معركة عين جالوت",
+      "sq": "Beteja e Ajn Xhalutit"
+    },
+    "note": {
+      "en": "The Mamluks of Egypt halt the Mongol advance in Palestine.",
+      "tr": "Mısır Memlükleri Filistin’de Moğol ilerleyişini durdurur.",
+      "ar": "أوقف مماليك مصر الزحف المغولي في فلسطين.",
+      "sq": "Mamlukët e Egjiptit ndalin përparimin mongol në Palestinë."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Aynicâlût Savaşı"
+      }
+    ]
+  },
+  {
+    "id": "ottoman-founding",
+    "year": 1299,
+    "type": "founding",
+    "coords": [
+      30.18,
+      40.02
+    ],
+    "name": {
+      "en": "The Ottoman beylik",
+      "tr": "Osmanlı Beyliğinin Kuruluşu",
+      "ar": "قيام الإمارة العثمانية",
+      "sq": "Bejlerbeu osman"
+    },
+    "note": {
+      "en": "Osman Gazi’s principality around Söğüt; 1299 is the traditional founding date, which historians treat as approximate.",
+      "tr": "Osman Gazi’nin Söğüt çevresindeki beyliği; 1299 geleneksel kuruluş tarihidir, tarihçiler bunu yaklaşık kabul eder.",
+      "ar": "إمارة عثمان غازي حول سوغوت؛ و1299 هو تاريخ التأسيس التقليدي، ويعدّه المؤرخون تقريبياً.",
+      "sq": "Principata e Osman Gaziut rreth Sogutit; 1299 është data tradicionale e themelimit, të cilën historianët e trajtojnë si të përafërt."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      }
+    ]
+  },
+  {
+    "id": "bursa",
+    "year": 1326,
+    "type": "conquest",
+    "coords": [
+      29.06,
+      40.18
+    ],
+    "name": {
+      "en": "Conquest of Bursa",
+      "tr": "Bursa’nın Fethi",
+      "ar": "فتح بورصة",
+      "sq": "Pushtimi i Bursës"
+    },
+    "note": {
+      "en": "Orhan Gazi takes Bursa, which becomes the first Ottoman capital.",
+      "tr": "Orhan Gazi Bursa’yı alır; şehir ilk Osmanlı başkenti olur.",
+      "ar": "فتح أورخان غازي بورصة فصارت أول عاصمة عثمانية.",
+      "sq": "Orhan Gaziu merr Bursën, e cila bëhet kryeqyteti i parë osman."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Bursa"
+      }
+    ]
+  },
+  {
+    "id": "kosovo",
+    "year": 1389,
+    "type": "battle",
+    "coords": [
+      21.09,
+      42.72
+    ],
+    "name": {
+      "en": "Battle of Kosovo",
+      "tr": "I. Kosova Savaşı",
+      "ar": "معركة كوسوفو",
+      "sq": "Beteja e Kosovës"
+    },
+    "note": {
+      "en": "Murad I defeats a Balkan coalition but is killed on the battlefield.",
+      "tr": "I. Murad bir Balkan ittifakını yener ancak savaş meydanında şehit edilir.",
+      "ar": "هزم مراد الأول تحالفاً بلقانياً لكنه قُتل في ساحة المعركة.",
+      "sq": "Murati I mund një koalicion ballkanik, por vritet në fushëbetejë."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Kosova Savaşları"
+      }
+    ]
+  },
+  {
+    "id": "ankara",
+    "year": 1402,
+    "type": "battle",
+    "coords": [
+      32.85,
+      39.93
+    ],
+    "name": {
+      "en": "Battle of Ankara",
+      "tr": "Ankara Savaşı",
+      "ar": "معركة أنقرة",
+      "sq": "Beteja e Ankarasë"
+    },
+    "note": {
+      "en": "Timur defeats and captures Bayezid I; the Ottoman state nearly collapses.",
+      "tr": "Timur, Yıldırım Bayezid’i yenip esir alır; Osmanlı Devleti çökmenin eşiğine gelir.",
+      "ar": "هزم تيمور بايزيد الأول وأسره، وكادت الدولة العثمانية تنهار.",
+      "sq": "Timuri mund dhe zë rob Bajazitin I; shteti osman pothuajse shembet."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Ankara Savaşı"
+      }
+    ]
+  },
+  {
+    "id": "istanbul-1453",
+    "year": 1453,
+    "type": "conquest",
+    "coords": [
+      28.98,
+      41.01
+    ],
+    "name": {
+      "en": "Conquest of Constantinople",
+      "tr": "İstanbul’un Fethi",
+      "ar": "فتح القسطنطينية",
+      "sq": "Pushtimi i Kostandinopojës"
+    },
+    "note": {
+      "en": "Mehmed II takes Constantinople, ending the Byzantine Empire; the city becomes the Ottoman capital.",
+      "tr": "II. Mehmed İstanbul’u fethederek Bizans’a son verir; şehir Osmanlı başkenti olur.",
+      "ar": "فتح محمد الثاني القسطنطينية فأنهى الإمبراطورية البيزنطية، وصارت المدينة عاصمة العثمانيين.",
+      "sq": "Mehmeti II merr Kostandinopojën dhe i jep fund Perandorisë Bizantine; qyteti bëhet kryeqytet osman."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "İstanbul"
+      }
+    ]
+  },
+  {
+    "id": "chaldiran",
+    "year": 1514,
+    "type": "battle",
+    "coords": [
+      44,
+      39.1
+    ],
+    "name": {
+      "en": "Battle of Chaldiran",
+      "tr": "Çaldıran Savaşı",
+      "ar": "معركة جالديران",
+      "sq": "Beteja e Çaldiranit"
+    },
+    "note": {
+      "en": "Selim I defeats Shah Ismail of Safavid Iran and takes eastern Anatolia.",
+      "tr": "Yavuz Sultan Selim Safevî Şahı İsmail’i yener ve Doğu Anadolu’yu alır.",
+      "ar": "هزم سليم الأول الشاه إسماعيل الصفوي وضمّ شرق الأناضول.",
+      "sq": "Selimi I mund shahun Ismail të Iranit safevid dhe merr Anadollin lindor."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Çaldıran Savaşı"
+      }
+    ]
+  },
+  {
+    "id": "marj-dabiq",
+    "year": 1516,
+    "type": "battle",
+    "coords": [
+      37.25,
+      36.53
+    ],
+    "name": {
+      "en": "Battle of Marj Dabiq",
+      "tr": "Mercidâbık Savaşı",
+      "ar": "معركة مرج دابق",
+      "sq": "Beteja e Merxh Dabikut"
+    },
+    "note": {
+      "en": "The Ottomans defeat the Mamluks north of Aleppo and take Syria.",
+      "tr": "Osmanlılar Halep’in kuzeyinde Memlükleri yener ve Suriye’yi alır.",
+      "ar": "هزم العثمانيون المماليك شمال حلب واستولوا على الشام.",
+      "sq": "Osmanët mundin mamlukët në veri të Alepit dhe marrin Sirinë."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Mercidâbık Savaşı"
+      }
+    ]
+  },
+  {
+    "id": "ridaniya",
+    "year": 1517,
+    "type": "battle",
+    "coords": [
+      31.28,
+      30.07
+    ],
+    "name": {
+      "en": "Battle of Ridaniya",
+      "tr": "Ridâniye Savaşı",
+      "ar": "معركة الريدانية",
+      "sq": "Beteja e Ridanijes"
+    },
+    "note": {
+      "en": "Selim I defeats the last Mamluk sultan outside Cairo; Egypt and the Hijaz pass to the Ottomans.",
+      "tr": "Yavuz Sultan Selim Kahire önlerinde son Memlük sultanını yener; Mısır ve Hicaz Osmanlılara geçer.",
+      "ar": "هزم سليم الأول آخر سلاطين المماليك عند القاهرة، فانتقلت مصر والحجاز إلى العثمانيين.",
+      "sq": "Selimi I mund sulltanin e fundit mamluk jashtë Kajros; Egjipti dhe Hixhazi kalojnë te osmanët."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Ridâniye Savaşı"
+      }
+    ]
+  },
+  {
+    "id": "mohacs",
+    "year": 1526,
+    "type": "battle",
+    "coords": [
+      18.68,
+      45.99
+    ],
+    "name": {
+      "en": "Battle of Mohács",
+      "tr": "Mohaç Meydan Savaşı",
+      "ar": "معركة موهاج",
+      "sq": "Beteja e Mohaçit"
+    },
+    "note": {
+      "en": "Süleyman I defeats the Kingdom of Hungary; its king dies in the retreat.",
+      "tr": "Kanuni Sultan Süleyman Macar Krallığı’nı yener; kral geri çekilirken ölür.",
+      "ar": "هزم سليمان القانوني مملكة المجر، ومات ملكها أثناء الانسحاب.",
+      "sq": "Sulejmani I mund Mbretërinë e Hungarisë; mbreti i saj vdes gjatë tërheqjes."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Mohaç Meydan Savaşı"
+      }
+    ]
+  },
+  {
+    "id": "vienna-1529",
+    "year": 1529,
+    "type": "battle",
+    "coords": [
+      16.37,
+      48.21
+    ],
+    "name": {
+      "en": "First siege of Vienna",
+      "tr": "I. Viyana Kuşatması",
+      "ar": "حصار فيينا الأول",
+      "sq": "Rrethimi i parë i Vjenës"
+    },
+    "note": {
+      "en": "Süleyman I besieges Vienna but withdraws before winter.",
+      "tr": "Kanuni Sultan Süleyman Viyana’yı kuşatır, ancak kış gelmeden çekilir.",
+      "ar": "حاصر سليمان القانوني فيينا ثم انسحب قبل الشتاء.",
+      "sq": "Sulejmani I rrethon Vjenën, por tërhiqet para dimrit."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Viyana Kuşatmaları"
+      }
+    ]
+  },
+  {
+    "id": "vienna-1683",
+    "year": 1683,
+    "type": "battle",
+    "coords": [
+      16.37,
+      48.21
+    ],
+    "name": {
+      "en": "Second siege of Vienna",
+      "tr": "II. Viyana Kuşatması",
+      "ar": "حصار فيينا الثاني",
+      "sq": "Rrethimi i dytë i Vjenës"
+    },
+    "note": {
+      "en": "The Ottoman army under Kara Mustafa Pasha is defeated, beginning a long retreat in Europe.",
+      "tr": "Merzifonlu Kara Mustafa Paşa komutasındaki Osmanlı ordusu yenilir; Avrupa’da uzun bir geri çekilme başlar.",
+      "ar": "هُزم الجيش العثماني بقيادة قره مصطفى باشا، وبدأ انحسار طويل في أوروبا.",
+      "sq": "Ushtria osmane nën Kara Mustafa Pashën mundet dhe nis një tërheqje e gjatë në Evropë."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Viyana Kuşatmaları"
+      }
+    ]
+  },
+  {
+    "id": "karlowitz",
+    "year": 1699,
+    "type": "treaty",
+    "coords": [
+      19.95,
+      45.2
+    ],
+    "name": {
+      "en": "Treaty of Karlowitz",
+      "tr": "Karlofça Antlaşması",
+      "ar": "معاهدة كارلوفجة",
+      "sq": "Traktati i Karlovicit"
+    },
+    "note": {
+      "en": "The Ottomans cede most of Hungary; the first great territorial loss in Europe.",
+      "tr": "Osmanlılar Macaristan’ın çoğunu bırakır; Avrupa’daki ilk büyük toprak kaybı.",
+      "ar": "تخلّى العثمانيون عن معظم المجر، وهي أول خسارة إقليمية كبرى في أوروبا.",
+      "sq": "Osmanët lëshojnë pjesën më të madhe të Hungarisë; humbja e parë e madhe tokësore në Evropë."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Karlofça Antlaşması"
+      }
+    ]
+  },
+  {
+    "id": "kucuk-kaynarca",
+    "year": 1774,
+    "type": "treaty",
+    "coords": [
+      27,
+      44
+    ],
+    "name": {
+      "en": "Treaty of Küçük Kaynarca",
+      "tr": "Küçük Kaynarca Antlaşması",
+      "ar": "معاهدة كوتشوك كاينارجا",
+      "sq": "Traktati i Kyçyk Kajnarxhës"
+    },
+    "note": {
+      "en": "After defeat by Russia the Crimea becomes independent; the sultan is recognised as caliph of the Crimean Muslims, the first international use of the Ottoman caliphal title.",
+      "tr": "Rusya’ya karşı yenilginin ardından Kırım bağımsız olur; padişah Kırım Müslümanlarının halifesi olarak tanınır, Osmanlı halifelik unvanının ilk uluslararası kullanımı.",
+      "ar": "بعد الهزيمة أمام روسيا استقلت القرم، واعتُرف بالسلطان خليفةً لمسلمي القرم، وهو أول استعمال دولي للقب الخلافة العثماني.",
+      "sq": "Pas disfatës nga Rusia, Krimea bëhet e pavarur; sulltani njihet si halife i muslimanëve të Krimesë, përdorimi i parë ndërkombëtar i titullit osman të hilafetit."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Küçük Kaynarca Antlaşması"
+      }
+    ]
+  },
+  {
+    "id": "tanzimat",
+    "year": 1839,
+    "type": "reform",
+    "coords": [
+      28.98,
+      41.01
+    ],
+    "name": {
+      "en": "Tanzimat edict",
+      "tr": "Tanzimat Fermanı",
+      "ar": "فرمان التنظيمات",
+      "sq": "Fermani i Tanzimatit"
+    },
+    "note": {
+      "en": "Abdülmecid I opens a period of legal and administrative reform.",
+      "tr": "Sultan Abdülmecid hukuki ve idari reform dönemini başlatır.",
+      "ar": "افتتح عبد المجيد الأول عهداً من الإصلاحات القانونية والإدارية.",
+      "sq": "Abdylmexhidi I hap një periudhë reformash ligjore dhe administrative."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Tanzimat"
+      }
+    ]
+  },
+  {
+    "id": "sultanate-abolished",
+    "year": 1922,
+    "type": "reform",
+    "coords": [
+      32.85,
+      39.93
+    ],
+    "name": {
+      "en": "Sultanate abolished",
+      "tr": "Saltanatın Kaldırılması",
+      "ar": "إلغاء السلطنة",
+      "sq": "Shfuqizimi i sulltanatit"
+    },
+    "note": {
+      "en": "The Grand National Assembly in Ankara abolishes the Ottoman sultanate on 1 November 1922.",
+      "tr": "Ankara’daki Türkiye Büyük Millet Meclisi 1 Kasım 1922’de saltanatı kaldırır.",
+      "ar": "ألغت الجمعية الوطنية الكبرى في أنقرة السلطنة العثمانية في 1 تشرين الثاني 1922.",
+      "sq": "Kuvendi i Madh Kombëtar në Ankara shfuqizon sulltanatin osman më 1 nëntor 1922."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Saltanat"
+      }
+    ]
+  },
+  {
+    "id": "caliphate-abolished",
+    "year": 1924,
+    "type": "reform",
+    "coords": [
+      32.86,
+      39.92
+    ],
+    "name": {
+      "en": "Caliphate abolished",
+      "tr": "Hilâfetin Kaldırılması",
+      "ar": "إلغاء الخلافة",
+      "sq": "Shfuqizimi i hilafetit"
+    },
+    "note": {
+      "en": "The Grand National Assembly abolishes the caliphate on 3 March 1924 and the last caliph leaves Istanbul.",
+      "tr": "Türkiye Büyük Millet Meclisi 3 Mart 1924’te hilâfeti kaldırır ve son halife İstanbul’dan ayrılır.",
+      "ar": "ألغت الجمعية الوطنية الكبرى الخلافة في 3 آذار 1924، وغادر آخر الخلفاء إسطنبول.",
+      "sq": "Kuvendi i Madh Kombëtar e shfuqizon hilafetin më 3 mars 1924 dhe halifi i fundit largohet nga Stambolli."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hilâfet"
+      }
+    ]
+  }
+]

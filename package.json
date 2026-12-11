@@ -1,0 +1,36 @@
+{
+  "name": "quran-prophets-map",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:single": "vite build --mode singlefile",
+    "preview": "vite preview",
+    "verify": "node scripts/verify-data.mjs",
+    "test": "node --test \"tests/*.test.mjs\"",
+    "check": "npm run verify && npm test && npm run build"
+  },
+  "dependencies": {
+    "@fontsource/alegreya": "^5.3.0",
+    "@fontsource/alegreya-sans": "^5.3.0",
+    "@fontsource/amiri": "^5.3.0",
+    "maplibre-gl": "^6.20.0",
+    "preact": "^11.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^9.0.0",
+    "@capacitor/cli": "^9.0.0",
+    "@capacitor/core": "^9.0.0",
+    "@preact/preset-vite": "^2.10.6",
+    "@tailwindcss/vite": "^4.3.5",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.0",
+    "vite-plugin-singlefile": "^2.3.4"
+  },
+  "description": "Interactive map of the 25 prophets named in the Quran, with a geography quiz and a timeline of the caliphates.",
+  "engines": {
+    "node": ">=20.19"
+  }
+}

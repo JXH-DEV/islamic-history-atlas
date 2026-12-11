@@ -1,0 +1,132 @@
+{
+  "id": "rashidun",
+  "order": 2,
+  "title": {
+    "en": "The Rightly-Guided Caliphs",
+    "tr": "Hulefâ-yi Râşidîn",
+    "ar": "الخلفاء الراشدون",
+    "sq": "Halifët e Udhëzuar"
+  },
+  "intro": {
+    "en": "From 632 to 661 four caliphs, and briefly a fifth, led the community from Madinah. Within a generation Syria, Iraq, Persia and Egypt came under its rule.",
+    "tr": "632’den 661’e kadar dört halife, kısa süreyle de beşincisi, toplumu Medine’den yönetti. Bir nesil içinde Suriye, Irak, İran ve Mısır bu yönetime girdi.",
+    "ar": "من سنة 632 إلى 661 قاد أربعة خلفاء، ثم خامس لفترة وجيزة، الأمة من المدينة. وفي جيل واحد دخلت الشام والعراق وفارس ومصر تحت حكمها.",
+    "sq": "Nga 632 deri më 661 katër halifë, e për pak kohë një i pestë, e udhëhoqën bashkësinë nga Medina. Brenda një brezi Siria, Iraku, Persia dhe Egjipti hynë nën sundimin e saj."
+  },
+  "steps": [
+    {
+      "id": "rashidun-1",
+      "year": 632,
+      "text": {
+        "en": "After the Prophet died in 632 the community chose Abu Bakr as its first caliph. In two years he put down the revolts known as the Ridda wars and kept Arabia together.",
+        "tr": "Peygamber 632’de vefat edince topluluk ilk halife olarak Ebubekir’i seçti. İki yıl içinde Ridde savaşları denen isyanları bastırdı ve Arabistan’ı bir arada tuttu.",
+        "ar": "بعد وفاة النبي سنة 632 اختارت الجماعة أبا بكر خليفةً أول. وفي سنتين أخمد الثورات المعروفة بحروب الردة وحفظ وحدة جزيرة العرب.",
+        "sq": "Pasi vdiq Pejgamberi më 632, bashkësia zgjodhi Ebu Bekrin halif të parë. Për dy vjet ai shtypi kryengritjet e quajtura luftërat e Ridës dhe e mbajti Arabinë të bashkuar."
+      },
+      "caliph": "abu-bakr",
+      "realm": "rashidun",
+      "bounds": [
+        [
+          34,
+          12
+        ],
+        [
+          56,
+          32
+        ]
+      ]
+    },
+    {
+      "id": "rashidun-2",
+      "year": 636,
+      "text": {
+        "en": "At Yarmouk in 636 the Muslim army defeated the Byzantines under Caliph Umar, and Syria opened to the caliphate.",
+        "tr": "636’da Yermük’te Müslüman ordu, Halife Ömer döneminde Bizans’ı yendi ve Suriye hilâfete açıldı.",
+        "ar": "في اليرموك سنة 636 هزم الجيش المسلم البيزنطيين في عهد الخليفة عمر، وانفتحت الشام أمام الخلافة.",
+        "sq": "Në Jermuk më 636 ushtria myslimane mundi bizantinët nën halifin Omer dhe Siria iu hap hilafetit."
+      },
+      "event": "yarmouk",
+      "realm": "rashidun"
+    },
+    {
+      "id": "rashidun-3",
+      "year": 636,
+      "text": {
+        "en": "The same year at al-Qadisiyyah the Sasanian Persian army was beaten, and Iraq came under Muslim rule.",
+        "tr": "Aynı yıl Kadisiye’de Sâsânî ordusu yenildi ve Irak Müslüman yönetimine girdi.",
+        "ar": "وفي السنة نفسها هُزم الجيش الساساني في القادسية، ودخل العراق تحت حكم المسلمين.",
+        "sq": "Po atë vit, në Kadisije, ushtria sasanide persiane u mund dhe Iraku hyri nën sundimin musliman."
+      },
+      "event": "qadisiyya",
+      "realm": "rashidun"
+    },
+    {
+      "id": "rashidun-4",
+      "year": 637,
+      "text": {
+        "en": "Jerusalem surrendered by treaty in 637, and Umar came in person to receive the keys. The terms protected the city’s Christians and their churches.",
+        "tr": "Kudüs 637’de antlaşmayla teslim oldu ve Ömer anahtarları almak için bizzat geldi. Şartlar şehrin Hıristiyanlarını ve kiliselerini korudu.",
+        "ar": "سلّمت القدس صلحاً سنة 637، وجاء عمر بنفسه لتسلّم المفاتيح. وحمت الشروط نصارى المدينة وكنائسهم.",
+        "sq": "Kudusi u dorëzua me marrëveshje më 637 dhe Omeri erdhi vetë për të marrë çelësat. Kushtet mbrojtën të krishterët e qytetit dhe kishat e tyre."
+      },
+      "event": "jerusalem-637",
+      "realm": "rashidun"
+    },
+    {
+      "id": "rashidun-5",
+      "year": 642,
+      "text": {
+        "en": "At Nahavand in 642 the last great Sasanian army fell. The Persian empire collapsed within a few years.",
+        "tr": "642’de Nihâvend’de son büyük Sâsânî ordusu yenildi. İran imparatorluğu birkaç yıl içinde çöktü.",
+        "ar": "في نهاوند سنة 642 سقط آخر جيش ساساني كبير، وانهارت الإمبراطورية الفارسية في سنوات قليلة.",
+        "sq": "Në Nehavend më 642 ra ushtria e fundit e madhe sasanide. Perandoria persiane u shemb brenda disa vitesh."
+      },
+      "event": "nahavand",
+      "realm": "rashidun"
+    },
+    {
+      "id": "rashidun-6",
+      "year": 656,
+      "text": {
+        "en": "After Uthman was killed in 656, Ali became caliph in a time of civil strife, the first fitna. He moved the capital from Madinah to Kufa.",
+        "tr": "Osman 656’da öldürülünce Ali, iç çekişmelerin yaşandığı bir dönemde, ilk fitnede halife oldu. Başkenti Medine’den Kufe’ye taşıdı.",
+        "ar": "بعد مقتل عثمان سنة 656 صار علي خليفةً في زمن فتنة أهلية هي الفتنة الأولى، ونقل العاصمة من المدينة إلى الكوفة.",
+        "sq": "Pasi u vra Othmani më 656, Aliu u bë halif në një kohë përçarjesh civile, fitneja e parë. Ai e zhvendosi kryeqytetin nga Medina në Kufe."
+      },
+      "caliph": "ali",
+      "realm": "rashidun",
+      "bounds": [
+        [
+          30,
+          10
+        ],
+        [
+          52,
+          36
+        ]
+      ]
+    },
+    {
+      "id": "rashidun-7",
+      "year": 661,
+      "text": {
+        "en": "Ali was killed in 661. His son Hasan, the Prophet’s grandson, was recognised in Kufa but made peace with Muawiya within months, ending the first civil war.",
+        "tr": "Ali 661’de şehit edildi. Peygamber’in torunu oğlu Hasan Kufe’de biat gördü, fakat birkaç ay içinde Muaviye ile anlaşarak ilk iç savaşı bitirdi.",
+        "ar": "قُتل علي سنة 661. وبويع ابنه الحسن، سبط النبي، في الكوفة، لكنه صالح معاوية بعد أشهر، فانتهت الحرب الأهلية الأولى.",
+        "sq": "Aliu u vra më 661. Biri i tij Hasani, nipi i Pejgamberit, u njoh në Kufe, por brenda disa muajsh bëri paqe me Muavinë, duke i dhënë fund luftës së parë civile."
+      },
+      "caliph": "hasan",
+      "realm": "rashidun",
+      "bounds": [
+        [
+          30,
+          10
+        ],
+        [
+          52,
+          36
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+Borders on the History map (realm-frames.json) come from Cliopatria, a
+geospatial database of political entities by the Seshat Global History Databank.
+
+Licence: Creative Commons Attribution 4.0 International
+         https://creativecommons.org/licenses/by/4.0/
+Source:  https://github.com/Seshat-Global-History-Databank/cliopatria
+Paper:   https://doi.org/10.1038/s41597-025-04516-9
+
+Used: Rashidun Caliphate, Umayyad Caliphate, Abbasid Caliphate, Mamluk Sultanate,
+Ottoman Empire, Emirate and Caliphate of Cordoba, Fatimid Caliphate, Almohad
+Caliphate, Great Seljuk Empire and Sultanate of Rum, for the years in
+scripts/extract-cliopatria.mjs.
+
+Changes made: shapes cut to those years, simplified (about 2 km for small
+states, 4.5 km for very large ones), rounded to three decimals, and neighbouring
+years with an identical outline merged into one frame.
+
+The shapes are historical reconstructions. Frontiers before modern surveys were
+zones, not a measured line. Where the source draws no shape for a ruler (the
+Abbasid caliph under Buyid and Seljuk control, 970-1201; Rum after 1259; the
+Ottoman state before 1305; the caliph in Istanbul 1922-1924) this map marks the
+seat only.

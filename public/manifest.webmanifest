@@ -1,0 +1,17 @@
+{
+  "name": "Prophets of the Quran",
+  "short_name": "Prophets",
+  "description": "An interactive map of the prophets named in the Quran, and a story atlas of Islamic history from 632 to 1924.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#171b2b",
+  "theme_color": "#27449c",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

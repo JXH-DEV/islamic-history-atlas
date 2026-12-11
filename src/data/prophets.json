@@ -1,0 +1,2354 @@
+[
+  {
+    "id": 1,
+    "order": 1,
+    "rid": "arabia",
+    "coords": [
+      39.984,
+      21.355
+    ],
+    "poly": [
+      [
+        39.62,
+        21.12
+      ],
+      [
+        40.38,
+        21.08
+      ],
+      [
+        40.42,
+        21.68
+      ],
+      [
+        39.58,
+        21.72
+      ],
+      [
+        39.62,
+        21.12
+      ]
+    ],
+    "route": null,
+    "name": {
+      "en": "Adam",
+      "sq": "Ademi",
+      "ar": "آدم",
+      "tr": "Adem"
+    },
+    "title": {
+      "en": "Father of humankind",
+      "sq": "Babai i njerëzimit",
+      "ar": "أبو البشر",
+      "tr": "İnsanlığın babası"
+    },
+    "nation": {
+      "en": "Humankind",
+      "sq": "Njerëzimi",
+      "ar": "البشرية",
+      "tr": "İnsanlık"
+    },
+    "region": {
+      "en": "Arabian Peninsula",
+      "sq": "Gadishulli Arabik",
+      "ar": "شبه الجزيرة العربية",
+      "tr": "Arap Yarımadası"
+    },
+    "modern": {
+      "en": "Saudi Arabia (Arafat)",
+      "sq": "Arabia Saudite (Arafati)",
+      "ar": "المملكة العربية السعودية (عرفات)",
+      "tr": "Suudi Arabistan (Arafat)"
+    },
+    "bio": {
+      "en": "Adam is the first prophet and the father of humankind. The Quran teaches that Allah created him, taught him the names, and accepted his repentance after the first lapse. It names no city for him; Islamic tradition links him with Arafat and the earliest sanctuary in the Hijaz, which is why the marker stands there.",
+      "sq": "Ademi është profeti i parë dhe babai i njerëzimit. Kur'ani mëson se Allahu e krijoi, ia mësoi emrat dhe ia pranoi pendimin pas shkeljes së parë. Nuk i emërton qytet; tradita islame e lidh me Arafatin dhe me faltoren më të hershme në Hixhaz, prandaj shënuesi qëndron aty.",
+      "ar": "آدم أول النبيين وأبو البشر. يعلّم القرآن أن الله خلقه وعلّمه الأسماء وقبل توبته بعد الزلة الأولى. ولم يسمّ له مدينة؛ وترتبط به الرواية بعرفات وبأول بيت في الحجاز، ولذلك وُضع المؤشر هناك.",
+      "tr": "Adem ilk peygamber ve insanlığın babasıdır. Kur’an, Allah’ın onu yarattığını, adları öğrettiğini ve ilk sürçmeden sonra tövbesini kabul ettiğini bildirir. Şehir adı vermez; gelenek onu Arafat ve Hicaz’daki ilk haremle anar, işaret de bu yüzden oradadır."
+    },
+    "refs": [
+      {
+        "en": "Al-Baqarah 2:30-37",
+        "sq": "Sureja El-Bekare 2:30-37",
+        "ar": "البقرة ٢:٣٠-٣٧",
+        "tr": "Bakara 2:30-37"
+      }
+    ],
+    "place": "tradition",
+    "ayah": {
+      "ar": "وَعَلَّمَ آدَمَ الْأَسْمَاءَ كُلَّهَا",
+      "gloss": {
+        "en": "Allah taught Adam the names of all things.",
+        "sq": "Allahu ia mësoi Ademit emrat e të gjitha gjërave.",
+        "tr": "Allah Adem’e eşyanın bütün adlarını öğretti."
+      }
+    }
+  },
+  {
+    "id": 2,
+    "order": 2,
+    "rid": "mesopotamia",
+    "coords": [
+      44.421,
+      32.536
+    ],
+    "poly": [
+      [
+        43.85,
+        32.15
+      ],
+      [
+        45.05,
+        32.1
+      ],
+      [
+        45.15,
+        33.05
+      ],
+      [
+        43.9,
+        33.1
+      ],
+      [
+        43.85,
+        32.15
+      ]
+    ],
+    "route": null,
+    "name": {
+      "en": "Idris",
+      "sq": "Idrisi",
+      "ar": "إدريس",
+      "tr": "İdris"
+    },
+    "title": {
+      "en": "Raised to a high station",
+      "sq": "I ngrituri",
+      "ar": "المرفوع مكانا",
+      "tr": "Yüce bir makama yükselen"
+    },
+    "nation": {
+      "en": "His people",
+      "sq": "Populli i tij",
+      "ar": "قومه",
+      "tr": "Kavmi"
+    },
+    "region": {
+      "en": "Mesopotamia & Iraq",
+      "sq": "Mesopotamia dhe Iraku",
+      "ar": "بلاد الرافدين والعراق",
+      "tr": "Mezopotamya ve Irak"
+    },
+    "modern": {
+      "en": "Iraq (Babylon)",
+      "sq": "Iraku (Babilonia)",
+      "ar": "العراق (بابل)",
+      "tr": "Irak (Babil)"
+    },
+    "bio": {
+      "en": "Idris is named among the patient prophets, and the Quran says Allah raised him to a high station. No land is given for his mission. Later tradition often places him in ancient Babylon, so the marker follows that atlas custom rather than a Quranic boundary.",
+      "sq": "Idrisi përmendet ndër profetët e duruar, dhe Kur'ani thotë se Allahu e ngriti në një vend të lartë. Për misionin e tij nuk jepet ndonjë vend. Tradita e mëvonshme shpesh e vendos në Babiloninë e lashtë, ndaj shënuesi ndjek atë zakon atlasi, jo një kufi kuranor.",
+      "ar": "يُذكر إدريس في الصابرين، ويقول القرآن إن الله رفعه مكانا عليّا. ولم تُسمَّ أرض لبعثته. وتضعه الروايات المتأخرة كثيرا في بابل القديمة، فالمؤشر يتبع هذا العرف لا حدا ذكره القرآن.",
+      "tr": "İdris sabreden peygamberler arasında anılır; Kur’an, Allah’ın onu yüce bir makama yükselttiğini söyler. Tebliğinin yeri verilmez. Gelenek onu çoğu zaman eski Babil’e koyar; işaret bu atlas âdetine uyar, Kur’an’daki bir sınıra değil."
+    },
+    "refs": [
+      {
+        "en": "Maryam 19:56-57",
+        "sq": "Sureja Merjem 19:56-57",
+        "ar": "مريم ١٩:٥٦-٥٧",
+        "tr": "Meryem 19:56-57"
+      }
+    ],
+    "place": "tradition",
+    "ayah": {
+      "ar": "وَرَفَعْنَاهُ مَكَانًا عَلِيًّا",
+      "gloss": {
+        "en": "Allah raised him to a high station.",
+        "sq": "Allahu e ngriti në një vend të lartë.",
+        "tr": "Allah onu yüce bir makama yükseltti."
+      }
+    }
+  },
+  {
+    "id": 3,
+    "order": 3,
+    "rid": "mesopotamia",
+    "coords": [
+      42.45,
+      37.38
+    ],
+    "poly": [
+      [
+        41.85,
+        36.95
+      ],
+      [
+        43.15,
+        36.9
+      ],
+      [
+        43.25,
+        37.85
+      ],
+      [
+        41.75,
+        37.9
+      ],
+      [
+        41.85,
+        36.95
+      ]
+    ],
+    "route": null,
+    "name": {
+      "en": "Nuh",
+      "sq": "Nuhu",
+      "ar": "نوح",
+      "tr": "Nuh"
+    },
+    "title": {
+      "en": "Prophet of the flood",
+      "sq": "Profeti i përmbytjes",
+      "ar": "نبي الطوفان",
+      "tr": "Tufan peygamberi"
+    },
+    "nation": {
+      "en": "People of Nuh",
+      "sq": "Populli i Nuhut",
+      "ar": "قوم نوح",
+      "tr": "Nuh’un kavmi"
+    },
+    "region": {
+      "en": "Mesopotamia & Iraq",
+      "sq": "Mesopotamia dhe Iraku",
+      "ar": "بلاد الرافدين والعراق",
+      "tr": "Mezopotamya ve Irak"
+    },
+    "modern": {
+      "en": "Turkey, near the Iraqi border",
+      "sq": "Turqia, afër kufirit irakian",
+      "ar": "تركيا، قرب الحدود العراقية",
+      "tr": "Türkiye, Irak sınırı yakını"
+    },
+    "bio": {
+      "en": "Nuh called his people for centuries, built the ark by Allah's command, and was saved with the believers while the flood took those who denied him. The Quran says the ark came to rest on al-Judi. That mountain is traditionally identified near where Turkey, Syria, and Iraq meet, in the northern reach of the Mesopotamian story.",
+      "sq": "Nuhu e thirri popullin e tij për shekuj, e ndërtoi anijen me urdhrin e Allahut dhe u shpëtua me besimtarët, ndërsa përmbytja i mori mohuesit. Kur'ani thotë se anija u ndal mbi El-Xhudi. Ai mal njihet tradicionalisht afër takimit të Turqisë, Sirisë dhe Irakut, në skajin verior të tregimit mesopotamik.",
+      "ar": "دعا نوح قومه قرونا، وصنع الفلك بأمر الله، ونُجّي مع المؤمنين وأخذ الطوفان من كذّب. ويقول القرآن إن الفلك استوى على الجودي. ويُعرَف ذلك الجبل في التقليد قرب ملتقى تركيا وسوريا والعراق، في الطرف الشمالي لخبر بلاد الرافدين.",
+      "tr": "Nuh kavmini yüzyıllarca çağırdı, Allah’ın emriyle gemiyi yaptı ve inkâr edenleri tufan alırken inananlarla birlikte kurtuldu. Kur’an geminin Cudi’ye oturduğunu söyler. Dağ, geleneksel olarak Türkiye, Suriye ve Irak’ın birleştiği yerde, Mezopotamya anlatısının kuzeyindedir."
+    },
+    "refs": [
+      {
+        "en": "Hud 11:25-44",
+        "sq": "Sureja Hud 11:25-44",
+        "ar": "هود ١١:٢٥-٤٤",
+        "tr": "Hud 11:25-44"
+      }
+    ],
+    "place": "quran",
+    "ayah": {
+      "ar": "وَلَقَدْ أَرْسَلْنَا نُوحًا إِلَىٰ قَوْمِهِ",
+      "gloss": {
+        "en": "We sent Nuh to his people.",
+        "sq": "Ne e dërguam Nuhun te populli i tij.",
+        "tr": "Nuh’u kavmine gönderdik."
+      }
+    }
+  },
+  {
+    "id": 4,
+    "order": 4,
+    "rid": "arabia",
+    "coords": [
+      49.5,
+      17.3
+    ],
+    "poly": [
+      [
+        47.6,
+        16.1
+      ],
+      [
+        52.4,
+        15.9
+      ],
+      [
+        52.6,
+        18.6
+      ],
+      [
+        47.8,
+        18.8
+      ],
+      [
+        47.6,
+        16.1
+      ]
+    ],
+    "route": null,
+    "name": {
+      "en": "Hud",
+      "sq": "Hudi",
+      "ar": "هود",
+      "tr": "Hud"
+    },
+    "title": {
+      "en": "Prophet to 'Ad",
+      "sq": "Profeti i Adit",
+      "ar": "نبي عاد",
+      "tr": "Ad kavminin peygamberi"
+    },
+    "nation": {
+      "en": "People of 'Ad",
+      "sq": "Populli i Adit",
+      "ar": "قوم عاد",
+      "tr": "Ad kavmi"
+    },
+    "region": {
+      "en": "Arabian Peninsula",
+      "sq": "Gadishulli Arabik",
+      "ar": "شبه الجزيرة العربية",
+      "tr": "Arap Yarımadası"
+    },
+    "modern": {
+      "en": "Yemen and Oman (Al-Ahqaf)",
+      "sq": "Jemeni dhe Omani (El-Ahkaf)",
+      "ar": "اليمن وعُمان (الأحقاف)",
+      "tr": "Yemen ve Umman (Ahkaf)"
+    },
+    "bio": {
+      "en": "Hud was sent to 'Ad, a powerful people in Al-Ahqaf, the dune country the Quran names. He warned them against pride and corruption. They rejected him, and a furious wind destroyed them, while he and the believers were saved. Scholars are not certain where Al-Ahqaf lay; the marker follows the tradition that places it in the sands of southern Arabia, in Hadramawt and Mahra.",
+      "sq": "Hudi u dërgua te Adi, një popull i fuqishëm në El-Ahkaf, vendi i dunave që e emërton Kur'ani. Ai i paralajmëroi kundër mendjemadhësisë dhe prishjes. E përgënjeshtruan, dhe një erë e furishme i shkatërroi, ndërsa ai dhe besimtarët u shpëtuan. Dijetarët nuk e dinë me siguri ku ndodhej El-Ahkafi; shënuesi ndjek traditën që e vendos në rërat e Arabisë jugore, në Hadramaut dhe Mahra.",
+      "ar": "أُرسل هود إلى عاد، قوم ذوي قوة في الأحقاف، بلاد الرمال التي سمّاها القرآن. وأنذرهم الكبر والإفساد. فكذّبوه، وأهلكتهم ريح صرصر، ونُجّي هو والذين آمنوا. ولا يقطع العلماء بموضع الأحقاف؛ والمؤشر يتبع الرواية التي تضعها في رمال جنوب الجزيرة العربية، في حضرموت والمهرة.",
+      "tr": "Hud, Kur’an’ın Ahkaf diye andığı kumlukta güçlü bir kavim olan Ad’a gönderildi. Onları büyüklenmeye ve bozgunculuğa karşı uyardı. Onu yalanladılar; şiddetli bir rüzgâr onları helâk etti, Hud ve inananlar kurtuldu. Ahkaf’ın tam yeri kesin değildir; işaret, onu Güney Arabistan’ın kumluklarında, Hadramut ve Mehre’de gösteren geleneği izler."
+    },
+    "refs": [
+      {
+        "en": "Al-Ahqaf 46:21",
+        "sq": "Sureja El-Ahkaf 46:21",
+        "ar": "الأحقاف ٤٦:٢١",
+        "tr": "Ahkaf 46:21"
+      }
+    ],
+    "place": "quran",
+    "ayah": {
+      "ar": "وَاذْكُرْ أَخَا عَادٍ إِذْ أَنذَرَ قَوْمَهُ بِالْأَحْقَافِ",
+      "gloss": {
+        "en": "Remember the brother of Ad, who warned his people among the dunes.",
+        "sq": "Kujto vëllanë e Adit, që e paralajmëroi popullin e tij në dunat.",
+        "tr": "Kavmini kumullar arasında uyaran Ad’ın kardeşini an."
+      }
+    }
+  },
+  {
+    "id": 5,
+    "order": 5,
+    "rid": "arabia",
+    "coords": [
+      37.953,
+      26.791
+    ],
+    "poly": [
+      [
+        37.35,
+        26.35
+      ],
+      [
+        38.65,
+        26.3
+      ],
+      [
+        38.7,
+        27.3
+      ],
+      [
+        37.3,
+        27.35
+      ],
+      [
+        37.35,
+        26.35
+      ]
+    ],
+    "route": null,
+    "name": {
+      "en": "Salih",
+      "sq": "Salihu",
+      "ar": "صالح",
+      "tr": "Salih"
+    },
+    "title": {
+      "en": "Prophet to Thamud",
+      "sq": "Profeti i Themudit",
+      "ar": "نبي ثمود",
+      "tr": "Semud kavminin peygamberi"
+    },
+    "nation": {
+      "en": "People of Thamud",
+      "sq": "Populli i Themudit",
+      "ar": "قوم ثمود",
+      "tr": "Semud kavmi"
+    },
+    "region": {
+      "en": "Arabian Peninsula",
+      "sq": "Gadishulli Arabik",
+      "ar": "شبه الجزيرة العربية",
+      "tr": "Arap Yarımadası"
+    },
+    "modern": {
+      "en": "Saudi Arabia (Al-Hijr)",
+      "sq": "Arabia Saudite (El-Hixhr)",
+      "ar": "المملكة العربية السعودية (الحجر)",
+      "tr": "Suudi Arabistan (Hicr)"
+    },
+    "bio": {
+      "en": "Salih was sent to Thamud at Al-Hijr, the rock-cut settlements the Quran names. A she-camel was given as a sign, and they were forbidden to harm her. They killed her and were seized by a blast, while Salih and the believers were delivered. Tradition identifies Al-Hijr with Mada'in Salih (Hegra) in northwest Arabia.",
+      "sq": "Salihu u dërgua te Themudi në El-Hixhr, vendbanimet e gdhendura në shkëmb që i emërton Kur'ani. Një deve u dha si shenjë dhe iu ndalua ta lëndonin. E therën dhe i kapi një ushtimë, ndërsa Salihu dhe besimtarët u shpëtuan. Tradita e identifikon El-Hixhrin me Medain Salihun (Hegra) në Arabinë veriperëndimore.",
+      "ar": "أُرسل صالح إلى ثمود في الحجر، مساكن الصخر التي سمّاها القرآن. وجُعلت الناقة آية، ونُهوا أن يمسّوها بسوء. فعقروها وأخذتهم الصيحة، ونُجّي صالح والذين آمنوا. وتُعرّف الرواية الحِجر بمدائن صالح (الحِجر) في شمال غرب الجزيرة العربية.",
+      "tr": "Salih, Kur’an’ın adlandırdığı kayalara oyulmuş Hicr’de Semud’a gönderildi. Bir dişi deve ayet kılındı ve ona zarar vermeleri yasaklandı. Onu öldürdüler ve bir sayha ile yakalandılar; Salih ve inananlar kurtarıldı. Gelenek Hicr’i Kuzeybatı Arabistan’daki Medâin-i Salih (Hegra) ile özdeşleştirir."
+    },
+    "refs": [
+      {
+        "en": "Al-A'raf 7:73",
+        "sq": "Sureja El-A'raf 7:73",
+        "ar": "الأعراف ٧:٧٣",
+        "tr": "A'raf 7:73"
+      }
+    ],
+    "place": "quran",
+    "ayah": {
+      "ar": "وَإِلَىٰ ثَمُودَ أَخَاهُمْ صَالِحًا",
+      "gloss": {
+        "en": "To Thamud We sent their brother Salih.",
+        "sq": "Te Themudi dërguam vëllanë e tyre, Salihun.",
+        "tr": "Semud’a kardeşleri Salih’i gönderdik."
+      }
+    }
+  },
+  {
+    "id": 6,
+    "order": 6,
+    "rid": "levant",
+    "coords": [
+      35.108,
+      31.524
+    ],
+    "poly": [
+      [
+        34.65,
+        31.15
+      ],
+      [
+        35.65,
+        31.1
+      ],
+      [
+        35.7,
+        32
+      ],
+      [
+        34.6,
+        32.05
+      ],
+      [
+        34.65,
+        31.15
+      ]
+    ],
+    "route": [
+      {
+        "name": {
+          "en": "Ur",
+          "sq": "Uri",
+          "ar": "أور",
+          "tr": "Ur"
+        },
+        "coords": [
+          46.103,
+          30.962
+        ]
+      },
+      {
+        "name": {
+          "en": "Harran",
+          "sq": "Harrani",
+          "ar": "حران",
+          "tr": "Harran"
+        },
+        "coords": [
+          39.03,
+          36.86
+        ]
+      },
+      {
+        "name": {
+          "en": "Hebron",
+          "sq": "El-Halil",
+          "ar": "الخليل",
+          "tr": "Halil"
+        },
+        "coords": [
+          35.108,
+          31.524
+        ]
+      },
+      {
+        "name": {
+          "en": "Egypt",
+          "sq": "Egjipti",
+          "ar": "مصر",
+          "tr": "Mısır"
+        },
+        "coords": [
+          31.25,
+          30.05
+        ]
+      },
+      {
+        "name": {
+          "en": "Makkah",
+          "sq": "Meka",
+          "ar": "مكة",
+          "tr": "Mekke"
+        },
+        "coords": [
+          39.826,
+          21.423
+        ]
+      }
+    ],
+    "name": {
+      "en": "Ibrahim",
+      "sq": "Ibrahimi",
+      "ar": "إبراهيم",
+      "tr": "İbrahim"
+    },
+    "title": {
+      "en": "Khalilullah",
+      "sq": "Halilullah",
+      "ar": "خليل الله",
+      "tr": "Halilullah"
+    },
+    "nation": {
+      "en": "People of Ibrahim",
+      "sq": "Populli i Ibrahimit",
+      "ar": "قوم إبراهيم",
+      "tr": "İbrahim’in soyu"
+    },
+    "region": {
+      "en": "Levant & Palestine",
+      "sq": "Levanti dhe Palestina",
+      "ar": "بلاد الشام وفلسطين",
+      "tr": "Şam ve Filistin"
+    },
+    "modern": {
+      "en": "Palestine (Hebron)",
+      "sq": "Palestina (El-Halil)",
+      "ar": "فلسطين (الخليل)",
+      "tr": "Irak, Türkiye, Filistin, Mısır ve Mekke"
+    },
+    "bio": {
+      "en": "Ibrahim is Khalilullah, the close friend of Allah. The Quran tells of his break with idol worship, the fire from which he was saved, and his raising of the Kaaba with Ismail. The route follows the traditional path from Ur in Mesopotamia through Harran and Hebron to Egypt and Makkah. Of these, the Quran itself ties him only to Makkah; the other stops come from tradition and earlier scriptures, and scholars differ on whether his homeland was Ur or the Harran–Urfa region.",
+      "sq": "Ibrahimi është Halilullah, miku i ngushtë i Allahut. Kur'ani tregon shkëputjen e tij nga adhurimi i idhujve, zjarrin prej të cilit u shpëtua dhe ngritjen e Qabes me Ismailin. Rruga ndjek shtegun tradicional nga Uri në Mesopotami, nëpër Harran dhe El-Halil, deri në Egjipt dhe në Meke. Nga këto, vetë Kur'ani e lidh vetëm me Mekën; vendndalimet e tjera vijnë nga tradita dhe nga shkrimet e mëparshme, dhe dijetarët ndryshojnë nëse atdheu i tij ishte Uri apo krahina Harran–Urfa.",
+      "ar": "إبراهيم خليل الله. ويحكي القرآن براءته من عبادة الأصنام، والنجاة من النار، ورفعه قواعد الكعبة مع إسماعيل. والمسار يتبع الطريق التقليدي من أور في بلاد الرافدين عبر حران والخليل إلى مصر ومكة. والقرآن نفسه لا يربطه من هذه المواضع إلا بمكة؛ أما سائرها فمن الرواية والكتب السابقة، ويختلف العلماء هل كان موطنه أور أم ناحية حران والرها.",
+      "tr": "İbrahim Halilullah’tır, Allah’ın dost edindiği peygamberdir. Kur’an onun putperestlikten kopuşunu, kurtarıldığı ateşi ve İsmail’le Kâbe’nin temellerini yükseltmesini anlatır. Rota, Mezopotamya’daki Ur’dan Harran ve Halil üzerinden Mısır’a ve Mekke’ye uzanan geleneksel yolu izler. Kur’an bunlardan yalnızca Mekke ile ilişkilendirir; diğer duraklar gelenekten ve önceki kitaplardan gelir, âlimler de yurdunun Ur mu yoksa Harran–Urfa yöresi mi olduğu konusunda ayrılır."
+    },
+    "refs": [
+      {
+        "en": "An-Nisa 4:125",
+        "sq": "Sureja En-Nisa 4:125",
+        "ar": "النساء ٤:١٢٥",
+        "tr": "Nisa 4:125"
+      },
+      {
+        "en": "Al-Baqarah 2:124-129",
+        "sq": "Sureja El-Bekare 2:124-129",
+        "ar": "البقرة ٢:١٢٤-١٢٩",
+        "tr": "Bakara 2:124-129"
+      }
+    ],
+    "place": "quran",
+    "ayah": {
+      "ar": "وَاتَّخَذَ اللَّهُ إِبْرَاهِيمَ خَلِيلًا",
+      "gloss": {
+        "en": "Allah took Ibrahim as a close friend.",
+        "sq": "Allahu e mori Ibrahimin për mik të ngushtë.",
+        "tr": "Allah İbrahim’i dost edindi."
+      }
+    }
+  },
+  {
+    "id": 7,
+    "order": 7,
+    "rid": "levant",
+    "coords": [
+      35.5,
+      31.08
+    ],
+    "poly": [
+      [
+        35.15,
+        30.75
+      ],
+      [
+        35.85,
+        30.7
+      ],
+      [
+        35.9,
+        31.5
+      ],
+      [
+        35.1,
+        31.55
+      ],
+      [
+        35.15,
+        30.75
+      ]
+    ],
+    "route": [
+      {
+        "name": {
+          "en": "Harran",
+          "sq": "Harrani",
+          "ar": "حران",
+          "tr": "Harran"
+        },
+        "coords": [
+          39.03,
+          36.86
+        ]
+      },
+      {
+        "name": {
+          "en": "Hebron",
+          "sq": "El-Halil",
+          "ar": "الخليل",
+          "tr": "Halil"
+        },
+        "coords": [
+          35.108,
+          31.524
+        ]
+      },
+      {
+        "name": {
+          "en": "The plain",
+          "sq": "Fusha",
+          "ar": "المؤتفكة",
+          "tr": "Ova"
+        },
+        "coords": [
+          35.5,
+          31.08
+        ]
+      }
+    ],
+    "name": {
+      "en": "Lut",
+      "sq": "Luti",
+      "ar": "لوط",
+      "tr": "Lut"
+    },
+    "title": {
+      "en": "Prophet to the cities",
+      "sq": "Profeti i qyteteve",
+      "ar": "نبي المؤتفكات",
+      "tr": "Şehirlerin peygamberi"
+    },
+    "nation": {
+      "en": "People of Lut",
+      "sq": "Populli i Lutit",
+      "ar": "قوم لوط",
+      "tr": "Lut kavmi"
+    },
+    "region": {
+      "en": "Levant & Palestine",
+      "sq": "Levanti dhe Palestina",
+      "ar": "بلاد الشام وفلسطين",
+      "tr": "Şam ve Filistin"
+    },
+    "modern": {
+      "en": "Palestine and Jordan (Dead Sea)",
+      "sq": "Palestina dhe Jordania (Deti i Vdekur)",
+      "ar": "فلسطين والأردن (البحر الميت)",
+      "tr": "Filistin ve Ürdün (Lut Gölü)"
+    },
+    "bio": {
+      "en": "Lut believed Ibrahim and traveled with him, then was sent to the people of the overturned cities. He called them to leave their injustice. The Quran says those towns were destroyed and Lut's household was saved, except his wife; tradition places the plain by the Dead Sea.",
+      "sq": "Luti i besoi Ibrahimit dhe udhëtoi me të, pastaj u dërgua te populli i qyteteve të përmbysura. I thirri të linin padrejtësinë. Kur'ani thotë se ato qytete u shkatërruan dhe familja e Lutit u shpëtua, përveç gruas së tij; tradita e vendos fushën pranë Detit të Vdekur.",
+      "ar": "آمن لوط لإبراهيم وهاجر معه، ثم أُرسل إلى أصحاب المؤتفكات. ودعاهم إلى ترك الظلم. ويقول القرآن إن القرى دُمّرت ونُجّي آل لوط إلا امرأته؛ وتضع الرواية تلك البقعة عند البحر الميت.",
+      "tr": "Lut, İbrahim’le birlikte göçen ve altı üstüne getirilen şehirlerin kavmine gönderilen peygamberdir. Kur’an o beldenin azabını anlatır. İşaret Lut Gölü ovasındadır."
+    },
+    "refs": [
+      {
+        "en": "Ash-Shu'ara 26:160-175",
+        "sq": "Sureja Esh-Shuara 26:160-175",
+        "ar": "الشعراء ٢٦:١٦٠-١٧٥",
+        "tr": "Şuara 26:160-175"
+      }
+    ],
+    "place": "quran",
+    "ayah": {
+      "ar": "إِذْ قَالَ لَهُمْ أَخُوهُمْ لُوطٌ أَلَا تَتَّقُونَ",
+      "gloss": {
+        "en": "Their brother Lut asked them if they would not be mindful of Allah.",
+        "sq": "Vëllai i tyre, Luti, i pyeti a nuk do të kishin droje nga Allahu.",
+        "tr": "Kardeşleri Lut onlara: Allah’tan sakınmaz mısınız, dedi."
+      }
+    }
+  },
+  {
+    "id": 8,
+    "order": 8,
+    "rid": "arabia",
+    "coords": [
+      39.826,
+      21.423
+    ],
+    "poly": [
+      [
+        39.62,
+        21.22
+      ],
+      [
+        40.05,
+        21.2
+      ],
+      [
+        40.08,
+        21.62
+      ],
+      [
+        39.6,
+        21.64
+      ],
+      [
+        39.62,
+        21.22
+      ]
+    ],
+    "route": null,
+    "name": {
+      "en": "Ismail",
+      "sq": "Ismaili",
+      "ar": "إسماعيل",
+      "tr": "İsmail"
+    },
+    "title": {
+      "en": "Son of Ibrahim",
+      "sq": "Biri i Ibrahimit",
+      "ar": "ابن إبراهيم",
+      "tr": "Beytullah’ta peygamber"
+    },
+    "nation": {
+      "en": "People of the Sacred House",
+      "sq": "Populli i Shtëpisë së Shenjtë",
+      "ar": "أهل البيت الحرام",
+      "tr": "İsmail’in soyu"
+    },
+    "region": {
+      "en": "Arabian Peninsula",
+      "sq": "Gadishulli Arabik",
+      "ar": "شبه الجزيرة العربية",
+      "tr": "Arap Yarımadası"
+    },
+    "modern": {
+      "en": "Saudi Arabia (Makkah)",
+      "sq": "Arabia Saudite (Meka)",
+      "ar": "المملكة العربية السعودية (مكة)",
+      "tr": "Suudi Arabistan (Mekke)"
+    },
+    "bio": {
+      "en": "Ismail, son of Ibrahim, is named among the steadfast messengers. The Quran places him with his father as they raised the foundations of the House at Makkah and prayed for a community that would keep the prayer. His marker is at the Haram.",
+      "sq": "Ismaili, biri i Ibrahimit, përmendet ndër të dërguarit e qëndrueshëm. Kur'ani e vendos me të atin kur ngritën themelet e Shtëpisë në Meke dhe u lutën për një bashkësi që do ta ruante namazin. Shënuesi i tij është te Haremi.",
+      "ar": "إسماعيل بن إبراهيم مذكور في الرسل الصابرين. ويذكره القرآن مع أبيه وهما يرفعان قواعد البيت في مكة ويدعوان لأمة تقيم الصلاة. ومؤشره عند الحرم.",
+      "tr": "İsmail, Kur’an’da sözüne sadık diye anılır. Babası İbrahim’le birlikte Kâbe’nin yanında yer alır. İşaret Mekke’dedir."
+    },
+    "refs": [
+      {
+        "en": "Maryam 19:54-55",
+        "sq": "Sureja Merjem 19:54-55",
+        "ar": "مريم ١٩:٥٤-٥٥",
+        "tr": "Meryem 19:54-55"
+      }
+    ],
+    "place": "quran",
+    "ayah": {
+      "ar": "وَاذْكُرْ فِي الْكِتَابِ إِسْمَاعِيلَ ۚ إِنَّهُ كَانَ صَادِقَ الْوَعْدِ",
+      "gloss": {
+        "en": "Mention Ismail in the Book: he was true to his promise.",
+        "sq": "Përmende në Libër Ismailin: ai e mbante premtimin.",
+        "tr": "Kitapta İsmail’i an: o sözünde duran biriydi."
+      }
+    }
+  },
+  {
+    "id": 9,
+    "order": 9,
+    "rid": "levant",
+    "coords": [
+      34.792,
+      31.252
+    ],
+    "poly": [
+      [
+        34.4,
+        30.9
+      ],
+      [
+        35.25,
+        30.85
+      ],
+      [
+        35.3,
+        31.65
+      ],
+      [
+        34.35,
+        31.7
+      ],
+      [
+        34.4,
+        30.9
+      ]
+    ],
+    "route": null,
+    "name": {
+      "en": "Ishaq",
+      "sq": "Is'haku",
+      "ar": "إسحاق",
+      "tr": "İshak"
+    },
+    "title": {
+      "en": "The promised son",
+      "sq": "Biri i premtuar",
+      "ar": "الابن الموعود",
+      "tr": "Müjdelenmiş peygamber"
+    },
+    "nation": {
+      "en": "House of Ishaq",
+      "sq": "Shtëpia e Is'hakut",
+      "ar": "آل إسحاق",
+      "tr": "İbrahim’in soyu"
+    },
+    "region": {
+      "en": "Levant & Palestine",
+      "sq": "Levanti dhe Palestina",
+      "ar": "بلاد الشام وفلسطين",
+      "tr": "Şam ve Filistin"
+    },
+    "modern": {
+      "en": "Palestine (Canaan)",
+      "sq": "Palestina (Kenani)",
+      "ar": "فلسطين (كنعان)",
+      "tr": "Filistin"
+    },
+    "bio": {
+      "en": "Ishaq was the son promised to Ibrahim and Sarah in old age, a prophet and a blessing among the righteous of that house. The Quran counts him with the chosen line of Ibrahim. His life is associated with Canaan, in the hills around Hebron and Beersheba.",
+      "sq": "Is'haku ishte biri i premtuar Ibrahimit dhe Sarës në pleqëri, profet dhe bekim ndër të drejtët e asaj shtëpie. Kur'ani e numëron me linjën e zgjedhur të Ibrahimit. Jeta e tij lidhet me Kenanin, në kodrat rreth El-Halilit dhe Bir Seba.",
+      "ar": "إسحاق هو الابن الذي وُهب لإبراهيم وسارة في الكبر، نبيّا ومن أهل البركة في ذلك البيت. ويعدّه القرآن في الصفوة من ذرية إبراهيم. وترتبط حياته بكنعان، في تلال الخليل وبئر السبع.",
+      "tr": "İshak, İbrahim’e müjdelenen salih peygamberdir. Kur’an onu bu soyun içinde anar. İşaret, geleneksel olarak Filistin’deki o yurdadır."
+    },
+    "refs": [
+      {
+        "en": "As-Saffat 37:112-113",
+        "sq": "Sureja Es-Saffat 37:112-113",
+        "ar": "الصافات ٣٧:١١٢-١١٣",
+        "tr": "Saffat 37:112-113"
+      }
+    ],
+    "place": "quran",
+    "ayah": {
+      "ar": "وَبَشَّرْنَاهُ بِإِسْحَاقَ نَبِيًّا مِّنَ الصَّالِحِينَ",
+      "gloss": {
+        "en": "We gave him the news of Ishaq, a prophet among the righteous.",
+        "sq": "I dhamë myzhdenë e Is'hakut, një profet ndër të drejtët.",
+        "tr": "Ona salihlerden bir peygamber olan İshak’ı müjdeledik."
+      }
+    }
+  },
+  {
+    "id": 10,
+    "order": 10,
+    "rid": "levant",
+    "coords": [
+      35.254,
+      32.221
+    ],
+    "poly": [
+      [
+        34.9,
+        31.75
+      ],
+      [
+        35.7,
+        31.7
+      ],
+      [
+        35.75,
+        32.7
+      ],
+      [
+        34.85,
+        32.75
+      ],
+      [
+        34.9,
+        31.75
+      ]
+    ],
+    "route": null,
+    "name": {
+      "en": "Yaqub",
+      "sq": "Jakubi",
+      "ar": "يعقوب",
+      "tr": "Yakup"
+    },
+    "title": {
+      "en": "Israel",
+      "sq": "Israili",
+      "ar": "إسرائيل",
+      "tr": "Soyun vasiyeti"
+    },
+    "nation": {
+      "en": "Children of Yaqub",
+      "sq": "Fëmijët e Jakubit",
+      "ar": "بنو يعقوب",
+      "tr": "Yakup’un soyu"
+    },
+    "region": {
+      "en": "Levant & Palestine",
+      "sq": "Levanti dhe Palestina",
+      "ar": "بلاد الشام وفلسطين",
+      "tr": "Şam ve Filistin"
+    },
+    "modern": {
+      "en": "Palestine (Canaan)",
+      "sq": "Palestina (Kenani)",
+      "ar": "فلسطين (كنعان)",
+      "tr": "Filistin"
+    },
+    "bio": {
+      "en": "Yaqub, also called Israel, was the son of Ishaq and the father of the twelve tribes. The Quran shows him as a patient prophet who charged his sons to worship Allah alone and who was reunited with Yusuf. His years before the move toward Egypt are set in Canaan.",
+      "sq": "Jakubi, i quajtur edhe Israel, ishte biri i Is'hakut dhe babai i dymbëdhjetë fiseve. Kur'ani e tregon si profet të duruar, që i porositi bijtë ta adhuronin vetëm Allahun dhe që u ribashkua me Jusufin. Vitet e tij para nisjes drejt Egjiptit vendosen në Kenan.",
+      "ar": "يعقوب، ويُدعى إسرائيل، ابن إسحاق وأبو الأسباط الاثني عشر. ويصوّره القرآن نبيّا صابرا أوصى بنيه بعبادة الله وحده، ثم جُمع بيوسف. وسنواته قبل التوجّه إلى مصر في كنعان.",
+      "tr": "Yakup, İbrahim’in oğullarına bıraktığı tevhid vasiyetini sürdüren peygamberdir. Kur’an onu bu emanetle anar. İşaret Şam diyarındadır."
+    },
+    "refs": [
+      {
+        "en": "Al-Baqarah 2:132-133",
+        "sq": "Sureja El-Bekare 2:132-133",
+        "ar": "البقرة ٢:١٣٢-١٣٣",
+        "tr": "Bakara 2:132-133"
+      },
+      {
+        "en": "Yusuf 12:6",
+        "sq": "Sureja Jusuf 12:6",
+        "ar": "يوسف ١٢:٦",
+        "tr": "Yusuf 12:6"
+      }
+    ],
+    "place": "quran",
+    "ayah": {
+      "ar": "وَوَصَّىٰ بِهَا إِبْرَاهِيمُ بَنِيهِ وَيَعْقُوبُ",
+      "gloss": {
+        "en": "Ibrahim charged his sons with this, and so did Yaqub.",
+        "sq": "Ibrahimi ua la amanet bijve këtë, dhe po ashtu Jakubi.",
+        "tr": "İbrahim bunu oğullarına vasiyet etti, Yakup da."
+      }
+    }
+  },
+  {
+    "id": 11,
+    "order": 11,
+    "rid": "egypt",
+    "coords": [
+      31.24,
+      30.05
+    ],
+    "poly": [
+      [
+        29.7,
+        28.6
+      ],
+      [
+        32.7,
+        28.5
+      ],
+      [
+        33,
+        31.6
+      ],
+      [
+        29.8,
+        31.7
+      ],
+      [
+        29.7,
+        28.6
+      ]
+    ],
+    "route": null,
+    "name": {
+      "en": "Yusuf",
+      "sq": "Jusufi",
+      "ar": "يوسف",
+      "tr": "Yusuf"
+    },
+    "title": {
+      "en": "The trustworthy",
+      "sq": "I besueshmi",
+      "ar": "الصدّيق",
+      "tr": "Mısır’da doğru sözlü"
+    },
+    "nation": {
+      "en": "People of Egypt",
+      "sq": "Populli i Egjiptit",
+      "ar": "أهل مصر",
+      "tr": "Yakup’un soyu"
+    },
+    "region": {
+      "en": "Egypt & Sinai",
+      "sq": "Egjipti dhe Sinaji",
+      "ar": "مصر وسيناء",
+      "tr": "Mısır ve Sina"
+    },
+    "modern": {
+      "en": "Egypt",
+      "sq": "Egjipti",
+      "ar": "مصر",
+      "tr": "Mısır"
+    },
+    "bio": {
+      "en": "Yusuf was thrown into the well, sold into Egypt, imprisoned after refusing injustice, and then set over the storehouses. The Quran presents him as a truthful prophet who called his fellow prisoners and later his family to the worship of Allah alone. His territory here is the Egypt of that account.",
+      "sq": "Jusufi u hodh në pus, u shit në Egjipt, u burgos pasi nuk pranoi padrejtësinë dhe pastaj u vu mbi hambarët. Kur'ani e paraqet si profet të besueshëm, që i thirri të burgosurit dhe më vonë familjen e tij në adhurimin e vetëm të Allahut. Territori i tij këtu është Egjipti i atij rrëfimi.",
+      "ar": "أُلقي يوسف في الجب، وبِيع في مصر، وسُجن بعد أن أبى الظلم، ثم جُعل على خزائن الأرض. ويقدمه القرآن نبيّا صدّيقا دعا صاحبي السجن ثم أهله إلى عبادة الله وحده. وأرضه هنا هي مصر تلك الرواية.",
+      "tr": "Yusuf kuyuya atıldı, Mısır’da satıldı, haksızlığa boyun eğmeyince hapsedildi, sonra ambarların başına geçirildi. Kur’an onu, zindan arkadaşlarını ve sonra ailesini yalnız Allah’a çağıran doğru sözlü bir peygamber olarak anlatır. Buradaki toprak o anlatının Mısır’ıdır."
+    },
+    "refs": [
+      {
+        "en": "Yusuf 12:4-101",
+        "sq": "Sureja Jusuf 12:4-101",
+        "ar": "يوسف ١٢:٤-١٠١",
+        "tr": "Yusuf 12:4-101"
+      }
+    ],
+    "place": "quran",
+    "ayah": {
+      "ar": "قَالَ رَبِّ السِّجْنُ أَحَبُّ إِلَيَّ مِمَّا يَدْعُونَنِي إِلَيْهِ",
+      "gloss": {
+        "en": "My Lord, prison is dearer to me than what they invite me to.",
+        "sq": "Zoti im, burgu më është më i dashur se ajo ku më thërrasin.",
+        "tr": "Rabbim, beni çağırdıkları şeyden zindan bana daha sevimlidir."
+      }
+    }
+  },
+  {
+    "id": 12,
+    "order": 12,
+    "rid": "levant",
+    "coords": [
+      36.1,
+      32.62
+    ],
+    "poly": [
+      [
+        35.6,
+        32.2
+      ],
+      [
+        36.8,
+        32.15
+      ],
+      [
+        36.9,
+        33.15
+      ],
+      [
+        35.5,
+        33.2
+      ],
+      [
+        35.6,
+        32.2
+      ]
+    ],
+    "route": null,
+    "name": {
+      "en": "Ayyub",
+      "sq": "Ejubi",
+      "ar": "أيوب",
+      "tr": "Eyyub"
+    },
+    "title": {
+      "en": "The patient",
+      "sq": "I duruari",
+      "ar": "الصابر",
+      "tr": "Sabreden peygamber"
+    },
+    "nation": {
+      "en": "His people",
+      "sq": "Populli i tij",
+      "ar": "قومه",
+      "tr": "Kavmi"
+    },
+    "region": {
+      "en": "Levant & Palestine",
+      "sq": "Levanti dhe Palestina",
+      "ar": "بلاد الشام وفلسطين",
+      "tr": "Şam ve Filistin"
+    },
+    "modern": {
+      "en": "Syria and Jordan (Hauran)",
+      "sq": "Siria dhe Jordania (Haurani)",
+      "ar": "سوريا والأردن (حوران)",
+      "tr": "Suriye (Havran)"
+    },
+    "bio": {
+      "en": "Ayyub is praised for patience. The Quran says distress touched him, he called on his Lord, and Allah restored his family and lifted the harm. No city is named. Tradition often places him in the Hauran, between southern Syria and northern Jordan, and the marker follows that custom.",
+      "sq": "Ejubi lavdërohet për durim. Kur'ani thotë se e goditi vështirësia, ai e thirri Zotin e tij, dhe Allahu ia ktheu familjen dhe ia hoqi dëmin. Nuk emërtohet qytet. Tradita shpesh e vendos në Hauran, mes Sirisë jugore dhe Jordanisë veriore, dhe shënuesi e ndjek atë zakon.",
+      "ar": "يُثنى على أيوب بالصبر. ويقول القرآن إن الضر مسّه فدعا ربه، فردّ الله عليه أهله وكشف الضر. ولم تُسمَّ مدينة. وتضعه الرواية كثيرا في حوران بين جنوب سوريا وشمال الأردن، والمؤشر يتبع ذلك.",
+      "tr": "Eyyub, sıkıntı içinde Rabbine seslenen ve sabrıyla anılan peygamberdir. Kur’an şehrini adlandırmaz. Gelenek onu Havran yöresine koyar; işaret bu âdete göredir."
+    },
+    "refs": [
+      {
+        "en": "Al-Anbiya 21:83-84",
+        "sq": "Sureja El-Enbija 21:83-84",
+        "ar": "الأنبياء ٢١:٨٣-٨٤",
+        "tr": "Enbiya 21:83-84"
+      },
+      {
+        "en": "Sad 38:41-44",
+        "sq": "Sureja Sad 38:41-44",
+        "ar": "ص ٣٨:٤١-٤٤",
+        "tr": "Sad 38:41-44"
+      }
+    ],
+    "place": "tradition",
+    "ayah": {
+      "ar": "وَأَيُّوبَ إِذْ نَادَىٰ رَبَّهُ أَنِّي مَسَّنِيَ الضُّرُّ",
+      "gloss": {
+        "en": "Ayyub called on his Lord: harm has touched me.",
+        "sq": "Ejubi e thirri Zotin e tij: më ka goditur e keqja.",
+        "tr": "Eyyub Rabbine: bana zarar dokundu, diye seslendi."
+      }
+    }
+  },
+  {
+    "id": 13,
+    "order": 13,
+    "rid": "arabia",
+    "coords": [
+      35,
+      28.45
+    ],
+    "poly": [
+      [
+        34.5,
+        27.85
+      ],
+      [
+        35.8,
+        27.8
+      ],
+      [
+        35.9,
+        29.05
+      ],
+      [
+        34.4,
+        29.1
+      ],
+      [
+        34.5,
+        27.85
+      ]
+    ],
+    "route": null,
+    "name": {
+      "en": "Shu'ayb",
+      "sq": "Shuajbi",
+      "ar": "شعيب",
+      "tr": "Şuayb"
+    },
+    "title": {
+      "en": "Prophet to Madyan",
+      "sq": "Profeti i Medjenit",
+      "ar": "نبي مدين",
+      "tr": "Medyen peygamberi"
+    },
+    "nation": {
+      "en": "People of Madyan",
+      "sq": "Populli i Medjenit",
+      "ar": "أهل مدين",
+      "tr": "Medyen"
+    },
+    "region": {
+      "en": "Arabian Peninsula",
+      "sq": "Gadishulli Arabik",
+      "ar": "شبه الجزيرة العربية",
+      "tr": "Arap Yarımadası"
+    },
+    "modern": {
+      "en": "Saudi Arabia (Madyan)",
+      "sq": "Arabia Saudite (Medjeni)",
+      "ar": "المملكة العربية السعودية (مدين)",
+      "tr": "Suudi Arabistan (Medyen)"
+    },
+    "bio": {
+      "en": "Shu'ayb was sent to Madyan, which the Quran names, and he is also linked with the People of the Thicket. He told them to give full measure and to stop corrupting the land. They denied him and were seized by a blast; he and the believers were saved. The marker is at Madyan in northwest Arabia.",
+      "sq": "Shuajbi u dërgua te Medjeni, të cilin e emërton Kur'ani, dhe lidhet edhe me Popullin e Gjembishtes. I porositi të jepnin masën e plotë dhe të pushonin së prishuri tokën. E përgënjeshtruan dhe i kapi një ushtimë; ai dhe besimtarët u shpëtuan. Shënuesi është te Medjeni, në veriperëndim të Arabisë.",
+      "ar": "أُرسل شعيب إلى مدين التي سمّاها القرآن، ويُربط أيضا بأصحاب الأيكة. وأمرهم بإيفاء الكيل وبالكف عن الإفساد في الأرض. فكذّبوه وأخذتهم الرجفة، ونُجّي هو والذين آمنوا. والمؤشر في مدين شمال غرب الجزيرة.",
+      "tr": "Şuayb, Kur’an’ın Medyen diye andığı kavme gönderildi. Ölçüde ve tartıda adaleti emretti. Kavmi onu yalanladı ve bir sarsıntı ile yakalandı."
+    },
+    "refs": [
+      {
+        "en": "Hud 11:84-95",
+        "sq": "Sureja Hud 11:84-95",
+        "ar": "هود ١١:٨٤-٩٥",
+        "tr": "Hud 11:84-95"
+      }
+    ],
+    "place": "quran",
+    "ayah": {
+      "ar": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًا",
+      "gloss": {
+        "en": "To Madyan We sent their brother Shu'ayb.",
+        "sq": "Te Medjeni dërguam vëllanë e tyre, Shuajbin.",
+        "tr": "Medyen’e kardeşleri Şuayb’ı gönderdik."
+      }
+    }
+  },
+  {
+    "id": 14,
+    "order": 14,
+    "rid": "egypt",
+    "coords": [
+      33.975,
+      28.539
+    ],
+    "poly": [
+      [
+        32.4,
+        27.7
+      ],
+      [
+        34.95,
+        27.6
+      ],
+      [
+        35.05,
+        30.1
+      ],
+      [
+        32.3,
+        30.2
+      ],
+      [
+        32.4,
+        27.7
+      ]
+    ],
+    "route": [
+      {
+        "name": {
+          "en": "Nile Delta",
+          "sq": "Delta e Nilit",
+          "ar": "دلتا النيل",
+          "tr": "Nil Deltası"
+        },
+        "coords": [
+          31.8,
+          30.8
+        ]
+      },
+      {
+        "name": {
+          "en": "The sea",
+          "sq": "Deti",
+          "ar": "البحر",
+          "tr": "Deniz"
+        },
+        "coords": [
+          32.55,
+          29.95
+        ]
+      },
+      {
+        "name": {
+          "en": "The Mount",
+          "sq": "Turi",
+          "ar": "الطور",
+          "tr": "Tur Dağı"
+        },
+        "coords": [
+          33.975,
+          28.539
+        ]
+      },
+      {
+        "name": {
+          "en": "Edge of the Holy Land",
+          "sq": "Ani i Tokës së Shenjtë",
+          "ar": "طرف الأرض المقدسة",
+          "tr": "Kutsal beldenin sınırı"
+        },
+        "coords": [
+          35.725,
+          31.768
+        ]
+      }
+    ],
+    "name": {
+      "en": "Musa",
+      "sq": "Musai",
+      "ar": "موسى",
+      "tr": "Musa"
+    },
+    "title": {
+      "en": "Kalimullah",
+      "sq": "Kelimullah",
+      "ar": "كليم الله",
+      "tr": "Kelimullah"
+    },
+    "nation": {
+      "en": "Pharaoh and Banu Isra'il",
+      "sq": "Faraoni dhe Beni Israil",
+      "ar": "فرعون وبنو إسرائيل",
+      "tr": "Firavun ve İsrailoğulları"
+    },
+    "region": {
+      "en": "Egypt & Sinai",
+      "sq": "Egjipti dhe Sinaji",
+      "ar": "مصر وسيناء",
+      "tr": "Mısır ve Sina"
+    },
+    "modern": {
+      "en": "Egypt and the Sinai",
+      "sq": "Egjipti dhe Sinaji",
+      "ar": "مصر وسيناء",
+      "tr": "Mısır ve Sina"
+    },
+    "bio": {
+      "en": "Musa is Kalimullah. The Quran tells of his birth in Egypt under Pharaoh, the call in the sacred valley of Tuwa, the signs before Pharaoh, the crossing of the sea, and the Torah given at the Mount. He led Banu Isra'il through Sinai toward the Holy Land and, as tradition tells, died before entering it. The route draws that journey.",
+      "sq": "Musai është Kelimullah. Kur'ani tregon lindjen e tij në Egjipt nën Faraonin, thirrjen në luginën e shenjtë të Tuva-së, shenjat para Faraonit, kalimin e detit dhe Teuratin e dhënë në Mal. Ai i udhëhoqi Beni Israilët nëpër Sinaj drejt Tokës së Shenjtë dhe, sipas traditës, vdiq para se të hynte në të. Rruga vizaton atë udhëtim.",
+      "ar": "موسى كليم الله. يقصّ القرآن مولده في مصر تحت فرعون، ونداءه في الوادي المقدّس طوى، والآيات أمام فرعون، وعبور البحر، والتوراة عند الطور. وقاد بني إسرائيل في سيناء نحو الأرض المقدسة وتوفي قبل دخولها بحسب الرواية. والمسار يرسم تلك الرحلة.",
+      "tr": "Musa Kelimullah’tır. Kur’an onun Mısır’da doğuşunu, Tuva’daki çağrıyı, Firavun’a karşı ayetleri, denizi geçişi ve Tur’da verilen Tevrat’ı anlatır. İsrailoğullarını Sina’dan kutsal beldeye doğru yürüttü ve gelenekte anlatıldığına göre oraya girmeden vefat etti. Yol bu yolculuğu çizer."
+    },
+    "refs": [
+      {
+        "en": "Ta-Ha 20:9-79",
+        "sq": "Sureja Taha 20:9-79",
+        "ar": "طه ٢٠:٩-٧٩",
+        "tr": "Taha 20:9-79"
+      }
+    ],
+    "place": "quran",
+    "ayah": {
+      "ar": "إِنَّكَ بِالْوَادِ الْمُقَدَّسِ طُوًى",
+      "gloss": {
+        "en": "You are in the sacred valley of Tuwa.",
+        "sq": "Ti je në luginën e shenjtë të Tuva-së.",
+        "tr": "Sen kutsal vadi Tuva’dasın."
+      }
+    }
+  },
+  {
+    "id": 15,
+    "order": 15,
+    "rid": "egypt",
+    "coords": [
+      34.25,
+      28.7
+    ],
+    "poly": [
+      [
+        33.85,
+        28.15
+      ],
+      [
+        34.85,
+        28.1
+      ],
+      [
+        34.9,
+        29.25
+      ],
+      [
+        33.8,
+        29.3
+      ],
+      [
+        33.85,
+        28.15
+      ]
+    ],
+    "route": null,
+    "name": {
+      "en": "Harun",
+      "sq": "Haruni",
+      "ar": "هارون",
+      "tr": "Harun"
+    },
+    "title": {
+      "en": "Aide to Musa",
+      "sq": "Ndihmësi i Musait",
+      "ar": "وزير موسى",
+      "tr": "Musa’nın kardeşi"
+    },
+    "nation": {
+      "en": "Banu Isra'il",
+      "sq": "Beni Israil",
+      "ar": "بنو إسرائيل",
+      "tr": "İsrailoğulları"
+    },
+    "region": {
+      "en": "Egypt & Sinai",
+      "sq": "Egjipti dhe Sinaji",
+      "ar": "مصر وسيناء",
+      "tr": "Mısır ve Sina"
+    },
+    "modern": {
+      "en": "Egypt and the Sinai",
+      "sq": "Egjipti dhe Sinaji",
+      "ar": "مصر وسيناء",
+      "tr": "Sina"
+    },
+    "bio": {
+      "en": "Harun was made a prophet and a helper for Musa, eloquent where Musa asked for support before Pharaoh. He stayed with Banu Isra'il in Sinai and shared the charge of guiding them. The Quran gives him no separate city; his marker stands beside Musa's in Sinai.",
+      "sq": "Haruni u bë profet dhe ndihmës i Musait, i qartë në fjalë aty ku Musai kërkoi përkrahje para Faraonit. Ai qëndroi me Beni Israilët në Sinaj dhe e ndau barrën e udhëheqjes. Kur'ani nuk i jep një qytet më vete; shënuesi i tij qëndron pranë Musait në Sinaj.",
+      "ar": "جُعل هارون نبيّا ووزيرا لموسى، فصيحا حيث طلب موسى سندا أمام فرعون. وبقي مع بني إسرائيل في سيناء وشاركهم أمانة الهداية. ولم يسمّ القرآن له مدينة مستقلة؛ فمؤشره إلى جوار موسى في سيناء.",
+      "tr": "Harun, Allah’ın Musa’ya rahmet olarak verdiği peygamber kardeştir. Kur’an onu Musa’nın yanında anar. İşaret Sina yolundadır."
+    },
+    "refs": [
+      {
+        "en": "Maryam 19:53",
+        "sq": "Sureja Merjem 19:53",
+        "ar": "مريم ١٩:٥٣",
+        "tr": "Meryem 19:53"
+      },
+      {
+        "en": "Ta-Ha 20:29-36",
+        "sq": "Sureja Taha 20:29-36",
+        "ar": "طه ٢٠:٢٩-٣٦",
+        "tr": "Taha 20:29-36"
+      }
+    ],
+    "place": "quran",
+    "ayah": {
+      "ar": "وَوَهَبْنَا لَهُ مِن رَّحْمَتِنَا أَخَاهُ هَارُونَ نَبِيًّا",
+      "gloss": {
+        "en": "Out of Our mercy We gave him his brother Harun as a prophet.",
+        "sq": "Nga mëshira Jonë ia dhuruam vëllanë e tij, Harunin, profet.",
+        "tr": "Rahmetimizden ona kardeşi Harun’u peygamber olarak verdik."
+      }
+    }
+  },
+  {
+    "id": 16,
+    "order": 16,
+    "rid": "mesopotamia",
+    "coords": [
+      44.466,
+      32.227
+    ],
+    "poly": [
+      [
+        44.1,
+        31.9
+      ],
+      [
+        44.9,
+        31.85
+      ],
+      [
+        44.95,
+        32.6
+      ],
+      [
+        44.05,
+        32.65
+      ],
+      [
+        44.1,
+        31.9
+      ]
+    ],
+    "route": null,
+    "name": {
+      "en": "Dhul-Kifl",
+      "sq": "Dhul-Kifli",
+      "ar": "ذو الكفل",
+      "tr": "Zülkifl"
+    },
+    "title": {
+      "en": "The steadfast",
+      "sq": "I duruari i përkushtuar",
+      "ar": "ذو الكفل",
+      "tr": "Sabredenlerden"
+    },
+    "nation": {
+      "en": "His people",
+      "sq": "Populli i tij",
+      "ar": "قومه",
+      "tr": "Kavmi"
+    },
+    "region": {
+      "en": "Mesopotamia & Iraq",
+      "sq": "Mesopotamia dhe Iraku",
+      "ar": "بلاد الرافدين والعراق",
+      "tr": "Mezopotamya ve Irak"
+    },
+    "modern": {
+      "en": "Iraq (Al-Kifl)",
+      "sq": "Iraku (El-Kifl)",
+      "ar": "العراق (الكفل)",
+      "tr": "Irak"
+    },
+    "bio": {
+      "en": "Dhul-Kifl is named with the patient and the excellent. The Quran does not tell his story or his land, and scholars differ on whether he is a prophet or a righteous man of that rank. A later tradition links a tomb at Al-Kifl in Iraq with this name; the marker records that custom and leaves his identity open.",
+      "sq": "Dhul-Kifli përmendet me të duruarit dhe me të zgjedhurit. Kur'ani nuk tregon historinë e tij as vendin, dhe dijetarët ndahen nëse është profet apo një i drejtë i atij rangu. Një traditë e mëvonshme lidh një varr në El-Kifl të Irakut me këtë emër; shënuesi e regjistron atë zakon dhe e lë identitetin të hapur.",
+      "ar": "يُذكر ذو الكفل مع الصابرين والأخيار. ولا يقصّ القرآن خبره ولا أرضه، ويختلف العلماء أهو نبي أم رجل صالح من تلك المنزلة. وتربط رواية متأخرة قبرا في الكفل بالعراق بهذا الاسم؛ والمؤشر يسجّل ذلك العرف ويُبقي هويته مفتوحة.",
+      "tr": "Zülkifl, İsmail ve İdris ile birlikte sabredenler arasında anılır. Kur’an ona bir şehir vermez. Geleneksel işaret Irak’tadır."
+    },
+    "refs": [
+      {
+        "en": "Al-Anbiya 21:85",
+        "sq": "Sureja El-Enbija 21:85",
+        "ar": "الأنبياء ٢١:٨٥",
+        "tr": "Enbiya 21:85"
+      }
+    ],
+    "place": "tradition",
+    "ayah": {
+      "ar": "وَإِسْمَاعِيلَ وَإِدْرِيسَ وَذَا الْكِفْلِ ۖ كُلٌّ مِّنَ الصَّابِرِينَ",
+      "gloss": {
+        "en": "Ismail, Idris, and Dhul-Kifl — each was among the patient.",
+        "sq": "Ismaili, Idrisi dhe Dhul-Kifli — secili ishte ndër të duruarit.",
+        "tr": "İsmail, İdris ve Zülkifl: hepsi sabredenlerdendi."
+      }
+    }
+  },
+  {
+    "id": 17,
+    "order": 17,
+    "rid": "levant",
+    "coords": [
+      35.235,
+      31.778
+    ],
+    "poly": [
+      [
+        34.95,
+        31.5
+      ],
+      [
+        35.55,
+        31.45
+      ],
+      [
+        35.6,
+        32.05
+      ],
+      [
+        34.9,
+        32.1
+      ],
+      [
+        34.95,
+        31.5
+      ]
+    ],
+    "route": null,
+    "name": {
+      "en": "Dawud",
+      "sq": "Davudi",
+      "ar": "داود",
+      "tr": "Davud"
+    },
+    "title": {
+      "en": "Prophet-king",
+      "sq": "Profeti mbret",
+      "ar": "النبي الملك",
+      "tr": "Yeryüzünde halife"
+    },
+    "nation": {
+      "en": "Banu Isra'il",
+      "sq": "Beni Israil",
+      "ar": "بنو إسرائيل",
+      "tr": "İsrailoğulları"
+    },
+    "region": {
+      "en": "Levant & Palestine",
+      "sq": "Levanti dhe Palestina",
+      "ar": "بلاد الشام وفلسطين",
+      "tr": "Şam ve Filistin"
+    },
+    "modern": {
+      "en": "Palestine (Jerusalem)",
+      "sq": "Palestina (Kudsi)",
+      "ar": "فلسطين (القدس)",
+      "tr": "Filistin (Kudüs)"
+    },
+    "bio": {
+      "en": "Dawud was given the Zabur, wisdom, and a kingdom. The Quran describes him judging with justice, while the mountains and birds joined his praise. He is associated with Jerusalem and the Holy Land, where his rule over Banu Isra'il is remembered.",
+      "sq": "Davudit iu dha Zeburi, urtësia dhe një mbretëri. Kur'ani e përshkruan duke gjykuar me drejtësi, ndërsa malet dhe zogjtë i bashkoheshin lavdërimit të tij. Ai lidhet me Kudsin dhe Tokën e Shenjtë, ku kujtohet sundimi i tij mbi Beni Israilët.",
+      "ar": "أوتي داود الزبور والحكم والملك. ويصفه القرآن يحكم بالعدل، وتسبّح معه الجبال والطير. ويُربط بالقدس والأرض المقدسة، حيث يُذكر ملكه في بني إسرائيل.",
+      "tr": "Davud, Kur’an’ın yeryüzünde halife kıldığını söylediği peygamberdir. Kudüs onun yönetimiyle anılır. İşaret oradadır."
+    },
+    "refs": [
+      {
+        "en": "Sad 38:17-26",
+        "sq": "Sureja Sad 38:17-26",
+        "ar": "ص ٣٨:١٧-٢٦",
+        "tr": "Sad 38:17-26"
+      }
+    ],
+    "place": "quran",
+    "ayah": {
+      "ar": "يَا دَاوُودُ إِنَّا جَعَلْنَاكَ خَلِيفَةً فِي الْأَرْضِ",
+      "gloss": {
+        "en": "Dawud, We have made you a steward in the land.",
+        "sq": "O Davud, Ne të kemi bërë mëkëmbës në tokë.",
+        "tr": "Ey Davud, biz seni yeryüzünde halife kıldık."
+      }
+    }
+  },
+  {
+    "id": 18,
+    "order": 18,
+    "rid": "levant",
+    "coords": [
+      35.235,
+      31.778
+    ],
+    "poly": [
+      [
+        34.3,
+        31.1
+      ],
+      [
+        35.9,
+        31.05
+      ],
+      [
+        36,
+        33.35
+      ],
+      [
+        34.2,
+        33.4
+      ],
+      [
+        34.3,
+        31.1
+      ]
+    ],
+    "route": null,
+    "name": {
+      "en": "Sulaiman",
+      "sq": "Sulejmani",
+      "ar": "سليمان",
+      "tr": "Süleyman"
+    },
+    "title": {
+      "en": "The wise ruler",
+      "sq": "Sundimtari i mençur",
+      "ar": "الملك الحكيم",
+      "tr": "Davud’un varisi"
+    },
+    "nation": {
+      "en": "Banu Isra'il",
+      "sq": "Beni Israil",
+      "ar": "بنو إسرائيل",
+      "tr": "İsrailoğulları"
+    },
+    "region": {
+      "en": "Levant & Palestine",
+      "sq": "Levanti dhe Palestina",
+      "ar": "بلاد الشام وفلسطين",
+      "tr": "Şam ve Filistin"
+    },
+    "modern": {
+      "en": "Palestine (Jerusalem)",
+      "sq": "Palestina (Kudsi)",
+      "ar": "فلسطين (القدس)",
+      "tr": "Filistin (Kudüs)"
+    },
+    "bio": {
+      "en": "Sulaiman inherited from Dawud and was given a kingdom the Quran says would not belong to anyone after him in that form. He understood the speech of birds, ruled with justice, and built with the help granted to him. His center is Jerusalem, with a wider reach than his father's.",
+      "sq": "Sulejmani trashëgoi nga Davudi dhe iu dha një mbretëri për të cilën Kur'ani thotë se nuk do t'i takonte askujt pas tij në atë formë. Ai e kuptonte gjuhën e shpendëve, sundonte me drejtësi dhe ndërtonte me ndihmën që iu dha. Qendra e tij është Kudsi, me një shtrirje më të gjerë se e të atit.",
+      "ar": "ورث سليمان داود وأوتي ملكا يقول القرآن إنه لا ينبغي لأحد من بعده على تلك الصورة. وعلّم منطق الطير، وحكم بالعدل، وبنى بما سُخّر له. ومركزه القدس، بامتداد أوسع من ملك أبيه.",
+      "tr": "Süleyman Davud’a vâris oldu. Kur’an onun hükmünü ve Kudüs’teki mescidi anar. İşaret babasının şehrindedir."
+    },
+    "refs": [
+      {
+        "en": "An-Naml 27:15-44",
+        "sq": "Sureja En-Neml 27:15-44",
+        "ar": "النمل ٢٧:١٥-٤٤",
+        "tr": "Neml 27:15-44"
+      }
+    ],
+    "place": "quran",
+    "ayah": {
+      "ar": "وَوَرِثَ سُلَيْمَانُ دَاوُودَ",
+      "gloss": {
+        "en": "Sulaiman inherited from Dawud.",
+        "sq": "Sulejmani trashëgoi nga Davudi.",
+        "tr": "Süleyman Davud’a vâris oldu."
+      }
+    }
+  },
+  {
+    "id": 19,
+    "order": 19,
+    "rid": "levant",
+    "coords": [
+      35.5,
+      33.25
+    ],
+    "poly": [
+      [
+        35,
+        32.55
+      ],
+      [
+        36.4,
+        32.5
+      ],
+      [
+        36.5,
+        34.05
+      ],
+      [
+        34.95,
+        34.1
+      ],
+      [
+        35,
+        32.55
+      ]
+    ],
+    "route": null,
+    "name": {
+      "en": "Ilyas",
+      "sq": "Iljasi",
+      "ar": "إلياس",
+      "tr": "İlyas"
+    },
+    "title": {
+      "en": "The resolute prophet",
+      "sq": "Profeti i vendosur",
+      "ar": "النبي الثابت",
+      "tr": "Gönderilen peygamber"
+    },
+    "nation": {
+      "en": "People of Ilyas",
+      "sq": "Populli i Iljasit",
+      "ar": "قوم إلياس",
+      "tr": "Kavmi"
+    },
+    "region": {
+      "en": "Levant & Palestine",
+      "sq": "Levanti dhe Palestina",
+      "ar": "بلاد الشام وفلسطين",
+      "tr": "Şam ve Filistin"
+    },
+    "modern": {
+      "en": "Lebanon and Palestine",
+      "sq": "Libani dhe Palestina",
+      "ar": "لبنان وفلسطين",
+      "tr": "Lübnan ve Filistin"
+    },
+    "bio": {
+      "en": "Ilyas is named among the messengers who called a people away from idol worship, including their devotion to Baal. The Quran gives no city. Classical commentators connect Baal with Baalbek, while the Biblical Elijah is placed in Gilead and on the Phoenician coast; the marker sits in the Levant as a traditional location rather than a revealed border.",
+      "sq": "Iljasi përmendet ndër të dërguarit që e thirrën një popull të largohej nga adhurimi i idhujve, përfshirë përkushtimin ndaj Baalit. Kur'ani nuk jep qytet. Komentuesit klasikë e lidhin Baalin me Baalbekun, kurse Elia biblik vendoset në Gilead dhe në bregdetin fenikas; shënuesi qëndron në Levant si vend tradicional, jo si kufi i shpallur.",
+      "ar": "يُذكر إلياس في المرسلين الذين دعوا قوما لترك عبادة الأوثان، ومنها تعلقهم بالبعل. ولم يسمّ القرآن مدينة. ويربط المفسرون القدامى البعل ببعلبك، بينما يوضع إيليا في الكتاب المقدس في جلعاد وعلى الساحل الفينيقي؛ فالمؤشر في بلاد الشام موضع تقليدي لا حدّا منزّلا.",
+      "tr": "İlyas, kavmini putperestlikten, özellikle Baal’e bağlılıktan vazgeçirmeye çağıran gönderilmiş peygamberlerden biri olarak anılır. Kur’an şehir adı vermez. Klasik müfessirler Baal’i Baalbek ile ilişkilendirir; Kitab-ı Mukaddes’teki İlyas ise Gilead’da ve Fenike kıyısında anılır. İşaret, Şam bölgesinde gelenekten gelen bir konumdur, bildirilmiş bir sınır değildir."
+    },
+    "refs": [
+      {
+        "en": "As-Saffat 37:123-132",
+        "sq": "Sureja Es-Saffat 37:123-132",
+        "ar": "الصافات ٣٧:١٢٣-١٣٢",
+        "tr": "Saffat 37:123-132"
+      }
+    ],
+    "place": "tradition",
+    "ayah": {
+      "ar": "وَإِنَّ إِلْيَاسَ لَمِنَ الْمُرْسَلِينَ",
+      "gloss": {
+        "en": "Ilyas was truly one of the messengers.",
+        "sq": "Iljasi ishte vërtet ndër të dërguarit.",
+        "tr": "İlyas gerçekten gönderilenlerdendi."
+      }
+    }
+  },
+  {
+    "id": 20,
+    "order": 20,
+    "rid": "levant",
+    "coords": [
+      35.85,
+      32.95
+    ],
+    "poly": [
+      [
+        35.2,
+        32.45
+      ],
+      [
+        36.4,
+        32.4
+      ],
+      [
+        36.5,
+        33.55
+      ],
+      [
+        35.15,
+        33.6
+      ],
+      [
+        35.2,
+        32.45
+      ]
+    ],
+    "route": null,
+    "name": {
+      "en": "Al-Yasa",
+      "sq": "El-Jesai",
+      "ar": "اليسع",
+      "tr": "Elyesa"
+    },
+    "title": {
+      "en": "Successor of Ilyas",
+      "sq": "Pasuesi i Iljasit",
+      "ar": "خليفة إلياس",
+      "tr": "İlyas’ın ardından"
+    },
+    "nation": {
+      "en": "People of Al-Yasa",
+      "sq": "Populli i El-Jesait",
+      "ar": "قوم اليسع",
+      "tr": "Kavmi"
+    },
+    "region": {
+      "en": "Levant & Palestine",
+      "sq": "Levanti dhe Palestina",
+      "ar": "بلاد الشام وفلسطين",
+      "tr": "Şam ve Filistin"
+    },
+    "modern": {
+      "en": "Lebanon and Palestine",
+      "sq": "Libani dhe Palestina",
+      "ar": "لبنان وفلسطين",
+      "tr": "Lübnan ve Filistin"
+    },
+    "bio": {
+      "en": "Al-Yasa is named beside Ilyas among the excellent. The Quran does not narrate a separate geography for him. He is remembered as Ilyas's successor in the same Levantine land, and the marker is set nearby for that reason.",
+      "sq": "El-Jesai përmendet pranë Iljasit ndër të zgjedhurit. Kur'ani nuk tregon një gjeografi më vete për të. Ai kujtohet si pasues i Iljasit në të njëjtën tokë levantine, dhe shënuesi është vendosur pranë për këtë arsye.",
+      "ar": "يُذكر اليسع إلى جوار إلياس في الأخيار. ولا يورد القرآن له جغرافيا مستقلة. ويُذكر خليفة لإلياس في أرض الشام نفسها، ولذلك وُضع مؤشره إلى جوارها.",
+      "tr": "Elyesa, İlyas’ın yanında hayırlılardan diye anılır. Kur’an ona ayrı bir coğrafya anlatmaz. Aynı Şam toprağında İlyas’ın ardından hatırlanır; işaret bu yüzden yakındadır."
+    },
+    "refs": [
+      {
+        "en": "Al-An'am 6:86",
+        "sq": "Sureja El-En'am 6:86",
+        "ar": "الأنعام ٦:٨٦",
+        "tr": "En'am 6:86"
+      }
+    ],
+    "place": "tradition",
+    "ayah": {
+      "ar": "وَإِسْمَاعِيلَ وَالْيَسَعَ وَيُونُسَ وَلُوطًا",
+      "gloss": {
+        "en": "And Ismail, Al-Yasa, Yunus, and Lut.",
+        "sq": "Dhe Ismaili, El-Jesai, Junusi dhe Luti.",
+        "tr": "İsmail, Elyesa, Yunus ve Lut."
+      }
+    }
+  },
+  {
+    "id": 21,
+    "order": 21,
+    "rid": "mesopotamia",
+    "coords": [
+      43.153,
+      36.359
+    ],
+    "poly": [
+      [
+        42.5,
+        35.9
+      ],
+      [
+        43.9,
+        35.85
+      ],
+      [
+        44,
+        36.9
+      ],
+      [
+        42.45,
+        36.95
+      ],
+      [
+        42.5,
+        35.9
+      ]
+    ],
+    "route": [
+      {
+        "name": {
+          "en": "The coast",
+          "sq": "Bregu",
+          "ar": "الساحل",
+          "tr": "Kıyı"
+        },
+        "coords": [
+          34.75,
+          32.05
+        ]
+      },
+      {
+        "name": {
+          "en": "Nineveh",
+          "sq": "Ninva",
+          "ar": "نينوى",
+          "tr": "Ninova"
+        },
+        "coords": [
+          43.153,
+          36.359
+        ]
+      }
+    ],
+    "name": {
+      "en": "Yunus",
+      "sq": "Junusi",
+      "ar": "يونس",
+      "tr": "Yunus"
+    },
+    "title": {
+      "en": "Dhun-Nun",
+      "sq": "Dhunnun",
+      "ar": "ذو النون",
+      "tr": "Zünnun"
+    },
+    "nation": {
+      "en": "People of Yunus",
+      "sq": "Populli i Junusit",
+      "ar": "قوم يونس",
+      "tr": "Ninova halkı"
+    },
+    "region": {
+      "en": "Mesopotamia & Iraq",
+      "sq": "Mesopotamia dhe Iraku",
+      "ar": "بلاد الرافدين والعراق",
+      "tr": "Mezopotamya ve Irak"
+    },
+    "modern": {
+      "en": "Iraq (Nineveh, Mosul)",
+      "sq": "Iraku (Ninva, Mosuli)",
+      "ar": "العراق (نينوى، الموصل)",
+      "tr": "Irak (Musul)"
+    },
+    "bio": {
+      "en": "Yunus left his people in anger, was taken into the darkness of the fish, and glorified Allah until he was cast onto the shore. He returned, and his people believed, the only community in the Quran remembered for believing all together. Tafsir identifies that city as Nineveh, near modern Mosul. The line marks the traditional journey from the coast back to them.",
+      "sq": "Junusi u largua i zemëruar nga populli i tij, u mor në errësirën e peshkut dhe e madhëroi Allahun derisa u hodh në breg. U kthye dhe populli i tij besoi, i vetmi popull në Kur'an që kujtohet se besoi i tëri. Tefsiri e njeh atë qytet si Ninvën, afër Mosulit të sotëm. Vija shënon udhëtimin tradicional nga bregu drejt tyre.",
+      "ar": "ذهب يونس مغاضبا، فأُخذ في ظلمات الحوت وسبّح الله حتى أُلقي بالعراء. ثم عاد فآمن قومه، وهم الأمة التي يذكر القرآن أنها آمنت عن بكرة أبيها. وتعرف التفاسير تلك المدينة بنينوى قرب الموصل. والخط يرسم الرحلة التقليدية من الساحل إليهم.",
+      "tr": "Yunus, öfkeyle ayrılan ve balığın karanlığında Rabbine seslenen peygamberdir. Kur’an kavminin sonunda iman ettiğini söyler. Yol kıyıdan Ninova’ya gider."
+    },
+    "refs": [
+      {
+        "en": "Al-Anbiya 21:87-88",
+        "sq": "Sureja El-Enbija 21:87-88",
+        "ar": "الأنبياء ٢١:٨٧-٨٨",
+        "tr": "Enbiya 21:87-88"
+      },
+      {
+        "en": "As-Saffat 37:139-148",
+        "sq": "Sureja Es-Saffat 37:139-148",
+        "ar": "الصافات ٣٧:١٣٩-١٤٨",
+        "tr": "Saffat 37:139-148"
+      }
+    ],
+    "place": "quran",
+    "ayah": {
+      "ar": "وَذَا النُّونِ إِذ ذَّهَبَ مُغَاضِبًا",
+      "gloss": {
+        "en": "And the companion of the fish, when he left in anger.",
+        "sq": "Dhe Dhunnuni, kur u largua i zemëruar.",
+        "tr": "Balığın sahibi, öfkeyle ayrıldığında."
+      }
+    }
+  },
+  {
+    "id": 22,
+    "order": 22,
+    "rid": "levant",
+    "coords": [
+      35.235,
+      31.778
+    ],
+    "poly": [
+      [
+        35,
+        31.55
+      ],
+      [
+        35.55,
+        31.5
+      ],
+      [
+        35.6,
+        32.05
+      ],
+      [
+        34.95,
+        32.1
+      ],
+      [
+        35,
+        31.55
+      ]
+    ],
+    "route": null,
+    "name": {
+      "en": "Zakariya",
+      "sq": "Zekerija",
+      "ar": "زكريا",
+      "tr": "Zekeriya"
+    },
+    "title": {
+      "en": "Guardian of Maryam",
+      "sq": "Kujdestari i Merjemes",
+      "ar": "كافل مريم",
+      "tr": "Mabedin peygamberi"
+    },
+    "nation": {
+      "en": "Banu Isra'il",
+      "sq": "Beni Israil",
+      "ar": "بنو إسرائيل",
+      "tr": "İsrailoğulları"
+    },
+    "region": {
+      "en": "Levant & Palestine",
+      "sq": "Levanti dhe Palestina",
+      "ar": "بلاد الشام وفلسطين",
+      "tr": "Şam ve Filistin"
+    },
+    "modern": {
+      "en": "Palestine (Jerusalem)",
+      "sq": "Palestina (Kudsi)",
+      "ar": "فلسطين (القدس)",
+      "tr": "Filistin (Kudüs)"
+    },
+    "bio": {
+      "en": "Zakariya cared for Maryam in the sanctuary and asked Allah for an heir when old age and his wife's barrenness made it seem impossible. He was given the news of Yahya. His story is set in the sanctuary of Jerusalem.",
+      "sq": "Zekerija u kujdes për Merjemen në faltore dhe i kërkoi Allahut një trashëgimtar, kur pleqëria dhe shterpësia e gruas së tij e bënin të pamundur. Iu dha lajmi i Jahjasë. Historia e tij vendoset në faltoren e Kudsit.",
+      "ar": "كفل زكريا مريم في المحراب، ودعا الله بوارث حين بلغه الكبر وكانت امرأته عاقرا. فبُشّر بيحيى. وخبره في محراب القدس.",
+      "tr": "Zekeriya, Rabbinden bir vâris dileyen ve Yahya ile müjdelenen peygamberdir. Kur’an onu mabedin yanında anar. İşaret Kudüs’tedir."
+    },
+    "refs": [
+      {
+        "en": "Maryam 19:2-11",
+        "sq": "Sureja Merjem 19:2-11",
+        "ar": "مريم ١٩:٢-١١",
+        "tr": "Meryem 19:2-11"
+      }
+    ],
+    "place": "quran",
+    "ayah": {
+      "ar": "ذِكْرُ رَحْمَتِ رَبِّكَ عَبْدَهُ زَكَرِيَّا",
+      "gloss": {
+        "en": "A mention of your Lord's mercy to His servant Zakariya.",
+        "sq": "Përmendje e mëshirës së Zotit tënd ndaj robëruesit të Tij, Zekerijas.",
+        "tr": "Rabbinin kulu Zekeriya’ya rahmetinin anılışı."
+      }
+    }
+  },
+  {
+    "id": 23,
+    "order": 23,
+    "rid": "levant",
+    "coords": [
+      35.235,
+      31.778
+    ],
+    "poly": [
+      [
+        35.05,
+        31.45
+      ],
+      [
+        35.75,
+        31.4
+      ],
+      [
+        35.8,
+        32.25
+      ],
+      [
+        35,
+        32.3
+      ],
+      [
+        35.05,
+        31.45
+      ]
+    ],
+    "route": null,
+    "name": {
+      "en": "Yahya",
+      "sq": "Jahja",
+      "ar": "يحيى",
+      "tr": "Yahya"
+    },
+    "title": {
+      "en": "The pure prophet",
+      "sq": "Profeti i dëlirë",
+      "ar": "النبي الطاهر",
+      "tr": "Kitabı kuvvetle alan"
+    },
+    "nation": {
+      "en": "Banu Isra'il",
+      "sq": "Beni Israil",
+      "ar": "بنو إسرائيل",
+      "tr": "İsrailoğulları"
+    },
+    "region": {
+      "en": "Levant & Palestine",
+      "sq": "Levanti dhe Palestina",
+      "ar": "بلاد الشام وفلسطين",
+      "tr": "Şam ve Filistin"
+    },
+    "modern": {
+      "en": "Palestine (Jerusalem)",
+      "sq": "Palestina (Kudsi)",
+      "ar": "فلسطين (القدس)",
+      "tr": "Filistin"
+    },
+    "bio": {
+      "en": "Yahya was born to Zakariya, given wisdom as a child, and described as dutiful, pure, and confirming a word from Allah. He called Banu Isra'il in the same Holy Land as his father. Tradition also connects his mission with the Jordan valley.",
+      "sq": "Jahja iu lind Zekerijas, iu dha urtësia që në fëmijëri dhe përshkruhet i dëgjueshëm, i dëlirë dhe vërtetues i një fjale nga Allahu. Ai i thirri Beni Israilët në të njëjtën Tokë të Shenjtë si i ati. Tradita e lidh misionin e tij edhe me luginën e Jordanit.",
+      "ar": "وُلد يحيى لزكريا، وأوتي الحكم صبيّا، ووُصف بارا تقيّا مصدّقا بكلمة من الله. ودعا بني إسرائيل في الأرض المقدسة التي عاش فيها أبوه. وتربط الرواية دعوته أيضا بغور الأردن.",
+      "tr": "Yahya, Zekeriya’ya müjdelenen ve Kitabı kuvvetle tutması emredilen peygamberdir. Hayatı İsrailoğullarının toprağındadır. İşaret Kudüs çevresindedir."
+    },
+    "refs": [
+      {
+        "en": "Maryam 19:12-15",
+        "sq": "Sureja Merjem 19:12-15",
+        "ar": "مريم ١٩:١٢-١٥",
+        "tr": "Meryem 19:12-15"
+      }
+    ],
+    "place": "quran",
+    "ayah": {
+      "ar": "يَا يَحْيَىٰ خُذِ الْكِتَابَ بِقُوَّةٍ",
+      "gloss": {
+        "en": "Yahya, take the Book with strength.",
+        "sq": "O Jahja, merre Librin me forcë.",
+        "tr": "Ey Yahya, Kitabı kuvvetle tut."
+      }
+    }
+  },
+  {
+    "id": 24,
+    "order": 24,
+    "rid": "levant",
+    "coords": [
+      35.235,
+      31.778
+    ],
+    "poly": [
+      [
+        34.95,
+        31.45
+      ],
+      [
+        35.55,
+        31.4
+      ],
+      [
+        35.6,
+        32
+      ],
+      [
+        34.9,
+        32.05
+      ],
+      [
+        34.95,
+        31.45
+      ]
+    ],
+    "route": null,
+    "name": {
+      "en": "Isa",
+      "sq": "Isai",
+      "ar": "عيسى",
+      "tr": "İsa"
+    },
+    "title": {
+      "en": "Ruhullah",
+      "sq": "Ruhullah",
+      "ar": "روح الله",
+      "tr": "Meryem oğlu Mesih"
+    },
+    "nation": {
+      "en": "Banu Isra'il",
+      "sq": "Beni Israil",
+      "ar": "بنو إسرائيل",
+      "tr": "İsrailoğulları"
+    },
+    "region": {
+      "en": "Levant & Palestine",
+      "sq": "Levanti dhe Palestina",
+      "ar": "بلاد الشام وفلسطين",
+      "tr": "Şam ve Filistin"
+    },
+    "modern": {
+      "en": "Palestine (Bethlehem and Jerusalem)",
+      "sq": "Palestina (Bejtullahmi dhe Kudsi)",
+      "ar": "فلسطين (بيت لحم والقدس)",
+      "tr": "Filistin (Beytüllahim ve Kudüs)"
+    },
+    "bio": {
+      "en": "Isa, called Ruhullah and the Messiah, was born to Maryam and spoke in the cradle. The Quran says he confirmed the Torah, was supported by the Holy Spirit, and was raised to Allah, while denying that he was killed. The Quran names neither Bethlehem nor Jerusalem for him; tradition, following the Gospel accounts, sets his birth in Bethlehem and his mission in the land of Banu Isra'il around Jerusalem and Galilee.",
+      "sq": "Isai, i quajtur Ruhullah dhe Mesia, lindi nga Merjemja dhe foli në djep. Kur'ani thotë se ai e vërtetoi Teuratin, u mbështet me Shpirtin e Shenjtë dhe u ngrit te Allahu, ndërsa mohon se u vra. Kur'ani nuk emërton për të as Bejtullahmin as Kudusin; tradita, duke ndjekur tregimet e Ungjillit, e vendos lindjen e tij në Bejtullahm dhe misionin në tokën e Beni Israilëve rreth Kudusit dhe Galilesë.",
+      "ar": "عيسى، روح الله والمسيح، وُلد لمريم وتكلم في المهد. ويقول القرآن إنه صدّق التوراة وأُيّد بروح القدس ورُفع إلى الله، وينفي أنه قُتل. ولا يسمّي القرآن له بيت لحم ولا القدس؛ والرواية، تبعاً لروايات الأناجيل، تجعل مولده في بيت لحم ودعوته في أرض بني إسرائيل حول القدس والجليل.",
+      "tr": "İsa, Meryem’den doğan ve beşikte konuşan Mesih’tir; Ruhullah diye anılır. Kur’an onun Tevrat’ı doğruladığını, Ruhülkudüs ile desteklendiğini ve Allah’a yükseltildiğini söyler; öldürüldüğünü reddeder. Kur’an onun için ne Beytüllahim’i ne Kudüs’ü anar; gelenek, İncil anlatılarını izleyerek doğumunu Beytüllahim’de, davetini Kudüs ve Celile çevresindeki İsrailoğulları diyarında gösterir."
+    },
+    "refs": [
+      {
+        "en": "Maryam 19:16-36",
+        "sq": "Sureja Merjem 19:16-36",
+        "ar": "مريم ١٩:١٦-٣٦",
+        "tr": "Meryem 19:16-36"
+      }
+    ],
+    "place": "quran",
+    "ayah": {
+      "ar": "قَالَ إِنِّي عَبْدُ اللَّهِ",
+      "gloss": {
+        "en": "He said: I am a servant of Allah.",
+        "sq": "Ai tha: unë jam rob i Allahut.",
+        "tr": "Dedi: ben Allah’ın kuluyum."
+      }
+    }
+  },
+  {
+    "id": 25,
+    "order": 25,
+    "rid": "arabia",
+    "coords": [
+      39.826,
+      21.423
+    ],
+    "poly": [
+      [
+        38.7,
+        21.05
+      ],
+      [
+        40.4,
+        21.1
+      ],
+      [
+        40.15,
+        24.9
+      ],
+      [
+        38.55,
+        24.85
+      ],
+      [
+        38.7,
+        21.05
+      ]
+    ],
+    "route": [
+      {
+        "name": {
+          "en": "Makkah",
+          "sq": "Meka",
+          "ar": "مكة",
+          "tr": "Mekke"
+        },
+        "coords": [
+          39.826,
+          21.423
+        ]
+      },
+      {
+        "name": {
+          "en": "Madinah",
+          "sq": "Medina",
+          "ar": "المدينة",
+          "tr": "Medine"
+        },
+        "coords": [
+          39.611,
+          24.467
+        ]
+      }
+    ],
+    "name": {
+      "en": "Muhammad",
+      "sq": "Muhamedi",
+      "ar": "محمد",
+      "tr": "Muhammed"
+    },
+    "title": {
+      "en": "Seal of the Prophets",
+      "sq": "Vula e pejgamberëve",
+      "ar": "خاتم النبيين",
+      "tr": "Peygamberlerin mührü"
+    },
+    "nation": {
+      "en": "Quraysh and the nations",
+      "sq": "Kurejshët dhe popujt",
+      "ar": "قريش والأمم",
+      "tr": "Kureyş ve ümmetler"
+    },
+    "region": {
+      "en": "Arabian Peninsula",
+      "sq": "Gadishulli Arabik",
+      "ar": "شبه الجزيرة العربية",
+      "tr": "Arap Yarımadası"
+    },
+    "modern": {
+      "en": "Saudi Arabia (Makkah and Madinah)",
+      "sq": "Arabia Saudite (Meka dhe Medina)",
+      "ar": "المملكة العربية السعودية (مكة والمدينة)",
+      "tr": "Suudi Arabistan (Mekke ve Medine)"
+    },
+    "bio": {
+      "en": "Muhammad ﷺ is the Seal of the Prophets. The Quran was revealed to him at Makkah, he was taken by night from the Sacred Mosque to Al-Aqsa, and he migrated to Madinah, where the community was established. His marker is at Makkah, and the route is the Hijrah to Madinah.",
+      "sq": "Muhamedi ﷺ është Vula e pejgamberëve. Kur'ani iu shpall në Meke, u mor natën nga Xhamia e Shenjtë te El-Aksa dhe u shpërngul në Medine, ku u themelua bashkësia. Shënuesi i tij është në Meke, dhe rruga është hixhreti drejt Medinës.",
+      "ar": "محمد ﷺ خاتم النبيين. أُنزل عليه القرآن في مكة، وأُسري به من المسجد الحرام إلى الأقصى، وهاجر إلى المدينة فقامت بها الجماعة. ومؤشره في مكة، والمسار هو الهجرة إلى المدينة.",
+      "tr": "Muhammed peygamberlerin mührüdür. Kur’an Mekke’de indirildi; Mescid-i Haram’dan Mescid-i Aksa’ya yürütüldü ve Medine’ye hicret etti. İşaret Mekke’dedir, yol hicretin Medine’ye gidişidir."
+    },
+    "refs": [
+      {
+        "en": "Al-Ahzab 33:40",
+        "sq": "Sureja El-Ahzab 33:40",
+        "ar": "الأحزاب ٣٣:٤٠",
+        "tr": "Ahzab 33:40"
+      }
+    ],
+    "place": "quran",
+    "ayah": {
+      "ar": "وَلَٰكِن رَّسُولَ اللَّهِ وَخَاتَمَ النَّبِيِّينَ",
+      "gloss": {
+        "en": "He is the Messenger of Allah and the seal of the prophets.",
+        "sq": "Ai është i dërguari i Allahut dhe vula e pejgamberëve.",
+        "tr": "O Allah’ın resulü ve peygamberlerin mührüdür."
+      }
+    }
+  }
+]

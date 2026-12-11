@@ -1,0 +1,5937 @@
+[
+  {
+    "id": "abu-bakr",
+    "line": "main",
+    "role": "caliph",
+    "realm": "rashidun",
+    "start": 632,
+    "end": 634,
+    "name": {
+      "en": "Abu Bakr",
+      "tr": "Ebubekir",
+      "ar": "أبو بكر",
+      "sq": "Ebu Bekri"
+    },
+    "capital": {
+      "en": "Madinah",
+      "tr": "Medine",
+      "ar": "المدينة",
+      "sq": "Medina"
+    },
+    "note": {
+      "en": "Abu Bakr was caliph from 632 to 634, seated at Madinah.",
+      "tr": "Ebubekir, 632–634 yıllarında Medine merkezli halifedir.",
+      "ar": "أبو بكر خليفة بين 632 و634، ومركزه المدينة.",
+      "sq": "Ebu Bekri qe halife nga 632 deri në 634, me qendër në Medina."
+    },
+    "long": {
+      "en": "Abu Bakr held the community together after the Prophet’s death and began the campaigns that carried the caliphate beyond Arabia.",
+      "tr": "Ebubekir, Peygamber’in vefatından sonra cemaati bir arada tuttu ve hilafeti Arap Yarımadası’nın ötesine taşıyan seferleri başlattı.",
+      "ar": "جمع أبو بكر أمر المسلمين بعد وفاة النبي وبدأ الفتوح التي أخرجت الخلافة من جزيرة العرب.",
+      "sq": "Ebu Bekri e mbajti bashkësinë pas vdekjes së Pejgamberit dhe nisi fushatat që e çuan hilafetin përtej Arabisë."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hulefâ-yi Râşidîn"
+      }
+    ]
+  },
+  {
+    "id": "umar",
+    "line": "main",
+    "role": "caliph",
+    "realm": "rashidun",
+    "start": 634,
+    "end": 644,
+    "name": {
+      "en": "Umar",
+      "tr": "Ömer",
+      "ar": "عمر",
+      "sq": "Omeri"
+    },
+    "capital": {
+      "en": "Madinah",
+      "tr": "Medine",
+      "ar": "المدينة",
+      "sq": "Medina"
+    },
+    "note": {
+      "en": "Umar was caliph from 634 to 644, seated at Madinah.",
+      "tr": "Ömer, 634–644 yıllarında Medine merkezli halifedir.",
+      "ar": "عمر خليفة بين 634 و644، ومركزه المدينة.",
+      "sq": "Omeri qe halife nga 634 deri në 644, me qendër në Medina."
+    },
+    "long": {
+      "en": "Under Umar the caliphate reached Syria, Egypt, Iraq, and western Iran. Madinah remained the seat.",
+      "tr": "Ömer döneminde hilafet Şam’a, Mısır’a, Irak’a ve batı İran’a ulaştı. Merkez Medine’de kaldı.",
+      "ar": "في زمن عمر بلغت الخلافة الشام ومصر والعراق وغرب إيران، وبقيت المدينة المركز.",
+      "sq": "Nën Omerin hilafeti arriti në Sham, Egjipt, Irak dhe Iranin perëndimor. Medina mbeti qendra."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hulefâ-yi Râşidîn"
+      }
+    ]
+  },
+  {
+    "id": "uthman",
+    "line": "main",
+    "role": "caliph",
+    "realm": "rashidun",
+    "start": 644,
+    "end": 656,
+    "name": {
+      "en": "Uthman",
+      "tr": "Osman",
+      "ar": "عثمان",
+      "sq": "Othmani"
+    },
+    "capital": {
+      "en": "Madinah",
+      "tr": "Medine",
+      "ar": "المدينة",
+      "sq": "Medina"
+    },
+    "note": {
+      "en": "Uthman was caliph from 644 to 656, seated at Madinah.",
+      "tr": "Osman, 644–656 yıllarında Medine merkezli halifedir.",
+      "ar": "عثمان خليفة بين 644 و656، ومركزه المدينة.",
+      "sq": "Othmani qe halife nga 644 deri në 656, me qendër në Medina."
+    },
+    "long": {
+      "en": "Uthman extended the same realm farther into Iran and along the African coast, and ordered the Quran copied in one reading.",
+      "tr": "Osman aynı ülkeyi İran’ın içine ve Afrika kıyısına doğru genişletti ve Kur’an’ı tek kıraatte çoğalttı.",
+      "ar": "وسّع عثمان البلاد نحو إيران والساحل الإفريقي، وجمع المصحف على حرف واحد.",
+      "sq": "Othmani e zgjeroi të njëjtin vend më thellë në Iran dhe përgjatë bregut afrikan, dhe e shumëzoi Kur’anin në një lexim."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hulefâ-yi Râşidîn"
+      }
+    ]
+  },
+  {
+    "id": "ali",
+    "line": "main",
+    "role": "caliph",
+    "realm": "rashidun",
+    "start": 656,
+    "end": 661,
+    "name": {
+      "en": "Ali",
+      "tr": "Ali",
+      "ar": "علي",
+      "sq": "Aliu"
+    },
+    "capital": {
+      "en": "Kufa",
+      "tr": "Kufe",
+      "ar": "الكوفة",
+      "sq": "Kufe"
+    },
+    "note": {
+      "en": "Ali was caliph from 656 to 661, seated at Kufa.",
+      "tr": "Ali, 656–661 yıllarında Kufe merkezli halifedir.",
+      "ar": "علي خليفة بين 656 و661، ومركزه الكوفة.",
+      "sq": "Aliu qe halife nga 656 deri në 661, me qendër në Kufe."
+    },
+    "long": {
+      "en": "Ali moved the seat to Kufa. His years were the first civil war, while the lands won under Umar and Uthman were still the realm.",
+      "tr": "Ali merkezi Kufe’ye taşıdı. Yılları ilk iç savaşın yıllarıdır; Ömer ve Osman zamanında açılan topraklar yine ülkenin çerçevesidir.",
+      "ar": "نقل علي المركز إلى الكوفة. سنواته سنوات الفتنة الأولى، وبلاد عمر وعثمان ما زالت إطار الدولة.",
+      "sq": "Aliu e çoi qendrën në Kufe. Vitet e tij janë lufta e parë civile, ndërsa tokat e Omerit dhe të Othmanit mbeten korniza e vendit."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hulefâ-yi Râşidîn"
+      }
+    ]
+  },
+  {
+    "id": "hasan",
+    "line": "main",
+    "role": "caliph",
+    "realm": "rashidun",
+    "start": 661,
+    "end": 661,
+    "name": {
+      "en": "Hasan ibn Ali",
+      "tr": "Hasan bin Ali",
+      "ar": "الحسن بن علي",
+      "sq": "Hasan ibn Aliu"
+    },
+    "capital": {
+      "en": "Kufa",
+      "tr": "Kufe",
+      "ar": "الكوفة",
+      "sq": "Kufe"
+    },
+    "note": {
+      "en": "Hasan ibn Ali was caliph in 661, seated at Kufa.",
+      "tr": "Hasan bin Ali, 661 yılında Kufe merkezli halifedir.",
+      "ar": "الحسن بن علي خليفة سنة 661، ومركزه الكوفة.",
+      "sq": "Hasan ibn Aliu qe halife më 661, me qendër në Kufe."
+    },
+    "long": {
+      "en": "Hasan, the Prophet’s grandson, was acknowledged as caliph after Ali’s death in 661. Many Sunni scholars count him as the fifth of the Rightly-Guided Caliphs. After a few months he made peace with Muawiya and handed him the caliphate, ending the first civil war.",
+      "tr": "Peygamber’in torunu Hasan, 661’de Ali’nin vefatından sonra halife olarak biat gördü. Sünni âlimlerin çoğu onu Hulefâ-i Râşidîn’in beşincisi sayar. Birkaç ay sonra Muaviye ile anlaştı ve hilafeti ona bırakarak ilk iç savaşı sona erdirdi.",
+      "ar": "بويع الحسن، حفيد النبي، بالخلافة بعد مقتل علي سنة 661، ويعدّه كثير من علماء أهل السنة خامس الخلفاء الراشدين. وبعد أشهر صالح معاوية وتنازل له عن الخلافة، فانتهت الفتنة الأولى.",
+      "sq": "Hasani, nipi i Pejgamberit, u pranua si halife pas vdekjes së Aliut më 661. Shumë dijetarë sunitë e numërojnë si të pestin ndër Halifët e Drejtë. Pas disa muajsh bëri paqe me Muavinë dhe ia la hilafetin, duke i dhënë fund luftës së parë civile."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hulefâ-yi Râşidîn"
+      }
+    ]
+  },
+  {
+    "id": "muawiya",
+    "line": "main",
+    "role": "caliph",
+    "realm": "umayyad",
+    "start": 661,
+    "end": 680,
+    "name": {
+      "en": "Muawiya I",
+      "tr": "Muaviye",
+      "ar": "معاوية",
+      "sq": "Muaviu"
+    },
+    "capital": {
+      "en": "Damascus",
+      "tr": "Şam",
+      "ar": "دمشق",
+      "sq": "Damasku"
+    },
+    "note": {
+      "en": "Muawiya I was caliph from 661 to 680, seated at Damascus.",
+      "tr": "Muaviye, 661–680 yıllarında Şam merkezli halifedir.",
+      "ar": "معاوية خليفة بين 661 و680، ومركزه دمشق.",
+      "sq": "Muaviu qe halife nga 661 deri në 680, me qendër në Damasku."
+    },
+    "long": {
+      "en": "Muawiya made Damascus the seat and turned the caliphate into a dynasty reaching from the Maghreb toward the east.",
+      "tr": "Muaviye merkezi Şam yaptı ve hilafeti Mağrip’ten doğuya uzanan bir hanedana çevirdi.",
+      "ar": "جعل معاوية دمشق مركزاً وصيّر الخلافة دولة تمتد من المغرب نحو المشرق.",
+      "sq": "Muaviu e bëri Damaskun qendër dhe e ktheu hilafetin në një dinasti nga Magrebi drejt lindjes."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Emevîler"
+      }
+    ]
+  },
+  {
+    "id": "yazid-i",
+    "line": "main",
+    "role": "caliph",
+    "realm": "umayyad",
+    "start": 680,
+    "end": 683,
+    "name": {
+      "en": "Yazid I",
+      "tr": "I. Yezid",
+      "ar": "يزيد",
+      "sq": "Jezidi I"
+    },
+    "capital": {
+      "en": "Damascus",
+      "tr": "Şam",
+      "ar": "دمشق",
+      "sq": "Damasku"
+    },
+    "note": {
+      "en": "Yazid I was caliph from 680 to 683, seated at Damascus.",
+      "tr": "I. Yezid, 680–683 yıllarında Şam merkezli halifedir.",
+      "ar": "يزيد خليفة بين 680 و683، ومركزه دمشق.",
+      "sq": "Jezidi I qe halife nga 680 deri në 683, me qendër në Damasku."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Emevîler"
+      }
+    ]
+  },
+  {
+    "id": "muawiya-ii",
+    "line": "main",
+    "role": "caliph",
+    "realm": "umayyad",
+    "start": 683,
+    "end": 684,
+    "name": {
+      "en": "Muawiya II",
+      "tr": "II. Muaviye",
+      "ar": "معاوية الثاني",
+      "sq": "Muaviu II"
+    },
+    "capital": {
+      "en": "Damascus",
+      "tr": "Şam",
+      "ar": "دمشق",
+      "sq": "Damasku"
+    },
+    "note": {
+      "en": "Muawiya II was caliph from 683 to 684, seated at Damascus.",
+      "tr": "II. Muaviye, 683–684 yıllarında Şam merkezli halifedir.",
+      "ar": "معاوية الثاني خليفة بين 683 و684، ومركزه دمشق.",
+      "sq": "Muaviu II qe halife nga 683 deri në 684, me qendër në Damasku."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Emevîler"
+      }
+    ]
+  },
+  {
+    "id": "marwan-i",
+    "line": "main",
+    "role": "caliph",
+    "realm": "umayyad",
+    "start": 684,
+    "end": 685,
+    "name": {
+      "en": "Marwan I",
+      "tr": "I. Mervan",
+      "ar": "مروان",
+      "sq": "Mervani I"
+    },
+    "capital": {
+      "en": "Damascus",
+      "tr": "Şam",
+      "ar": "دمشق",
+      "sq": "Damasku"
+    },
+    "note": {
+      "en": "Marwan I was caliph from 684 to 685, seated at Damascus.",
+      "tr": "I. Mervan, 684–685 yıllarında Şam merkezli halifedir.",
+      "ar": "مروان خليفة بين 684 و685، ومركزه دمشق.",
+      "sq": "Mervani I qe halife nga 684 deri në 685, me qendër në Damasku."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Emevîler"
+      }
+    ]
+  },
+  {
+    "id": "abd-al-malik",
+    "line": "main",
+    "role": "caliph",
+    "realm": "umayyad",
+    "start": 685,
+    "end": 705,
+    "name": {
+      "en": "Abd al-Malik",
+      "tr": "Abdülmelik",
+      "ar": "عبد الملك",
+      "sq": "Abdulmeliku"
+    },
+    "capital": {
+      "en": "Damascus",
+      "tr": "Şam",
+      "ar": "دمشق",
+      "sq": "Damasku"
+    },
+    "note": {
+      "en": "Abd al-Malik was caliph from 685 to 705, seated at Damascus.",
+      "tr": "Abdülmelik, 685–705 yıllarında Şam merkezli halifedir.",
+      "ar": "عبد الملك خليفة بين 685 و705، ومركزه دمشق.",
+      "sq": "Abdulmeliku qe halife nga 685 deri në 705, me qendër në Damasku."
+    },
+    "long": {
+      "en": "Abd al-Malik ended the Second Fitna: Ibn al-Zubayr, who had claimed the caliphate from Makkah since 683 and held the Hijaz and Iraq for a time, was defeated in 692. He made Arabic the language of administration, introduced Islamic dinars and dirhams, and built the Dome of the Rock in Jerusalem (691–692).",
+      "tr": "Abdülmelik İkinci Fitne’yi bitirdi: 683’ten beri Mekke’den hilafet iddia eden ve bir süre Hicaz ile Irak’a hâkim olan İbn Zübeyr 692’de yenildi. Divan dilini Arapça yaptı, İslami dinar ve dirhemi çıkardı, Kudüs’te Kubbetü’s-Sahra’yı inşa ettirdi (691–692).",
+      "ar": "أنهى عبد الملك الفتنة الثانية: فقد هُزم عبد الله بن الزبير سنة 692، وكان يدّعي الخلافة من مكة منذ 683 وسيطر حيناً على الحجاز والعراق. وعرّب الدواوين وسكّ الدينار والدرهم الإسلاميين، وبنى قبة الصخرة في القدس (691–692).",
+      "sq": "Abdulmeliku i dha fund Fitnes së Dytë: Ibn Zubejri, që pretendonte hilafetin nga Meka që nga 683 dhe për një kohë mbante Hixhazin e Irakun, u mund më 692. Bëri arabishten gjuhë të administratës, nxori dinarin dhe dirhemin islam dhe ndërtoi Kubenë e Shkëmbit në Kudus (691–692)."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Emevîler"
+      }
+    ]
+  },
+  {
+    "id": "al-walid",
+    "line": "main",
+    "role": "caliph",
+    "realm": "umayyad",
+    "start": 705,
+    "end": 715,
+    "name": {
+      "en": "al-Walid I",
+      "tr": "I. Velid",
+      "ar": "الوليد",
+      "sq": "Velidi I"
+    },
+    "capital": {
+      "en": "Damascus",
+      "tr": "Şam",
+      "ar": "دمشق",
+      "sq": "Damasku"
+    },
+    "note": {
+      "en": "al-Walid I was caliph from 705 to 715, seated at Damascus.",
+      "tr": "I. Velid, 705–715 yıllarında Şam merkezli halifedir.",
+      "ar": "الوليد خليفة بين 705 و715، ومركزه دمشق.",
+      "sq": "Velidi I qe halife nga 705 deri në 715, me qendër në Damasku."
+    },
+    "long": {
+      "en": "Under al-Walid the Umayyad realm stood from Iberia to the Indus.",
+      "tr": "I. Velid zamanında Emevi ülkesi Endülüs’ten Sind’e kadar uzanır.",
+      "ar": "في زمن الوليد بلغت الدولة الأموية من الأندلس إلى السند.",
+      "sq": "Nën Velidin vendi emevit qëndron nga Iberia deri në Ind."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Emevîler"
+      }
+    ]
+  },
+  {
+    "id": "sulayman",
+    "line": "main",
+    "role": "caliph",
+    "realm": "umayyad",
+    "start": 715,
+    "end": 717,
+    "name": {
+      "en": "Sulayman",
+      "tr": "Süleyman bin Abdülmelik",
+      "ar": "سليمان",
+      "sq": "Sulejmani"
+    },
+    "capital": {
+      "en": "Damascus",
+      "tr": "Şam",
+      "ar": "دمشق",
+      "sq": "Damasku"
+    },
+    "note": {
+      "en": "Sulayman was caliph from 715 to 717, seated at Damascus.",
+      "tr": "Süleyman bin Abdülmelik, 715–717 yıllarında Şam merkezli halifedir.",
+      "ar": "سليمان خليفة بين 715 و717، ومركزه دمشق.",
+      "sq": "Sulejmani qe halife nga 715 deri në 717, me qendër në Damasku."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Emevîler"
+      }
+    ]
+  },
+  {
+    "id": "umar-ii",
+    "line": "main",
+    "role": "caliph",
+    "realm": "umayyad",
+    "start": 717,
+    "end": 720,
+    "name": {
+      "en": "Umar II",
+      "tr": "Ömer bin Abdülaziz",
+      "ar": "عمر بن عبد العزيز",
+      "sq": "Omeri II"
+    },
+    "capital": {
+      "en": "Damascus",
+      "tr": "Şam",
+      "ar": "دمشق",
+      "sq": "Damasku"
+    },
+    "note": {
+      "en": "Umar II was caliph from 717 to 720, seated at Damascus.",
+      "tr": "Ömer bin Abdülaziz, 717–720 yıllarında Şam merkezli halifedir.",
+      "ar": "عمر بن عبد العزيز خليفة بين 717 و720، ومركزه دمشق.",
+      "sq": "Omeri II qe halife nga 717 deri në 720, me qendër në Damasku."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Emevîler"
+      }
+    ]
+  },
+  {
+    "id": "yazid-ii",
+    "line": "main",
+    "role": "caliph",
+    "realm": "umayyad",
+    "start": 720,
+    "end": 724,
+    "name": {
+      "en": "Yazid II",
+      "tr": "II. Yezid",
+      "ar": "يزيد الثاني",
+      "sq": "Jezidi II"
+    },
+    "capital": {
+      "en": "Damascus",
+      "tr": "Şam",
+      "ar": "دمشق",
+      "sq": "Damasku"
+    },
+    "note": {
+      "en": "Yazid II was caliph from 720 to 724, seated at Damascus.",
+      "tr": "II. Yezid, 720–724 yıllarında Şam merkezli halifedir.",
+      "ar": "يزيد الثاني خليفة بين 720 و724، ومركزه دمشق.",
+      "sq": "Jezidi II qe halife nga 720 deri në 724, me qendër në Damasku."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Emevîler"
+      }
+    ]
+  },
+  {
+    "id": "hisham",
+    "line": "main",
+    "role": "caliph",
+    "realm": "umayyad",
+    "start": 724,
+    "end": 743,
+    "name": {
+      "en": "Hisham",
+      "tr": "Hişam",
+      "ar": "هشام",
+      "sq": "Hishami"
+    },
+    "capital": {
+      "en": "Damascus",
+      "tr": "Şam",
+      "ar": "دمشق",
+      "sq": "Damasku"
+    },
+    "note": {
+      "en": "Hisham was caliph from 724 to 743, seated at Damascus.",
+      "tr": "Hişam, 724–743 yıllarında Şam merkezli halifedir.",
+      "ar": "هشام خليفة بين 724 و743، ومركزه دمشق.",
+      "sq": "Hishami qe halife nga 724 deri në 743, me qendër në Damasku."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Emevîler"
+      }
+    ]
+  },
+  {
+    "id": "al-walid-ii",
+    "line": "main",
+    "role": "caliph",
+    "realm": "umayyad",
+    "start": 743,
+    "end": 744,
+    "name": {
+      "en": "al-Walid II",
+      "tr": "II. Velid",
+      "ar": "الوليد الثاني",
+      "sq": "Velidi II"
+    },
+    "capital": {
+      "en": "Damascus",
+      "tr": "Şam",
+      "ar": "دمشق",
+      "sq": "Damasku"
+    },
+    "note": {
+      "en": "al-Walid II was caliph from 743 to 744, seated at Damascus.",
+      "tr": "II. Velid, 743–744 yıllarında Şam merkezli halifedir.",
+      "ar": "الوليد الثاني خليفة بين 743 و744، ومركزه دمشق.",
+      "sq": "Velidi II qe halife nga 743 deri në 744, me qendër në Damasku."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Emevîler"
+      }
+    ]
+  },
+  {
+    "id": "yazid-iii",
+    "line": "main",
+    "role": "caliph",
+    "realm": "umayyad",
+    "start": 744,
+    "end": 744,
+    "name": {
+      "en": "Yazid III",
+      "tr": "III. Yezid",
+      "ar": "يزيد الثالث",
+      "sq": "Jezidi III"
+    },
+    "capital": {
+      "en": "Damascus",
+      "tr": "Şam",
+      "ar": "دمشق",
+      "sq": "Damasku"
+    },
+    "note": {
+      "en": "Yazid III was caliph in 744, seated at Damascus.",
+      "tr": "III. Yezid, 744 yılında Şam merkezli halifedir.",
+      "ar": "يزيد الثالث خليفة سنة 744، ومركزه دمشق.",
+      "sq": "Jezidi III qe halife më 744, me qendër në Damasku."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Emevîler"
+      }
+    ]
+  },
+  {
+    "id": "ibrahim-umayyad",
+    "line": "main",
+    "role": "caliph",
+    "realm": "umayyad",
+    "start": 744,
+    "end": 744,
+    "name": {
+      "en": "Ibrahim",
+      "tr": "İbrahim bin Velid",
+      "ar": "إبراهيم",
+      "sq": "Ibrahimi"
+    },
+    "capital": {
+      "en": "Damascus",
+      "tr": "Şam",
+      "ar": "دمشق",
+      "sq": "Damasku"
+    },
+    "note": {
+      "en": "Ibrahim was caliph in 744, seated at Damascus.",
+      "tr": "İbrahim bin Velid, 744 yılında Şam merkezli halifedir.",
+      "ar": "إبراهيم خليفة سنة 744، ومركزه دمشق.",
+      "sq": "Ibrahimi qe halife më 744, me qendër në Damasku."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Emevîler"
+      }
+    ]
+  },
+  {
+    "id": "marwan-ii",
+    "line": "main",
+    "role": "caliph",
+    "realm": "umayyad",
+    "start": 744,
+    "end": 750,
+    "name": {
+      "en": "Marwan II",
+      "tr": "II. Mervan",
+      "ar": "مروان الثاني",
+      "sq": "Mervani II"
+    },
+    "capital": {
+      "en": "Harran",
+      "tr": "Harran",
+      "ar": "حرّان",
+      "sq": "Harrani"
+    },
+    "note": {
+      "en": "Marwan II was caliph from 744 to 750, seated at Harran.",
+      "tr": "II. Mervan, 744–750 yıllarında Harran merkezli halifedir.",
+      "ar": "مروان الثاني خليفة بين 744 و750، ومركزه حرّان.",
+      "sq": "Mervani II qe halife nga 744 deri në 750, me qendër në Harrani."
+    },
+    "long": {
+      "en": "Marwan II moved the court from Damascus to Harran in northern Mesopotamia. He was defeated by the Abbasid revolution at the Battle of the Zab in 750 and killed in Egypt.",
+      "tr": "II. Mervan sarayı Şam’dan Kuzey Mezopotamya’daki Harran’a taşıdı. 750’de Zap Muharebesi’nde Abbasi devrimi karşısında yenildi ve Mısır’da öldürüldü.",
+      "ar": "نقل مروان الثاني البلاط من دمشق إلى حرّان في شمال بلاد الرافدين. هزمته الثورة العباسية في معركة الزاب سنة 750 وقُتل في مصر.",
+      "sq": "Mervani II e zhvendosi oborrin nga Damasku në Harran, në Mesopotaminë veriore. U mund nga revolucioni abasit në betejën e Zabit më 750 dhe u vra në Egjipt."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Emevîler"
+      }
+    ]
+  },
+  {
+    "id": "al-saffah",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 750,
+    "end": 754,
+    "name": {
+      "en": "al-Saffah",
+      "tr": "Seffah",
+      "ar": "السفاح",
+      "sq": "Seffahu"
+    },
+    "capital": {
+      "en": "Kufa",
+      "tr": "Kufe",
+      "ar": "الكوفة",
+      "sq": "Kufe"
+    },
+    "note": {
+      "en": "al-Saffah was caliph from 750 to 754, seated at Kufa.",
+      "tr": "Seffah, 750–754 yıllarında Kufe merkezli halifedir.",
+      "ar": "السفاح خليفة بين 750 و754، ومركزه الكوفة.",
+      "sq": "Seffahu qe halife nga 750 deri në 754, me qendër në Kufe."
+    },
+    "long": {
+      "en": "al-Saffah opened the Abbasid line. The seat soon left Syria for Iraq, and Iberia did not follow.",
+      "tr": "Seffah Abbasi soyunu açtı. Merkez az sonra Şam’dan Irak’a geçti; Endülüs bu çizgiyi izlemedi.",
+      "ar": "افتتح السفاح الدولة العباسية. انتقل المركز سريعاً من الشام إلى العراق، ولم تتبع الأندلس.",
+      "sq": "Seffahu hapi linjën abasite. Qendra kaloi shpejt nga Shami në Irak, dhe Iberia nuk e ndoqi."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-mansur",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 754,
+    "end": 775,
+    "name": {
+      "en": "al-Mansur",
+      "tr": "Mansur",
+      "ar": "المنصور",
+      "sq": "Mensuri"
+    },
+    "capital": {
+      "en": "Baghdad",
+      "tr": "Bağdat",
+      "ar": "بغداد",
+      "sq": "Bagdadi"
+    },
+    "note": {
+      "en": "al-Mansur was caliph from 754 to 775, seated at Baghdad.",
+      "tr": "Mansur, 754–775 yıllarında Bağdat merkezli halifedir.",
+      "ar": "المنصور خليفة بين 754 و775، ومركزه بغداد.",
+      "sq": "Mensuri qe halife nga 754 deri në 775, me qendër në Bagdadi."
+    },
+    "long": {
+      "en": "al-Mansur founded Baghdad in 762 and settled the Abbasid seat there; before that the court sat near Kufa.",
+      "tr": "Mansur 762’de Bağdat’ı kurdu ve Abbasi merkezini oraya bağladı; ondan önce saray Kufe yakınındaydı.",
+      "ar": "أسس المنصور بغداد سنة 762 وجعلها مقر العباسيين؛ وكان البلاط قبل ذلك قرب الكوفة.",
+      "sq": "Mensuri e themeloi Bagdadin më 762 dhe e vendosi aty qendrën abasite; më parë oborri ndodhej pranë Kufës."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-mahdi",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 775,
+    "end": 785,
+    "name": {
+      "en": "al-Mahdi",
+      "tr": "Mehdi",
+      "ar": "المهدي",
+      "sq": "Mehdiu"
+    },
+    "capital": {
+      "en": "Baghdad",
+      "tr": "Bağdat",
+      "ar": "بغداد",
+      "sq": "Bagdadi"
+    },
+    "note": {
+      "en": "al-Mahdi was caliph from 775 to 785, seated at Baghdad.",
+      "tr": "Mehdi, 775–785 yıllarında Bağdat merkezli halifedir.",
+      "ar": "المهدي خليفة بين 775 و785، ومركزه بغداد.",
+      "sq": "Mehdiu qe halife nga 775 deri në 785, me qendër në Bagdadi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-hadi",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 785,
+    "end": 786,
+    "name": {
+      "en": "al-Hadi",
+      "tr": "Hadi",
+      "ar": "الهادي",
+      "sq": "Hadiu"
+    },
+    "capital": {
+      "en": "Baghdad",
+      "tr": "Bağdat",
+      "ar": "بغداد",
+      "sq": "Bagdadi"
+    },
+    "note": {
+      "en": "al-Hadi was caliph from 785 to 786, seated at Baghdad.",
+      "tr": "Hadi, 785–786 yıllarında Bağdat merkezli halifedir.",
+      "ar": "الهادي خليفة بين 785 و786، ومركزه بغداد.",
+      "sq": "Hadiu qe halife nga 785 deri në 786, me qendër në Bagdadi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "harun",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 786,
+    "end": 809,
+    "name": {
+      "en": "Harun al-Rashid",
+      "tr": "Harun Reşid",
+      "ar": "هارون الرشيد",
+      "sq": "Harun er-Rreshidi"
+    },
+    "capital": {
+      "en": "Baghdad",
+      "tr": "Bağdat",
+      "ar": "بغداد",
+      "sq": "Bagdadi"
+    },
+    "note": {
+      "en": "Harun al-Rashid was caliph from 786 to 809, seated at Baghdad.",
+      "tr": "Harun Reşid, 786–809 yıllarında Bağdat merkezli halifedir.",
+      "ar": "هارون الرشيد خليفة بين 786 و809، ومركزه بغداد.",
+      "sq": "Harun er-Rreshidi qe halife nga 786 deri në 809, me qendër në Bagdadi."
+    },
+    "long": {
+      "en": "Harun al-Rashid ruled from Baghdad, and from about 796 he held his court at Raqqa on the Euphrates. His reign was the high point of the Abbasid court, though the far west and parts of the east were already slipping from direct control.",
+      "tr": "Harun Reşid Bağdat’tan hüküm sürdü ve yaklaşık 796’dan itibaren sarayını Fırat kıyısındaki Rakka’da tuttu. Saltanatı Abbasi sarayının doruk noktasıdır; yine de uzak batı ve doğunun bir kısmı doğrudan denetimden çıkmaya başlamıştı.",
+      "ar": "حكم هارون الرشيد من بغداد، ومنذ نحو 796 أقام بلاطه في الرقة على الفرات. كان عهده ذروة البلاط العباسي، وإن كان أقصى الغرب وبعض المشرق قد بدأ ينفلت من الحكم المباشر.",
+      "sq": "Harun er-Rreshidi sundoi nga Bagdadi dhe nga rreth vitit 796 e mbajti oborrin në Rakka, buzë Eufratit. Mbretërimi i tij ishte kulmi i oborrit abasit, edhe pse perëndimi i largët dhe pjesë të lindjes kishin nisur t’i dilnin nga kontrolli i drejtpërdrejtë."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-amin",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 809,
+    "end": 813,
+    "name": {
+      "en": "al-Amin",
+      "tr": "Emin",
+      "ar": "الأمين",
+      "sq": "Emini"
+    },
+    "capital": {
+      "en": "Baghdad",
+      "tr": "Bağdat",
+      "ar": "بغداد",
+      "sq": "Bagdadi"
+    },
+    "note": {
+      "en": "al-Amin was caliph from 809 to 813, seated at Baghdad.",
+      "tr": "Emin, 809–813 yıllarında Bağdat merkezli halifedir.",
+      "ar": "الأمين خليفة بين 809 و813، ومركزه بغداد.",
+      "sq": "Emini qe halife nga 809 deri në 813, me qendër në Bagdadi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-mamun",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 813,
+    "end": 833,
+    "name": {
+      "en": "al-Ma'mun",
+      "tr": "Me’mun",
+      "ar": "المأمون",
+      "sq": "Me'muni"
+    },
+    "capital": {
+      "en": "Baghdad",
+      "tr": "Bağdat",
+      "ar": "بغداد",
+      "sq": "Bagdadi"
+    },
+    "note": {
+      "en": "al-Ma'mun was caliph from 813 to 833, seated at Baghdad.",
+      "tr": "Me’mun, 813–833 yıllarında Bağdat merkezli halifedir.",
+      "ar": "المأمون خليفة بين 813 و833، ومركزه بغداد.",
+      "sq": "Me'muni qe halife nga 813 deri në 833, me qendër në Bagdadi."
+    },
+    "long": {
+      "en": "al-Ma’mun won the civil war against his brother al-Amin and ruled from Merv in Khurasan until 818 before returning to Baghdad. His reign is remembered for the House of Wisdom and the translation movement.",
+      "tr": "Me’mun kardeşi Emin’e karşı iç savaşı kazandı ve 818’e kadar Horasan’daki Merv’den hüküm sürdükten sonra Bağdat’a döndü. Saltanatı Beytülhikme ve tercüme hareketiyle anılır.",
+      "ar": "انتصر المأمون في الحرب الأهلية على أخيه الأمين وحكم من مرو في خراسان حتى 818 ثم عاد إلى بغداد. يُذكر عهده ببيت الحكمة وحركة الترجمة.",
+      "sq": "Me’muni e fitoi luftën civile ndaj vëllait, Eminit, dhe sundoi nga Merv i Khorasanit deri më 818 përpara se të kthehej në Bagdad. Mbretërimi i tij kujtohet për Shtëpinë e Diturisë dhe lëvizjen e përkthimeve."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-mutasim",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 833,
+    "end": 842,
+    "name": {
+      "en": "al-Mu'tasim",
+      "tr": "Mutasım",
+      "ar": "المعتصم",
+      "sq": "Mutasimi"
+    },
+    "capital": {
+      "en": "Samarra",
+      "tr": "Samarra",
+      "ar": "سامراء",
+      "sq": "Samarra"
+    },
+    "note": {
+      "en": "al-Mu'tasim was caliph from 833 to 842, seated at Samarra.",
+      "tr": "Mutasım, 833–842 yıllarında Samarra merkezli halifedir.",
+      "ar": "المعتصم خليفة بين 833 و842، ومركزه سامراء.",
+      "sq": "Mutasimi qe halife nga 833 deri në 842, me qendër në Samarra."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-wathiq",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 842,
+    "end": 847,
+    "name": {
+      "en": "al-Wathiq",
+      "tr": "Vasık",
+      "ar": "الواثق",
+      "sq": "Vathiku"
+    },
+    "capital": {
+      "en": "Samarra",
+      "tr": "Samarra",
+      "ar": "سامراء",
+      "sq": "Samarra"
+    },
+    "note": {
+      "en": "al-Wathiq was caliph from 842 to 847, seated at Samarra.",
+      "tr": "Vasık, 842–847 yıllarında Samarra merkezli halifedir.",
+      "ar": "الواثق خليفة بين 842 و847، ومركزه سامراء.",
+      "sq": "Vathiku qe halife nga 842 deri në 847, me qendër në Samarra."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-mutawakkil",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 847,
+    "end": 861,
+    "name": {
+      "en": "al-Mutawakkil",
+      "tr": "Mütevekkil",
+      "ar": "المتوكل",
+      "sq": "Mutevekkili"
+    },
+    "capital": {
+      "en": "Samarra",
+      "tr": "Samarra",
+      "ar": "سامراء",
+      "sq": "Samarra"
+    },
+    "note": {
+      "en": "al-Mutawakkil was caliph from 847 to 861, seated at Samarra.",
+      "tr": "Mütevekkil, 847–861 yıllarında Samarra merkezli halifedir.",
+      "ar": "المتوكل خليفة بين 847 و861، ومركزه سامراء.",
+      "sq": "Mutevekkili qe halife nga 847 deri në 861, me qendër në Samarra."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-muntasir",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 861,
+    "end": 862,
+    "name": {
+      "en": "al-Muntasir",
+      "tr": "Muntasır",
+      "ar": "المنتصر",
+      "sq": "Muntasiri"
+    },
+    "capital": {
+      "en": "Samarra",
+      "tr": "Samarra",
+      "ar": "سامراء",
+      "sq": "Samarra"
+    },
+    "note": {
+      "en": "al-Muntasir was caliph from 861 to 862, seated at Samarra.",
+      "tr": "Muntasır, 861–862 yıllarında Samarra merkezli halifedir.",
+      "ar": "المنتصر خليفة بين 861 و862، ومركزه سامراء.",
+      "sq": "Muntasiri qe halife nga 861 deri në 862, me qendër në Samarra."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-mustain",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 862,
+    "end": 866,
+    "name": {
+      "en": "al-Musta'in",
+      "tr": "Müstain",
+      "ar": "المستعين",
+      "sq": "Mustaini"
+    },
+    "capital": {
+      "en": "Samarra",
+      "tr": "Samarra",
+      "ar": "سامراء",
+      "sq": "Samarra"
+    },
+    "note": {
+      "en": "al-Musta'in was caliph from 862 to 866, seated at Samarra.",
+      "tr": "Müstain, 862–866 yıllarında Samarra merkezli halifedir.",
+      "ar": "المستعين خليفة بين 862 و866، ومركزه سامراء.",
+      "sq": "Mustaini qe halife nga 862 deri në 866, me qendër në Samarra."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-mutazz",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 866,
+    "end": 869,
+    "name": {
+      "en": "al-Mu'tazz",
+      "tr": "Mutazz",
+      "ar": "المعتز",
+      "sq": "Mutazzi"
+    },
+    "capital": {
+      "en": "Samarra",
+      "tr": "Samarra",
+      "ar": "سامراء",
+      "sq": "Samarra"
+    },
+    "note": {
+      "en": "al-Mu'tazz was caliph from 866 to 869, seated at Samarra.",
+      "tr": "Mutazz, 866–869 yıllarında Samarra merkezli halifedir.",
+      "ar": "المعتز خليفة بين 866 و869، ومركزه سامراء.",
+      "sq": "Mutazzi qe halife nga 866 deri në 869, me qendër në Samarra."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-muhtadi",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 869,
+    "end": 870,
+    "name": {
+      "en": "al-Muhtadi",
+      "tr": "Mühtedi",
+      "ar": "المهتدي",
+      "sq": "Muhtediu"
+    },
+    "capital": {
+      "en": "Samarra",
+      "tr": "Samarra",
+      "ar": "سامراء",
+      "sq": "Samarra"
+    },
+    "note": {
+      "en": "al-Muhtadi was caliph from 869 to 870, seated at Samarra.",
+      "tr": "Mühtedi, 869–870 yıllarında Samarra merkezli halifedir.",
+      "ar": "المهتدي خليفة بين 869 و870، ومركزه سامراء.",
+      "sq": "Muhtediu qe halife nga 869 deri në 870, me qendër në Samarra."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-mutamid",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 870,
+    "end": 892,
+    "name": {
+      "en": "al-Mu'tamid",
+      "tr": "Mutemid",
+      "ar": "المعتمد",
+      "sq": "Mutemidi"
+    },
+    "capital": {
+      "en": "Samarra",
+      "tr": "Samarra",
+      "ar": "سامراء",
+      "sq": "Samarra"
+    },
+    "note": {
+      "en": "al-Mu'tamid was caliph from 870 to 892, seated at Samarra.",
+      "tr": "Mutemid, 870–892 yıllarında Samarra merkezli halifedir.",
+      "ar": "المعتمد خليفة بين 870 و892، ومركزه سامراء.",
+      "sq": "Mutemidi qe halife nga 870 deri në 892, me qendër në Samarra."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-mutadid",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 892,
+    "end": 902,
+    "name": {
+      "en": "al-Mu'tadid",
+      "tr": "Mutazıd",
+      "ar": "المعتضد",
+      "sq": "Mutadidi"
+    },
+    "capital": {
+      "en": "Baghdad",
+      "tr": "Bağdat",
+      "ar": "بغداد",
+      "sq": "Bagdadi"
+    },
+    "note": {
+      "en": "al-Mu'tadid was caliph from 892 to 902, seated at Baghdad.",
+      "tr": "Mutazıd, 892–902 yıllarında Bağdat merkezli halifedir.",
+      "ar": "المعتضد خليفة بين 892 و902، ومركزه بغداد.",
+      "sq": "Mutadidi qe halife nga 892 deri në 902, me qendër në Bagdadi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-muktafi",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 902,
+    "end": 908,
+    "name": {
+      "en": "al-Muktafi",
+      "tr": "Müktedi",
+      "ar": "المكتفي",
+      "sq": "Muktafiu"
+    },
+    "capital": {
+      "en": "Baghdad",
+      "tr": "Bağdat",
+      "ar": "بغداد",
+      "sq": "Bagdadi"
+    },
+    "note": {
+      "en": "al-Muktafi was caliph from 902 to 908, seated at Baghdad.",
+      "tr": "Müktedi, 902–908 yıllarında Bağdat merkezli halifedir.",
+      "ar": "المكتفي خليفة بين 902 و908، ومركزه بغداد.",
+      "sq": "Muktafiu qe halife nga 902 deri në 908, me qendër në Bagdadi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-muqtadir",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 908,
+    "end": 932,
+    "name": {
+      "en": "al-Muqtadir",
+      "tr": "Muktedir",
+      "ar": "المقتدر",
+      "sq": "Muktediri"
+    },
+    "capital": {
+      "en": "Baghdad",
+      "tr": "Bağdat",
+      "ar": "بغداد",
+      "sq": "Bagdadi"
+    },
+    "note": {
+      "en": "al-Muqtadir was caliph from 908 to 932, seated at Baghdad.",
+      "tr": "Muktedir, 908–932 yıllarında Bağdat merkezli halifedir.",
+      "ar": "المقتدر خليفة بين 908 و932، ومركزه بغداد.",
+      "sq": "Muktediri qe halife nga 908 deri në 932, me qendër në Bagdadi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-qahir",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 932,
+    "end": 934,
+    "name": {
+      "en": "al-Qahir",
+      "tr": "Kahir",
+      "ar": "القاهر",
+      "sq": "Kahiri"
+    },
+    "capital": {
+      "en": "Baghdad",
+      "tr": "Bağdat",
+      "ar": "بغداد",
+      "sq": "Bagdadi"
+    },
+    "note": {
+      "en": "al-Qahir was caliph from 932 to 934, seated at Baghdad.",
+      "tr": "Kahir, 932–934 yıllarında Bağdat merkezli halifedir.",
+      "ar": "القاهر خليفة بين 932 و934، ومركزه بغداد.",
+      "sq": "Kahiri qe halife nga 932 deri në 934, me qendër në Bagdadi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-radi",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 934,
+    "end": 940,
+    "name": {
+      "en": "al-Radi",
+      "tr": "Razi",
+      "ar": "الراضي",
+      "sq": "Radiu"
+    },
+    "capital": {
+      "en": "Baghdad",
+      "tr": "Bağdat",
+      "ar": "بغداد",
+      "sq": "Bagdadi"
+    },
+    "note": {
+      "en": "al-Radi was caliph from 934 to 940, seated at Baghdad.",
+      "tr": "Razi, 934–940 yıllarında Bağdat merkezli halifedir.",
+      "ar": "الراضي خليفة بين 934 و940، ومركزه بغداد.",
+      "sq": "Radiu qe halife nga 934 deri në 940, me qendër në Bagdadi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-muttaqi",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 940,
+    "end": 944,
+    "name": {
+      "en": "al-Muttaqi",
+      "tr": "Müttaki",
+      "ar": "المتقي",
+      "sq": "Muttakiu"
+    },
+    "capital": {
+      "en": "Baghdad",
+      "tr": "Bağdat",
+      "ar": "بغداد",
+      "sq": "Bagdadi"
+    },
+    "note": {
+      "en": "al-Muttaqi was caliph from 940 to 944, seated at Baghdad.",
+      "tr": "Müttaki, 940–944 yıllarında Bağdat merkezli halifedir.",
+      "ar": "المتقي خليفة بين 940 و944، ومركزه بغداد.",
+      "sq": "Muttakiu qe halife nga 940 deri në 944, me qendër në Bagdadi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-mustakfi",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 944,
+    "end": 946,
+    "name": {
+      "en": "al-Mustakfi",
+      "tr": "Müstekfi",
+      "ar": "المستكفي",
+      "sq": "Mustekfiu"
+    },
+    "capital": {
+      "en": "Baghdad",
+      "tr": "Bağdat",
+      "ar": "بغداد",
+      "sq": "Bagdadi"
+    },
+    "note": {
+      "en": "al-Mustakfi was caliph from 944 to 946, seated at Baghdad.",
+      "tr": "Müstekfi, 944–946 yıllarında Bağdat merkezli halifedir.",
+      "ar": "المستكفي خليفة بين 944 و946، ومركزه بغداد.",
+      "sq": "Mustekfiu qe halife nga 944 deri në 946, me qendër në Bagdadi."
+    },
+    "long": {
+      "en": "In 945 the Buyid emir Mu’izz al-Dawla entered Baghdad. From then the Abbasid caliphs kept their religious office and honor but little real power, first under the Buyids and from 1055 under the Seljuks; that is why the map shows only the seat from 945.",
+      "tr": "945’te Büveyhî emiri Muizzüddevle Bağdat’a girdi. O tarihten sonra Abbasi halifeleri dinî makamlarını ve itibarlarını korudu, ama gerçek güçleri azdı; önce Büveyhîler, 1055’ten itibaren Selçuklular altında. Harita bu yüzden 945’ten sonra yalnızca merkezi gösterir.",
+      "ar": "دخل الأمير البويهي معز الدولة بغداد سنة 945. ومن ذلك الحين احتفظ الخلفاء العباسيون بمنصبهم الديني وهيبتهم دون سلطة فعلية تُذكر، أولاً تحت البويهيين ثم تحت السلاجقة منذ 1055؛ ولذلك تعرض الخريطة المقر وحده منذ 945.",
+      "sq": "Në 945 emiri buid Muizz ed-Devle hyri në Bagdad. Që nga atëherë halifët abasitë e ruajtën zyrën fetare dhe nderin, por pak pushtet real, fillimisht nën Buidët dhe nga 1055 nën Selxhukët; prandaj harta tregon vetëm qendrën pas 945."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-muti",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 946,
+    "end": 974,
+    "name": {
+      "en": "al-Muti",
+      "tr": "Muti",
+      "ar": "المطيع",
+      "sq": "Mutiu"
+    },
+    "capital": {
+      "en": "Baghdad",
+      "tr": "Bağdat",
+      "ar": "بغداد",
+      "sq": "Bagdadi"
+    },
+    "note": {
+      "en": "al-Muti was caliph from 946 to 974, seated at Baghdad.",
+      "tr": "Muti, 946–974 yıllarında Bağdat merkezli halifedir.",
+      "ar": "المطيع خليفة بين 946 و974، ومركزه بغداد.",
+      "sq": "Mutiu qe halife nga 946 deri në 974, me qendër në Bagdadi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-tai",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 974,
+    "end": 991,
+    "name": {
+      "en": "al-Ta'i",
+      "tr": "Tai",
+      "ar": "الطائع",
+      "sq": "Taiu"
+    },
+    "capital": {
+      "en": "Baghdad",
+      "tr": "Bağdat",
+      "ar": "بغداد",
+      "sq": "Bagdadi"
+    },
+    "note": {
+      "en": "al-Ta'i was caliph from 974 to 991, seated at Baghdad.",
+      "tr": "Tai, 974–991 yıllarında Bağdat merkezli halifedir.",
+      "ar": "الطائع خليفة بين 974 و991، ومركزه بغداد.",
+      "sq": "Taiu qe halife nga 974 deri në 991, me qendër në Bagdadi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-qadir",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 991,
+    "end": 1031,
+    "name": {
+      "en": "al-Qadir",
+      "tr": "Kadir",
+      "ar": "القادر",
+      "sq": "Kadiri"
+    },
+    "capital": {
+      "en": "Baghdad",
+      "tr": "Bağdat",
+      "ar": "بغداد",
+      "sq": "Bagdadi"
+    },
+    "note": {
+      "en": "al-Qadir was caliph from 991 to 1031, seated at Baghdad.",
+      "tr": "Kadir, 991–1031 yıllarında Bağdat merkezli halifedir.",
+      "ar": "القادر خليفة بين 991 و1031، ومركزه بغداد.",
+      "sq": "Kadiri qe halife nga 991 deri në 1031, me qendër në Bagdadi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-qaim",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 1031,
+    "end": 1075,
+    "name": {
+      "en": "al-Qa'im",
+      "tr": "Kaim",
+      "ar": "القائم",
+      "sq": "Kaimi"
+    },
+    "capital": {
+      "en": "Baghdad",
+      "tr": "Bağdat",
+      "ar": "بغداد",
+      "sq": "Bagdadi"
+    },
+    "note": {
+      "en": "al-Qa'im was caliph from 1031 to 1075, seated at Baghdad.",
+      "tr": "Kaim, 1031–1075 yıllarında Bağdat merkezli halifedir.",
+      "ar": "القائم خليفة بين 1031 و1075، ومركزه بغداد.",
+      "sq": "Kaimi qe halife nga 1031 deri në 1075, me qendër në Bagdadi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-muqtadi",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 1075,
+    "end": 1094,
+    "name": {
+      "en": "al-Muqtadi",
+      "tr": "Muktedi",
+      "ar": "المقتدي",
+      "sq": "Muktediu"
+    },
+    "capital": {
+      "en": "Baghdad",
+      "tr": "Bağdat",
+      "ar": "بغداد",
+      "sq": "Bagdadi"
+    },
+    "note": {
+      "en": "al-Muqtadi was caliph from 1075 to 1094, seated at Baghdad.",
+      "tr": "Muktedi, 1075–1094 yıllarında Bağdat merkezli halifedir.",
+      "ar": "المقتدي خليفة بين 1075 و1094، ومركزه بغداد.",
+      "sq": "Muktediu qe halife nga 1075 deri në 1094, me qendër në Bagdadi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-mustazhir",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 1094,
+    "end": 1118,
+    "name": {
+      "en": "al-Mustazhir",
+      "tr": "Müstazhir",
+      "ar": "المستظهر",
+      "sq": "Mustazhiri"
+    },
+    "capital": {
+      "en": "Baghdad",
+      "tr": "Bağdat",
+      "ar": "بغداد",
+      "sq": "Bagdadi"
+    },
+    "note": {
+      "en": "al-Mustazhir was caliph from 1094 to 1118, seated at Baghdad.",
+      "tr": "Müstazhir, 1094–1118 yıllarında Bağdat merkezli halifedir.",
+      "ar": "المستظهر خليفة بين 1094 و1118، ومركزه بغداد.",
+      "sq": "Mustazhiri qe halife nga 1094 deri në 1118, me qendër në Bagdadi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-mustarshid",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 1118,
+    "end": 1135,
+    "name": {
+      "en": "al-Mustarshid",
+      "tr": "Müsterşid",
+      "ar": "المسترشد",
+      "sq": "Mustershidi"
+    },
+    "capital": {
+      "en": "Baghdad",
+      "tr": "Bağdat",
+      "ar": "بغداد",
+      "sq": "Bagdadi"
+    },
+    "note": {
+      "en": "al-Mustarshid was caliph from 1118 to 1135, seated at Baghdad.",
+      "tr": "Müsterşid, 1118–1135 yıllarında Bağdat merkezli halifedir.",
+      "ar": "المسترشد خليفة بين 1118 و1135، ومركزه بغداد.",
+      "sq": "Mustershidi qe halife nga 1118 deri në 1135, me qendër në Bagdadi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-rashid-abbasid",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 1135,
+    "end": 1136,
+    "name": {
+      "en": "al-Rashid",
+      "tr": "Raşid",
+      "ar": "الراشد",
+      "sq": "Rashidi"
+    },
+    "capital": {
+      "en": "Baghdad",
+      "tr": "Bağdat",
+      "ar": "بغداد",
+      "sq": "Bagdadi"
+    },
+    "note": {
+      "en": "al-Rashid was caliph from 1135 to 1136, seated at Baghdad.",
+      "tr": "Raşid, 1135–1136 yıllarında Bağdat merkezli halifedir.",
+      "ar": "الراشد خليفة بين 1135 و1136، ومركزه بغداد.",
+      "sq": "Rashidi qe halife nga 1135 deri në 1136, me qendër në Bagdadi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-muqtafi",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 1136,
+    "end": 1160,
+    "name": {
+      "en": "al-Muqtafi",
+      "tr": "Muktefi",
+      "ar": "المقتفي",
+      "sq": "Muktefiu"
+    },
+    "capital": {
+      "en": "Baghdad",
+      "tr": "Bağdat",
+      "ar": "بغداد",
+      "sq": "Bagdadi"
+    },
+    "note": {
+      "en": "al-Muqtafi was caliph from 1136 to 1160, seated at Baghdad.",
+      "tr": "Muktefi, 1136–1160 yıllarında Bağdat merkezli halifedir.",
+      "ar": "المقتفي خليفة بين 1136 و1160، ومركزه بغداد.",
+      "sq": "Muktefiu qe halife nga 1136 deri në 1160, me qendër në Bagdadi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-mustanjid",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 1160,
+    "end": 1170,
+    "name": {
+      "en": "al-Mustanjid",
+      "tr": "Müstenjid",
+      "ar": "المستنجد",
+      "sq": "Mustenxhidi"
+    },
+    "capital": {
+      "en": "Baghdad",
+      "tr": "Bağdat",
+      "ar": "بغداد",
+      "sq": "Bagdadi"
+    },
+    "note": {
+      "en": "al-Mustanjid was caliph from 1160 to 1170, seated at Baghdad.",
+      "tr": "Müstenjid, 1160–1170 yıllarında Bağdat merkezli halifedir.",
+      "ar": "المستنجد خليفة بين 1160 و1170، ومركزه بغداد.",
+      "sq": "Mustenxhidi qe halife nga 1160 deri në 1170, me qendër në Bagdadi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-mustadi",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 1170,
+    "end": 1180,
+    "name": {
+      "en": "al-Mustadi",
+      "tr": "Müstazı",
+      "ar": "المستضيء",
+      "sq": "Mustadiu"
+    },
+    "capital": {
+      "en": "Baghdad",
+      "tr": "Bağdat",
+      "ar": "بغداد",
+      "sq": "Bagdadi"
+    },
+    "note": {
+      "en": "al-Mustadi was caliph from 1170 to 1180, seated at Baghdad.",
+      "tr": "Müstazı, 1170–1180 yıllarında Bağdat merkezli halifedir.",
+      "ar": "المستضيء خليفة بين 1170 و1180، ومركزه بغداد.",
+      "sq": "Mustadiu qe halife nga 1170 deri në 1180, me qendër në Bagdadi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-nasir",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 1180,
+    "end": 1225,
+    "name": {
+      "en": "al-Nasir",
+      "tr": "Nasır",
+      "ar": "الناصر",
+      "sq": "Nasiri"
+    },
+    "capital": {
+      "en": "Baghdad",
+      "tr": "Bağdat",
+      "ar": "بغداد",
+      "sq": "Bagdadi"
+    },
+    "note": {
+      "en": "al-Nasir was caliph from 1180 to 1225, seated at Baghdad.",
+      "tr": "Nasır, 1180–1225 yıllarında Bağdat merkezli halifedir.",
+      "ar": "الناصر خليفة بين 1180 و1225، ومركزه بغداد.",
+      "sq": "Nasiri qe halife nga 1180 deri në 1225, me qendër në Bagdadi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-zahir",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 1225,
+    "end": 1226,
+    "name": {
+      "en": "al-Zahir",
+      "tr": "Zahir",
+      "ar": "الظاهر",
+      "sq": "Dhahiri"
+    },
+    "capital": {
+      "en": "Baghdad",
+      "tr": "Bağdat",
+      "ar": "بغداد",
+      "sq": "Bagdadi"
+    },
+    "note": {
+      "en": "al-Zahir was caliph from 1225 to 1226, seated at Baghdad.",
+      "tr": "Zahir, 1225–1226 yıllarında Bağdat merkezli halifedir.",
+      "ar": "الظاهر خليفة بين 1225 و1226، ومركزه بغداد.",
+      "sq": "Dhahiri qe halife nga 1225 deri në 1226, me qendër në Bagdadi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-mustansir",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 1226,
+    "end": 1242,
+    "name": {
+      "en": "al-Mustansir",
+      "tr": "Müstansır",
+      "ar": "المستنصر",
+      "sq": "Mustansiri"
+    },
+    "capital": {
+      "en": "Baghdad",
+      "tr": "Bağdat",
+      "ar": "بغداد",
+      "sq": "Bagdadi"
+    },
+    "note": {
+      "en": "al-Mustansir was caliph from 1226 to 1242, seated at Baghdad.",
+      "tr": "Müstansır, 1226–1242 yıllarında Bağdat merkezli halifedir.",
+      "ar": "المستنصر خليفة بين 1226 و1242، ومركزه بغداد.",
+      "sq": "Mustansiri qe halife nga 1226 deri në 1242, me qendër në Bagdadi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-mustasim",
+    "line": "main",
+    "role": "caliph",
+    "realm": "abbasid",
+    "start": 1242,
+    "end": 1258,
+    "name": {
+      "en": "al-Musta'sim",
+      "tr": "Mustasım",
+      "ar": "المستعصم",
+      "sq": "Mustasimi"
+    },
+    "capital": {
+      "en": "Baghdad",
+      "tr": "Bağdat",
+      "ar": "بغداد",
+      "sq": "Bagdadi"
+    },
+    "note": {
+      "en": "al-Musta'sim was caliph from 1242 to 1258, seated at Baghdad.",
+      "tr": "Mustasım, 1242–1258 yıllarında Bağdat merkezli halifedir.",
+      "ar": "المستعصم خليفة بين 1242 و1258، ومركزه بغداد.",
+      "sq": "Mustasimi qe halife nga 1242 deri në 1258, me qendër në Bagdadi."
+    },
+    "long": {
+      "en": "al-Musta'sim was the last Abbasid caliph in Baghdad. The city fell in 1258, and the main seat stood empty until a caliph was named in Cairo.",
+      "tr": "Mustasım, Bağdat’taki son Abbasi halifesidir. Şehir 1258’de düştü; Kahire’de bir halife anılana kadar asıl makam boş kaldı.",
+      "ar": "المستعصم آخر خلفاء بني العباس في بغداد. سقطت المدينة سنة 1258، وبقي المقعد الرئيس خالياً حتى سُمّي خليفة في القاهرة.",
+      "sq": "Mustasimi ishte halifi i fundit abasit në Bagdad. Qyteti ra më 1258 dhe selia kryesore mbeti bosh derisa u emërua një halife në Kajro."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-mustansir-ii",
+    "line": "main",
+    "role": "caliph",
+    "realm": "cairo",
+    "start": 1261,
+    "end": 1262,
+    "name": {
+      "en": "al-Mustansir II",
+      "tr": "II. Müstansır",
+      "ar": "المستنصر الثاني",
+      "sq": "Mustansiri II"
+    },
+    "capital": {
+      "en": "Cairo",
+      "tr": "Kahire",
+      "ar": "القاهرة",
+      "sq": "Kajro"
+    },
+    "note": {
+      "en": "al-Mustansir II was caliph from 1261 to 1262, seated at Cairo.",
+      "tr": "II. Müstansır, 1261–1262 yıllarında Kahire merkezli halifedir.",
+      "ar": "المستنصر الثاني خليفة بين 1261 و1262، ومركزه القاهرة.",
+      "sq": "Mustansiri II qe halife nga 1261 deri në 1262, me qendër në Kajro."
+    },
+    "long": {
+      "en": "Baibars installed al-Mustansir II in Cairo in 1261 to give his Mamluk sultanate religious legitimacy. The Cairo caliphs were ceremonial figures; real power lay with the sultans, and the area drawn here is the Mamluk realm that sheltered them.",
+      "tr": "Baybars, Memlük sultanlığına dinî meşruiyet kazandırmak için 1261’de II. Müstansır’ı Kahire’de halife ilan etti. Kahire halifeleri törensel kişilerdi; asıl iktidar sultanlardaydı ve burada çizilen alan onları barındıran Memlük ülkesidir.",
+      "ar": "نصّب بيبرس المستنصر الثاني في القاهرة سنة 1261 ليمنح سلطنته المملوكية شرعية دينية. وكان خلفاء القاهرة رموزاً شرفية، والسلطة الفعلية بيد السلاطين، والرقعة المرسومة هنا هي الدولة المملوكية التي احتضنتهم.",
+      "sq": "Bajbarsi e instaloi Mustansirin II në Kajro më 1261 për t’i dhënë sulltanatit të tij mamluk legjitimitet fetar. Halifët e Kajros ishin figura ceremoniale; pushteti real ishte te sulltanët dhe zona e vizatuar këtu është shteti mamluk që i strehoi."
+    },
+    "contested": true,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-hakim-i",
+    "line": "main",
+    "role": "caliph",
+    "realm": "cairo",
+    "start": 1262,
+    "end": 1302,
+    "name": {
+      "en": "al-Hakim I",
+      "tr": "I. Hakim",
+      "ar": "الحاكم",
+      "sq": "Hakimi I"
+    },
+    "capital": {
+      "en": "Cairo",
+      "tr": "Kahire",
+      "ar": "القاهرة",
+      "sq": "Kajro"
+    },
+    "note": {
+      "en": "al-Hakim I was caliph from 1262 to 1302, seated at Cairo.",
+      "tr": "I. Hakim, 1262–1302 yıllarında Kahire merkezli halifedir.",
+      "ar": "الحاكم خليفة بين 1262 و1302، ومركزه القاهرة.",
+      "sq": "Hakimi I qe halife nga 1262 deri në 1302, me qendër në Kajro."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-mustakfi-i",
+    "line": "main",
+    "role": "caliph",
+    "realm": "cairo",
+    "start": 1302,
+    "end": 1340,
+    "name": {
+      "en": "al-Mustakfi I",
+      "tr": "I. Müstekfi",
+      "ar": "المستكفي",
+      "sq": "Mustekfiu I"
+    },
+    "capital": {
+      "en": "Cairo",
+      "tr": "Kahire",
+      "ar": "القاهرة",
+      "sq": "Kajro"
+    },
+    "note": {
+      "en": "al-Mustakfi I was caliph from 1302 to 1340, seated at Cairo.",
+      "tr": "I. Müstekfi, 1302–1340 yıllarında Kahire merkezli halifedir.",
+      "ar": "المستكفي خليفة بين 1302 و1340، ومركزه القاهرة.",
+      "sq": "Mustekfiu I qe halife nga 1302 deri në 1340, me qendër në Kajro."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-wathiq-i",
+    "line": "main",
+    "role": "caliph",
+    "realm": "cairo",
+    "start": 1340,
+    "end": 1341,
+    "name": {
+      "en": "al-Wathiq I",
+      "tr": "I. Vasık",
+      "ar": "الواثق",
+      "sq": "Vathiku I"
+    },
+    "capital": {
+      "en": "Cairo",
+      "tr": "Kahire",
+      "ar": "القاهرة",
+      "sq": "Kajro"
+    },
+    "note": {
+      "en": "al-Wathiq I was caliph from 1340 to 1341, seated at Cairo.",
+      "tr": "I. Vasık, 1340–1341 yıllarında Kahire merkezli halifedir.",
+      "ar": "الواثق خليفة بين 1340 و1341، ومركزه القاهرة.",
+      "sq": "Vathiku I qe halife nga 1340 deri në 1341, me qendër në Kajro."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-hakim-ii",
+    "line": "main",
+    "role": "caliph",
+    "realm": "cairo",
+    "start": 1341,
+    "end": 1352,
+    "name": {
+      "en": "al-Hakim II",
+      "tr": "II. Hakim",
+      "ar": "الحاكم الثاني",
+      "sq": "Hakimi II"
+    },
+    "capital": {
+      "en": "Cairo",
+      "tr": "Kahire",
+      "ar": "القاهرة",
+      "sq": "Kajro"
+    },
+    "note": {
+      "en": "al-Hakim II was caliph from 1341 to 1352, seated at Cairo.",
+      "tr": "II. Hakim, 1341–1352 yıllarında Kahire merkezli halifedir.",
+      "ar": "الحاكم الثاني خليفة بين 1341 و1352، ومركزه القاهرة.",
+      "sq": "Hakimi II qe halife nga 1341 deri në 1352, me qendër në Kajro."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-mutadid-i",
+    "line": "main",
+    "role": "caliph",
+    "realm": "cairo",
+    "start": 1352,
+    "end": 1362,
+    "name": {
+      "en": "al-Mu'tadid I",
+      "tr": "I. Mutazıd",
+      "ar": "المعتضد",
+      "sq": "Mutadidi I"
+    },
+    "capital": {
+      "en": "Cairo",
+      "tr": "Kahire",
+      "ar": "القاهرة",
+      "sq": "Kajro"
+    },
+    "note": {
+      "en": "al-Mu'tadid I was caliph from 1352 to 1362, seated at Cairo.",
+      "tr": "I. Mutazıd, 1352–1362 yıllarında Kahire merkezli halifedir.",
+      "ar": "المعتضد خليفة بين 1352 و1362، ومركزه القاهرة.",
+      "sq": "Mutadidi I qe halife nga 1352 deri në 1362, me qendër në Kajro."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-mutawakkil-i",
+    "line": "main",
+    "role": "caliph",
+    "realm": "cairo",
+    "start": 1362,
+    "end": 1383,
+    "name": {
+      "en": "al-Mutawakkil I",
+      "tr": "I. Mütevekkil",
+      "ar": "المتوكل",
+      "sq": "Mutevekkili I"
+    },
+    "capital": {
+      "en": "Cairo",
+      "tr": "Kahire",
+      "ar": "القاهرة",
+      "sq": "Kajro"
+    },
+    "note": {
+      "en": "al-Mutawakkil I was caliph from 1362 to 1383, seated at Cairo.",
+      "tr": "I. Mütevekkil, 1362–1383 yıllarında Kahire merkezli halifedir.",
+      "ar": "المتوكل خليفة بين 1362 و1383، ومركزه القاهرة.",
+      "sq": "Mutevekkili I qe halife nga 1362 deri në 1383, me qendër në Kajro."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-wathiq-ii",
+    "line": "main",
+    "role": "caliph",
+    "realm": "cairo",
+    "start": 1383,
+    "end": 1386,
+    "name": {
+      "en": "al-Wathiq II",
+      "tr": "II. Vasık",
+      "ar": "الواثق الثاني",
+      "sq": "Vathiku II"
+    },
+    "capital": {
+      "en": "Cairo",
+      "tr": "Kahire",
+      "ar": "القاهرة",
+      "sq": "Kajro"
+    },
+    "note": {
+      "en": "al-Wathiq II was caliph from 1383 to 1386, seated at Cairo.",
+      "tr": "II. Vasık, 1383–1386 yıllarında Kahire merkezli halifedir.",
+      "ar": "الواثق الثاني خليفة بين 1383 و1386، ومركزه القاهرة.",
+      "sq": "Vathiku II qe halife nga 1383 deri në 1386, me qendër në Kajro."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-mutasim-cairo",
+    "line": "main",
+    "role": "caliph",
+    "realm": "cairo",
+    "start": 1386,
+    "end": 1389,
+    "name": {
+      "en": "al-Mu'tasim",
+      "tr": "Mutasım",
+      "ar": "المعتصم",
+      "sq": "Mutasimi"
+    },
+    "capital": {
+      "en": "Cairo",
+      "tr": "Kahire",
+      "ar": "القاهرة",
+      "sq": "Kajro"
+    },
+    "note": {
+      "en": "al-Mu'tasim was caliph from 1386 to 1389, seated at Cairo.",
+      "tr": "Mutasım, 1386–1389 yıllarında Kahire merkezli halifedir.",
+      "ar": "المعتصم خليفة بين 1386 و1389، ومركزه القاهرة.",
+      "sq": "Mutasimi qe halife nga 1386 deri në 1389, me qendër në Kajro."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-mutawakkil-restored",
+    "line": "main",
+    "role": "caliph",
+    "realm": "cairo",
+    "start": 1389,
+    "end": 1406,
+    "name": {
+      "en": "al-Mutawakkil I",
+      "tr": "I. Mütevekkil",
+      "ar": "المتوكل",
+      "sq": "Mutevekkili I"
+    },
+    "capital": {
+      "en": "Cairo",
+      "tr": "Kahire",
+      "ar": "القاهرة",
+      "sq": "Kajro"
+    },
+    "note": {
+      "en": "al-Mutawakkil I was caliph from 1389 to 1406, seated at Cairo.",
+      "tr": "I. Mütevekkil, 1389–1406 yıllarında Kahire merkezli halifedir.",
+      "ar": "المتوكل خليفة بين 1389 و1406، ومركزه القاهرة.",
+      "sq": "Mutevekkili I qe halife nga 1389 deri në 1406, me qendër në Kajro."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-mustain-cairo",
+    "line": "main",
+    "role": "caliph",
+    "realm": "cairo",
+    "start": 1406,
+    "end": 1414,
+    "name": {
+      "en": "al-Musta'in",
+      "tr": "Müstain",
+      "ar": "المستعين",
+      "sq": "Mustaini"
+    },
+    "capital": {
+      "en": "Cairo",
+      "tr": "Kahire",
+      "ar": "القاهرة",
+      "sq": "Kajro"
+    },
+    "note": {
+      "en": "al-Musta'in was caliph from 1406 to 1414, seated at Cairo.",
+      "tr": "Müstain, 1406–1414 yıllarında Kahire merkezli halifedir.",
+      "ar": "المستعين خليفة بين 1406 و1414، ومركزه القاهرة.",
+      "sq": "Mustaini qe halife nga 1406 deri në 1414, me qendër në Kajro."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-mutadid-ii",
+    "line": "main",
+    "role": "caliph",
+    "realm": "cairo",
+    "start": 1414,
+    "end": 1441,
+    "name": {
+      "en": "al-Mu'tadid II",
+      "tr": "II. Mutazıd",
+      "ar": "المعتضد الثاني",
+      "sq": "Mutadidi II"
+    },
+    "capital": {
+      "en": "Cairo",
+      "tr": "Kahire",
+      "ar": "القاهرة",
+      "sq": "Kajro"
+    },
+    "note": {
+      "en": "al-Mu'tadid II was caliph from 1414 to 1441, seated at Cairo.",
+      "tr": "II. Mutazıd, 1414–1441 yıllarında Kahire merkezli halifedir.",
+      "ar": "المعتضد الثاني خليفة بين 1414 و1441، ومركزه القاهرة.",
+      "sq": "Mutadidi II qe halife nga 1414 deri në 1441, me qendër në Kajro."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-mustakfi-ii",
+    "line": "main",
+    "role": "caliph",
+    "realm": "cairo",
+    "start": 1441,
+    "end": 1451,
+    "name": {
+      "en": "al-Mustakfi II",
+      "tr": "II. Müstekfi",
+      "ar": "المستكفي الثاني",
+      "sq": "Mustekfiu II"
+    },
+    "capital": {
+      "en": "Cairo",
+      "tr": "Kahire",
+      "ar": "القاهرة",
+      "sq": "Kajro"
+    },
+    "note": {
+      "en": "al-Mustakfi II was caliph from 1441 to 1451, seated at Cairo.",
+      "tr": "II. Müstekfi, 1441–1451 yıllarında Kahire merkezli halifedir.",
+      "ar": "المستكفي الثاني خليفة بين 1441 و1451، ومركزه القاهرة.",
+      "sq": "Mustekfiu II qe halife nga 1441 deri në 1451, me qendër në Kajro."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-qaim-cairo",
+    "line": "main",
+    "role": "caliph",
+    "realm": "cairo",
+    "start": 1451,
+    "end": 1455,
+    "name": {
+      "en": "al-Qa'im",
+      "tr": "Kaim",
+      "ar": "القائم",
+      "sq": "Kaimi"
+    },
+    "capital": {
+      "en": "Cairo",
+      "tr": "Kahire",
+      "ar": "القاهرة",
+      "sq": "Kajro"
+    },
+    "note": {
+      "en": "al-Qa'im was caliph from 1451 to 1455, seated at Cairo.",
+      "tr": "Kaim, 1451–1455 yıllarında Kahire merkezli halifedir.",
+      "ar": "القائم خليفة بين 1451 و1455، ومركزه القاهرة.",
+      "sq": "Kaimi qe halife nga 1451 deri në 1455, me qendër në Kajro."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-mustanjid-cairo",
+    "line": "main",
+    "role": "caliph",
+    "realm": "cairo",
+    "start": 1455,
+    "end": 1479,
+    "name": {
+      "en": "al-Mustanjid",
+      "tr": "Müstenjid",
+      "ar": "المستنجد",
+      "sq": "Mustenxhidi"
+    },
+    "capital": {
+      "en": "Cairo",
+      "tr": "Kahire",
+      "ar": "القاهرة",
+      "sq": "Kajro"
+    },
+    "note": {
+      "en": "al-Mustanjid was caliph from 1455 to 1479, seated at Cairo.",
+      "tr": "Müstenjid, 1455–1479 yıllarında Kahire merkezli halifedir.",
+      "ar": "المستنجد خليفة بين 1455 و1479، ومركزه القاهرة.",
+      "sq": "Mustenxhidi qe halife nga 1455 deri në 1479, me qendër në Kajro."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-mutawakkil-ii",
+    "line": "main",
+    "role": "caliph",
+    "realm": "cairo",
+    "start": 1479,
+    "end": 1497,
+    "name": {
+      "en": "al-Mutawakkil II",
+      "tr": "II. Mütevekkil",
+      "ar": "المتوكل الثاني",
+      "sq": "Mutevekkili II"
+    },
+    "capital": {
+      "en": "Cairo",
+      "tr": "Kahire",
+      "ar": "القاهرة",
+      "sq": "Kajro"
+    },
+    "note": {
+      "en": "al-Mutawakkil II was caliph from 1479 to 1497, seated at Cairo.",
+      "tr": "II. Mütevekkil, 1479–1497 yıllarında Kahire merkezli halifedir.",
+      "ar": "المتوكل الثاني خليفة بين 1479 و1497، ومركزه القاهرة.",
+      "sq": "Mutevekkili II qe halife nga 1479 deri në 1497, me qendër në Kajro."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-mustamsik",
+    "line": "main",
+    "role": "caliph",
+    "realm": "cairo",
+    "start": 1497,
+    "end": 1508,
+    "name": {
+      "en": "al-Mustamsik",
+      "tr": "Müstamsık",
+      "ar": "المستمسك",
+      "sq": "Mustemsiku"
+    },
+    "capital": {
+      "en": "Cairo",
+      "tr": "Kahire",
+      "ar": "القاهرة",
+      "sq": "Kajro"
+    },
+    "note": {
+      "en": "al-Mustamsik was caliph from 1497 to 1508, seated at Cairo.",
+      "tr": "Müstamsık, 1497–1508 yıllarında Kahire merkezli halifedir.",
+      "ar": "المستمسك خليفة بين 1497 و1508، ومركزه القاهرة.",
+      "sq": "Mustemsiku qe halife nga 1497 deri në 1508, me qendër në Kajro."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "al-mutawakkil-iii",
+    "line": "main",
+    "role": "caliph",
+    "realm": "cairo",
+    "start": 1508,
+    "end": 1517,
+    "name": {
+      "en": "al-Mutawakkil III",
+      "tr": "III. Mütevekkil",
+      "ar": "المتوكل الثالث",
+      "sq": "Mutevekkili III"
+    },
+    "capital": {
+      "en": "Cairo",
+      "tr": "Kahire",
+      "ar": "القاهرة",
+      "sq": "Kajro"
+    },
+    "note": {
+      "en": "al-Mutawakkil III was caliph from 1508 to 1517, seated at Cairo.",
+      "tr": "III. Mütevekkil, 1508–1517 yıllarında Kahire merkezli halifedir.",
+      "ar": "المتوكل الثالث خليفة بين 1508 و1517، ومركزه القاهرة.",
+      "sq": "Mutevekkili III qe halife nga 1508 deri në 1517, me qendër në Kajro."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Abbâsîler"
+      }
+    ]
+  },
+  {
+    "id": "selim-i",
+    "line": "main",
+    "role": "caliph",
+    "realm": "ottoman",
+    "start": 1517,
+    "end": 1520,
+    "name": {
+      "en": "Selim I",
+      "tr": "Yavuz Sultan Selim",
+      "ar": "سليم الأول",
+      "sq": "Selimi I"
+    },
+    "capital": {
+      "en": "Istanbul",
+      "tr": "İstanbul",
+      "ar": "إسطنبول",
+      "sq": "Stambolli"
+    },
+    "note": {
+      "en": "Selim I was caliph from 1517 to 1520, seated at Istanbul.",
+      "tr": "Yavuz Sultan Selim, 1517–1520 yıllarında İstanbul merkezli halifedir.",
+      "ar": "سليم الأول خليفة بين 1517 و1520، ومركزه إسطنبول.",
+      "sq": "Selimi I qe halife nga 1517 deri në 1520, me qendër në Stambolli."
+    },
+    "long": {
+      "en": "Selim I conquered Syria and Egypt in 1516–1517, took control of the Hijaz, and took the title Servant of the Two Sanctuaries. Later Ottoman tradition says the last Abbasid caliph in Cairo, al-Mutawakkil III, handed the office to him; historians find no contemporary evidence of a formal transfer, and the Ottomans stressed the caliphal claim mainly from the 18th century on. This atlas lists the Ottoman sultans as caliphs from 1517 because that is the traditional and widespread count.",
+      "tr": "Yavuz Sultan Selim 1516–1517’de Suriye’yi ve Mısır’ı fethetti, Hicaz’ı denetimine aldı ve Hâdimü’l-Haremeyn unvanını aldı. Sonraki Osmanlı anlatısı, Kahire’deki son Abbasi halifesi III. Mütevekkil’in makamı ona devrettiğini söyler; tarihçiler resmî bir devre dair çağdaş bir kanıt bulamaz ve Osmanlılar halifelik iddiasını esas olarak 18. yüzyıldan sonra öne çıkardı. Bu atlas, geleneksel ve yaygın sayım öyle olduğu için Osmanlı padişahlarını 1517’den itibaren halife olarak listeler.",
+      "ar": "فتح سليم الأول الشام ومصر في 1516–1517 وبسط نفوذه على الحجاز واتخذ لقب خادم الحرمين الشريفين. وتروي الرواية العثمانية المتأخرة أن آخر خلفاء بني العباس في القاهرة، المتوكل الثالث، تنازل له عن المنصب؛ ولا يجد المؤرخون دليلاً معاصراً على تنازل رسمي، وإنما برز ادعاء الخلافة عند العثمانيين خصوصاً منذ القرن الثامن عشر. ويعدّ هذا الأطلس السلاطين العثمانيين خلفاء منذ 1517 لأن ذلك هو العدّ التقليدي الشائع.",
+      "sq": "Selimi I pushtoi Sirinë dhe Egjiptin në 1516–1517, mori nën kontroll Hixhazin dhe mori titullin Shërbëtor i dy Haremeve. Tradita e mëvonshme osmane thotë se halifi i fundit abasit në Kajro, Mutevekkili III, ia dorëzoi zyrën; historianët nuk gjejnë dëshmi bashkëkohore për një dorëzim zyrtar dhe osmanët e theksuan pretendimin e hilafetit sidomos nga shekulli XVIII. Ky atlas i rendit sulltanët osmanë si halifë nga 1517 sepse ky është numërimi tradicional dhe i përhapur."
+    },
+    "contested": true,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      },
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hilâfet"
+      }
+    ],
+    "views": [
+      {
+        "perspective": {
+          "en": "Traditional Ottoman account",
+          "tr": "Geleneksel Osmanlı anlatısı",
+          "ar": "الرواية العثمانية التقليدية",
+          "sq": "Rrëfimi tradicional osman"
+        },
+        "text": {
+          "en": "In Cairo in 1517 the last Abbasid caliph, al-Mutawakkil III, formally handed the caliphate to Selim I, and the Prophet’s relics were taken to Istanbul as its sign.",
+          "tr": "1517’de Kahire’de son Abbâsî halifesi III. Mütevekkil hilâfeti resmen Yavuz Sultan Selim’e devretti; bunun nişanesi olarak mukaddes emanetler İstanbul’a getirildi.",
+          "ar": "في القاهرة سنة 1517 سلّم آخر الخلفاء العباسيين المتوكل الثالث الخلافةَ رسمياً إلى سليم الأول، ونُقلت الأمانات النبوية إلى إسطنبول علامةً على ذلك.",
+          "sq": "Në Kajro më 1517 halifi i fundit abasit, Mutevekili III, ia dorëzoi zyrtarisht hilafetin Selimit I, dhe relikat e Pejgamberit u çuan në Stamboll si shenjë e saj."
+        },
+        "source": {
+          "work": "Tableau général de l’Empire othoman",
+          "author": "Ignatius Mouradgea d’Ohsson",
+          "year": 1787
+        }
+      },
+      {
+        "perspective": {
+          "en": "Most modern historians",
+          "tr": "Modern tarihçilerin çoğu",
+          "ar": "أغلب المؤرخين المعاصرين",
+          "sq": "Shumica e historianëve modernë"
+        },
+        "text": {
+          "en": "No source from 1517 records a transfer; the story first appears in writing in the eighteenth century. Ottoman sultans used the title of caliph before and after 1517, and it gained international weight only with the treaty of 1774.",
+          "tr": "1517’ye ait hiçbir kaynak bir devirden söz etmez; hikâye ilk kez XVIII. yüzyılda yazıya geçer. Osmanlı padişahları halife unvanını 1517’den önce de sonra da kullandı; unvan uluslararası ağırlığını ancak 1774 antlaşmasıyla kazandı.",
+          "ar": "لا يذكر أي مصدر من سنة 1517 انتقالاً للخلافة، وأول ما دُوّنت القصة في القرن الثامن عشر. استعمل السلاطين العثمانيون لقب الخليفة قبل 1517 وبعدها، ولم يكتسب ثقلاً دولياً إلا بمعاهدة 1774.",
+          "sq": "Asnjë burim i vitit 1517 nuk shënon një dorëzim; historia shfaqet me shkrim për herë të parë në shekullin XVIII. Sulltanët osmanë e përdorën titullin e halifit para dhe pas 1517-s, dhe ai fitoi peshë ndërkombëtare vetëm me traktatin e 1774-s."
+        },
+        "source": {
+          "work": "The Caliphate",
+          "author": "Thomas W. Arnold",
+          "year": 1924
+        }
+      }
+    ]
+  },
+  {
+    "id": "suleiman-i",
+    "line": "main",
+    "role": "caliph",
+    "realm": "ottoman",
+    "start": 1520,
+    "end": 1566,
+    "name": {
+      "en": "Süleyman I",
+      "tr": "Kanuni Sultan Süleyman",
+      "ar": "سليمان القانوني",
+      "sq": "Sulejmani"
+    },
+    "capital": {
+      "en": "Istanbul",
+      "tr": "İstanbul",
+      "ar": "إسطنبول",
+      "sq": "Stambolli"
+    },
+    "note": {
+      "en": "Süleyman I was caliph from 1520 to 1566, seated at Istanbul.",
+      "tr": "Kanuni Sultan Süleyman, 1520–1566 yıllarında İstanbul merkezli halifedir.",
+      "ar": "سليمان القانوني خليفة بين 1520 و1566، ومركزه إسطنبول.",
+      "sq": "Sulejmani qe halife nga 1520 deri në 1566, me qendër në Stambolli."
+    },
+    "long": {
+      "en": "Under Süleyman the Ottoman caliphate reached from Hungary to Yemen: the Balkans, Anatolia, Iraq, the Levant, Egypt, the Hijaz, and the Maghreb coast.",
+      "tr": "Süleyman zamanında Osmanlı hilafeti Macaristan’dan Yemen’e uzanır: Balkanlar, Anadolu, Irak, Şam, Mısır, Hicaz ve Mağrip kıyısı.",
+      "ar": "في زمن سليمان بلغت الخلافة العثمانية من المجر إلى اليمن: البلقان والأناضول والعراق والشام ومصر والحجاز وساحل المغرب.",
+      "sq": "Nën Sulejmanin hilafeti osman arrin nga Hungaria në Jemen: Ballkani, Anadolli, Iraku, Shami, Egjipti, Hixhazi dhe bregu i Magrebit."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      },
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hilâfet"
+      }
+    ]
+  },
+  {
+    "id": "selim-ii",
+    "line": "main",
+    "role": "caliph",
+    "realm": "ottoman",
+    "start": 1566,
+    "end": 1574,
+    "name": {
+      "en": "Selim II",
+      "tr": "II. Selim",
+      "ar": "سليم الثاني",
+      "sq": "Selimi II"
+    },
+    "capital": {
+      "en": "Istanbul",
+      "tr": "İstanbul",
+      "ar": "إسطنبول",
+      "sq": "Stambolli"
+    },
+    "note": {
+      "en": "Selim II was caliph from 1566 to 1574, seated at Istanbul.",
+      "tr": "II. Selim, 1566–1574 yıllarında İstanbul merkezli halifedir.",
+      "ar": "سليم الثاني خليفة بين 1566 و1574، ومركزه إسطنبول.",
+      "sq": "Selimi II qe halife nga 1566 deri në 1574, me qendër në Stambolli."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      },
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hilâfet"
+      }
+    ]
+  },
+  {
+    "id": "murad-iii",
+    "line": "main",
+    "role": "caliph",
+    "realm": "ottoman",
+    "start": 1574,
+    "end": 1595,
+    "name": {
+      "en": "Murad III",
+      "tr": "III. Murad",
+      "ar": "مراد الثالث",
+      "sq": "Muradi III"
+    },
+    "capital": {
+      "en": "Istanbul",
+      "tr": "İstanbul",
+      "ar": "إسطنبول",
+      "sq": "Stambolli"
+    },
+    "note": {
+      "en": "Murad III was caliph from 1574 to 1595, seated at Istanbul.",
+      "tr": "III. Murad, 1574–1595 yıllarında İstanbul merkezli halifedir.",
+      "ar": "مراد الثالث خليفة بين 1574 و1595، ومركزه إسطنبول.",
+      "sq": "Muradi III qe halife nga 1574 deri në 1595, me qendër në Stambolli."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      },
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hilâfet"
+      }
+    ]
+  },
+  {
+    "id": "mehmed-iii",
+    "line": "main",
+    "role": "caliph",
+    "realm": "ottoman",
+    "start": 1595,
+    "end": 1603,
+    "name": {
+      "en": "Mehmed III",
+      "tr": "III. Mehmed",
+      "ar": "محمد الثالث",
+      "sq": "Mehmedi III"
+    },
+    "capital": {
+      "en": "Istanbul",
+      "tr": "İstanbul",
+      "ar": "إسطنبول",
+      "sq": "Stambolli"
+    },
+    "note": {
+      "en": "Mehmed III was caliph from 1595 to 1603, seated at Istanbul.",
+      "tr": "III. Mehmed, 1595–1603 yıllarında İstanbul merkezli halifedir.",
+      "ar": "محمد الثالث خليفة بين 1595 و1603، ومركزه إسطنبول.",
+      "sq": "Mehmedi III qe halife nga 1595 deri në 1603, me qendër në Stambolli."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      },
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hilâfet"
+      }
+    ]
+  },
+  {
+    "id": "ahmed-i",
+    "line": "main",
+    "role": "caliph",
+    "realm": "ottoman",
+    "start": 1603,
+    "end": 1617,
+    "name": {
+      "en": "Ahmed I",
+      "tr": "I. Ahmed",
+      "ar": "أحمد الأول",
+      "sq": "Ahmedi I"
+    },
+    "capital": {
+      "en": "Istanbul",
+      "tr": "İstanbul",
+      "ar": "إسطنبول",
+      "sq": "Stambolli"
+    },
+    "note": {
+      "en": "Ahmed I was caliph from 1603 to 1617, seated at Istanbul.",
+      "tr": "I. Ahmed, 1603–1617 yıllarında İstanbul merkezli halifedir.",
+      "ar": "أحمد الأول خليفة بين 1603 و1617، ومركزه إسطنبول.",
+      "sq": "Ahmedi I qe halife nga 1603 deri në 1617, me qendër në Stambolli."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      },
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hilâfet"
+      }
+    ]
+  },
+  {
+    "id": "mustafa-i",
+    "line": "main",
+    "role": "caliph",
+    "realm": "ottoman",
+    "start": 1617,
+    "end": 1618,
+    "name": {
+      "en": "Mustafa I",
+      "tr": "I. Mustafa",
+      "ar": "مصطفى الأول",
+      "sq": "Mustafai I"
+    },
+    "capital": {
+      "en": "Istanbul",
+      "tr": "İstanbul",
+      "ar": "إسطنبول",
+      "sq": "Stambolli"
+    },
+    "note": {
+      "en": "Mustafa I was caliph from 1617 to 1618, seated at Istanbul.",
+      "tr": "I. Mustafa, 1617–1618 yıllarında İstanbul merkezli halifedir.",
+      "ar": "مصطفى الأول خليفة بين 1617 و1618، ومركزه إسطنبول.",
+      "sq": "Mustafai I qe halife nga 1617 deri në 1618, me qendër në Stambolli."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      },
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hilâfet"
+      }
+    ]
+  },
+  {
+    "id": "osman-ii",
+    "line": "main",
+    "role": "caliph",
+    "realm": "ottoman",
+    "start": 1618,
+    "end": 1622,
+    "name": {
+      "en": "Osman II",
+      "tr": "II. Osman",
+      "ar": "عثمان الثاني",
+      "sq": "Osmani II"
+    },
+    "capital": {
+      "en": "Istanbul",
+      "tr": "İstanbul",
+      "ar": "إسطنبول",
+      "sq": "Stambolli"
+    },
+    "note": {
+      "en": "Osman II was caliph from 1618 to 1622, seated at Istanbul.",
+      "tr": "II. Osman, 1618–1622 yıllarında İstanbul merkezli halifedir.",
+      "ar": "عثمان الثاني خليفة بين 1618 و1622، ومركزه إسطنبول.",
+      "sq": "Osmani II qe halife nga 1618 deri në 1622, me qendër në Stambolli."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      },
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hilâfet"
+      }
+    ]
+  },
+  {
+    "id": "mustafa-i-restored",
+    "line": "main",
+    "role": "caliph",
+    "realm": "ottoman",
+    "start": 1622,
+    "end": 1623,
+    "name": {
+      "en": "Mustafa I",
+      "tr": "I. Mustafa",
+      "ar": "مصطفى الأول",
+      "sq": "Mustafai I"
+    },
+    "capital": {
+      "en": "Istanbul",
+      "tr": "İstanbul",
+      "ar": "إسطنبول",
+      "sq": "Stambolli"
+    },
+    "note": {
+      "en": "Mustafa I was caliph from 1622 to 1623, seated at Istanbul.",
+      "tr": "I. Mustafa, 1622–1623 yıllarında İstanbul merkezli halifedir.",
+      "ar": "مصطفى الأول خليفة بين 1622 و1623، ومركزه إسطنبول.",
+      "sq": "Mustafai I qe halife nga 1622 deri në 1623, me qendër në Stambolli."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      },
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hilâfet"
+      }
+    ]
+  },
+  {
+    "id": "murad-iv",
+    "line": "main",
+    "role": "caliph",
+    "realm": "ottoman",
+    "start": 1623,
+    "end": 1640,
+    "name": {
+      "en": "Murad IV",
+      "tr": "IV. Murad",
+      "ar": "مراد الرابع",
+      "sq": "Muradi IV"
+    },
+    "capital": {
+      "en": "Istanbul",
+      "tr": "İstanbul",
+      "ar": "إسطنبول",
+      "sq": "Stambolli"
+    },
+    "note": {
+      "en": "Murad IV was caliph from 1623 to 1640, seated at Istanbul.",
+      "tr": "IV. Murad, 1623–1640 yıllarında İstanbul merkezli halifedir.",
+      "ar": "مراد الرابع خليفة بين 1623 و1640، ومركزه إسطنبول.",
+      "sq": "Muradi IV qe halife nga 1623 deri në 1640, me qendër në Stambolli."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      },
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hilâfet"
+      }
+    ]
+  },
+  {
+    "id": "ibrahim-ottoman",
+    "line": "main",
+    "role": "caliph",
+    "realm": "ottoman",
+    "start": 1640,
+    "end": 1648,
+    "name": {
+      "en": "Ibrahim",
+      "tr": "Sultan İbrahim",
+      "ar": "إبراهيم",
+      "sq": "Sulltan Ibrahimi"
+    },
+    "capital": {
+      "en": "Istanbul",
+      "tr": "İstanbul",
+      "ar": "إسطنبول",
+      "sq": "Stambolli"
+    },
+    "note": {
+      "en": "Ibrahim was caliph from 1640 to 1648, seated at Istanbul.",
+      "tr": "Sultan İbrahim, 1640–1648 yıllarında İstanbul merkezli halifedir.",
+      "ar": "إبراهيم خليفة بين 1640 و1648، ومركزه إسطنبول.",
+      "sq": "Sulltan Ibrahimi qe halife nga 1640 deri në 1648, me qendër në Stambolli."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      },
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hilâfet"
+      }
+    ]
+  },
+  {
+    "id": "mehmed-iv",
+    "line": "main",
+    "role": "caliph",
+    "realm": "ottoman",
+    "start": 1648,
+    "end": 1687,
+    "name": {
+      "en": "Mehmed IV",
+      "tr": "IV. Mehmed",
+      "ar": "محمد الرابع",
+      "sq": "Mehmedi IV"
+    },
+    "capital": {
+      "en": "Istanbul",
+      "tr": "İstanbul",
+      "ar": "إسطنبول",
+      "sq": "Stambolli"
+    },
+    "note": {
+      "en": "Mehmed IV was caliph from 1648 to 1687, seated at Istanbul.",
+      "tr": "IV. Mehmed, 1648–1687 yıllarında İstanbul merkezli halifedir.",
+      "ar": "محمد الرابع خليفة بين 1648 و1687، ومركزه إسطنبول.",
+      "sq": "Mehmedi IV qe halife nga 1648 deri në 1687, me qendër në Stambolli."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      },
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hilâfet"
+      }
+    ]
+  },
+  {
+    "id": "suleiman-ii",
+    "line": "main",
+    "role": "caliph",
+    "realm": "ottoman",
+    "start": 1687,
+    "end": 1691,
+    "name": {
+      "en": "Süleyman II",
+      "tr": "II. Süleyman",
+      "ar": "سليمان الثاني",
+      "sq": "Sulejmani II"
+    },
+    "capital": {
+      "en": "Istanbul",
+      "tr": "İstanbul",
+      "ar": "إسطنبول",
+      "sq": "Stambolli"
+    },
+    "note": {
+      "en": "Süleyman II was caliph from 1687 to 1691, seated at Istanbul.",
+      "tr": "II. Süleyman, 1687–1691 yıllarında İstanbul merkezli halifedir.",
+      "ar": "سليمان الثاني خليفة بين 1687 و1691، ومركزه إسطنبول.",
+      "sq": "Sulejmani II qe halife nga 1687 deri në 1691, me qendër në Stambolli."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      },
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hilâfet"
+      }
+    ]
+  },
+  {
+    "id": "ahmed-ii",
+    "line": "main",
+    "role": "caliph",
+    "realm": "ottoman",
+    "start": 1691,
+    "end": 1695,
+    "name": {
+      "en": "Ahmed II",
+      "tr": "II. Ahmed",
+      "ar": "أحمد الثاني",
+      "sq": "Ahmedi II"
+    },
+    "capital": {
+      "en": "Istanbul",
+      "tr": "İstanbul",
+      "ar": "إسطنبول",
+      "sq": "Stambolli"
+    },
+    "note": {
+      "en": "Ahmed II was caliph from 1691 to 1695, seated at Istanbul.",
+      "tr": "II. Ahmed, 1691–1695 yıllarında İstanbul merkezli halifedir.",
+      "ar": "أحمد الثاني خليفة بين 1691 و1695، ومركزه إسطنبول.",
+      "sq": "Ahmedi II qe halife nga 1691 deri në 1695, me qendër në Stambolli."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      },
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hilâfet"
+      }
+    ]
+  },
+  {
+    "id": "mustafa-ii",
+    "line": "main",
+    "role": "caliph",
+    "realm": "ottoman",
+    "start": 1695,
+    "end": 1703,
+    "name": {
+      "en": "Mustafa II",
+      "tr": "II. Mustafa",
+      "ar": "مصطفى الثاني",
+      "sq": "Mustafai II"
+    },
+    "capital": {
+      "en": "Istanbul",
+      "tr": "İstanbul",
+      "ar": "إسطنبول",
+      "sq": "Stambolli"
+    },
+    "note": {
+      "en": "Mustafa II was caliph from 1695 to 1703, seated at Istanbul.",
+      "tr": "II. Mustafa, 1695–1703 yıllarında İstanbul merkezli halifedir.",
+      "ar": "مصطفى الثاني خليفة بين 1695 و1703، ومركزه إسطنبول.",
+      "sq": "Mustafai II qe halife nga 1695 deri në 1703, me qendër në Stambolli."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      },
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hilâfet"
+      }
+    ]
+  },
+  {
+    "id": "ahmed-iii",
+    "line": "main",
+    "role": "caliph",
+    "realm": "ottoman",
+    "start": 1703,
+    "end": 1730,
+    "name": {
+      "en": "Ahmed III",
+      "tr": "III. Ahmed",
+      "ar": "أحمد الثالث",
+      "sq": "Ahmedi III"
+    },
+    "capital": {
+      "en": "Istanbul",
+      "tr": "İstanbul",
+      "ar": "إسطنبول",
+      "sq": "Stambolli"
+    },
+    "note": {
+      "en": "Ahmed III was caliph from 1703 to 1730, seated at Istanbul.",
+      "tr": "III. Ahmed, 1703–1730 yıllarında İstanbul merkezli halifedir.",
+      "ar": "أحمد الثالث خليفة بين 1703 و1730، ومركزه إسطنبول.",
+      "sq": "Ahmedi III qe halife nga 1703 deri në 1730, me qendër në Stambolli."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      },
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hilâfet"
+      }
+    ]
+  },
+  {
+    "id": "mahmud-i",
+    "line": "main",
+    "role": "caliph",
+    "realm": "ottoman",
+    "start": 1730,
+    "end": 1754,
+    "name": {
+      "en": "Mahmud I",
+      "tr": "I. Mahmud",
+      "ar": "محمود الأول",
+      "sq": "Mahmudi I"
+    },
+    "capital": {
+      "en": "Istanbul",
+      "tr": "İstanbul",
+      "ar": "إسطنبول",
+      "sq": "Stambolli"
+    },
+    "note": {
+      "en": "Mahmud I was caliph from 1730 to 1754, seated at Istanbul.",
+      "tr": "I. Mahmud, 1730–1754 yıllarında İstanbul merkezli halifedir.",
+      "ar": "محمود الأول خليفة بين 1730 و1754، ومركزه إسطنبول.",
+      "sq": "Mahmudi I qe halife nga 1730 deri në 1754, me qendër në Stambolli."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      },
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hilâfet"
+      }
+    ]
+  },
+  {
+    "id": "osman-iii",
+    "line": "main",
+    "role": "caliph",
+    "realm": "ottoman",
+    "start": 1754,
+    "end": 1757,
+    "name": {
+      "en": "Osman III",
+      "tr": "III. Osman",
+      "ar": "عثمان الثالث",
+      "sq": "Osmani III"
+    },
+    "capital": {
+      "en": "Istanbul",
+      "tr": "İstanbul",
+      "ar": "إسطنبول",
+      "sq": "Stambolli"
+    },
+    "note": {
+      "en": "Osman III was caliph from 1754 to 1757, seated at Istanbul.",
+      "tr": "III. Osman, 1754–1757 yıllarında İstanbul merkezli halifedir.",
+      "ar": "عثمان الثالث خليفة بين 1754 و1757، ومركزه إسطنبول.",
+      "sq": "Osmani III qe halife nga 1754 deri në 1757, me qendër në Stambolli."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      },
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hilâfet"
+      }
+    ]
+  },
+  {
+    "id": "mustafa-iii",
+    "line": "main",
+    "role": "caliph",
+    "realm": "ottoman",
+    "start": 1757,
+    "end": 1774,
+    "name": {
+      "en": "Mustafa III",
+      "tr": "III. Mustafa",
+      "ar": "مصطفى الثالث",
+      "sq": "Mustafai III"
+    },
+    "capital": {
+      "en": "Istanbul",
+      "tr": "İstanbul",
+      "ar": "إسطنبول",
+      "sq": "Stambolli"
+    },
+    "note": {
+      "en": "Mustafa III was caliph from 1757 to 1774, seated at Istanbul.",
+      "tr": "III. Mustafa, 1757–1774 yıllarında İstanbul merkezli halifedir.",
+      "ar": "مصطفى الثالث خليفة بين 1757 و1774، ومركزه إسطنبول.",
+      "sq": "Mustafai III qe halife nga 1757 deri në 1774, me qendër në Stambolli."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      },
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hilâfet"
+      }
+    ]
+  },
+  {
+    "id": "abdulhamid-i",
+    "line": "main",
+    "role": "caliph",
+    "realm": "ottoman",
+    "start": 1774,
+    "end": 1789,
+    "name": {
+      "en": "Abdülhamid I",
+      "tr": "I. Abdülhamid",
+      "ar": "عبد الحميد الأول",
+      "sq": "Abdylhamidi I"
+    },
+    "capital": {
+      "en": "Istanbul",
+      "tr": "İstanbul",
+      "ar": "إسطنبول",
+      "sq": "Stambolli"
+    },
+    "note": {
+      "en": "Abdülhamid I was caliph from 1774 to 1789, seated at Istanbul.",
+      "tr": "I. Abdülhamid, 1774–1789 yıllarında İstanbul merkezli halifedir.",
+      "ar": "عبد الحميد الأول خليفة بين 1774 و1789، ومركزه إسطنبول.",
+      "sq": "Abdylhamidi I qe halife nga 1774 deri në 1789, me qendër në Stambolli."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      },
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hilâfet"
+      }
+    ]
+  },
+  {
+    "id": "selim-iii",
+    "line": "main",
+    "role": "caliph",
+    "realm": "ottoman",
+    "start": 1789,
+    "end": 1807,
+    "name": {
+      "en": "Selim III",
+      "tr": "III. Selim",
+      "ar": "سليم الثالث",
+      "sq": "Selimi III"
+    },
+    "capital": {
+      "en": "Istanbul",
+      "tr": "İstanbul",
+      "ar": "إسطنبول",
+      "sq": "Stambolli"
+    },
+    "note": {
+      "en": "Selim III was caliph from 1789 to 1807, seated at Istanbul.",
+      "tr": "III. Selim, 1789–1807 yıllarında İstanbul merkezli halifedir.",
+      "ar": "سليم الثالث خليفة بين 1789 و1807، ومركزه إسطنبول.",
+      "sq": "Selimi III qe halife nga 1789 deri në 1807, me qendër në Stambolli."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      },
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hilâfet"
+      }
+    ]
+  },
+  {
+    "id": "mustafa-iv",
+    "line": "main",
+    "role": "caliph",
+    "realm": "ottoman",
+    "start": 1807,
+    "end": 1808,
+    "name": {
+      "en": "Mustafa IV",
+      "tr": "IV. Mustafa",
+      "ar": "مصطفى الرابع",
+      "sq": "Mustafai IV"
+    },
+    "capital": {
+      "en": "Istanbul",
+      "tr": "İstanbul",
+      "ar": "إسطنبول",
+      "sq": "Stambolli"
+    },
+    "note": {
+      "en": "Mustafa IV was caliph from 1807 to 1808, seated at Istanbul.",
+      "tr": "IV. Mustafa, 1807–1808 yıllarında İstanbul merkezli halifedir.",
+      "ar": "مصطفى الرابع خليفة بين 1807 و1808، ومركزه إسطنبول.",
+      "sq": "Mustafai IV qe halife nga 1807 deri në 1808, me qendër në Stambolli."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      },
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hilâfet"
+      }
+    ]
+  },
+  {
+    "id": "mahmud-ii",
+    "line": "main",
+    "role": "caliph",
+    "realm": "ottoman",
+    "start": 1808,
+    "end": 1839,
+    "name": {
+      "en": "Mahmud II",
+      "tr": "II. Mahmud",
+      "ar": "محمود الثاني",
+      "sq": "Mahmudi II"
+    },
+    "capital": {
+      "en": "Istanbul",
+      "tr": "İstanbul",
+      "ar": "إسطنبول",
+      "sq": "Stambolli"
+    },
+    "note": {
+      "en": "Mahmud II was caliph from 1808 to 1839, seated at Istanbul.",
+      "tr": "II. Mahmud, 1808–1839 yıllarında İstanbul merkezli halifedir.",
+      "ar": "محمود الثاني خليفة بين 1808 و1839، ومركزه إسطنبول.",
+      "sq": "Mahmudi II qe halife nga 1808 deri në 1839, me qendër në Stambolli."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      },
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hilâfet"
+      }
+    ]
+  },
+  {
+    "id": "abdulmejid-i",
+    "line": "main",
+    "role": "caliph",
+    "realm": "ottoman",
+    "start": 1839,
+    "end": 1861,
+    "name": {
+      "en": "Abdülmecid I",
+      "tr": "Sultan Abdülmecid",
+      "ar": "عبد المجيد الأول",
+      "sq": "Abdylmexhidi I"
+    },
+    "capital": {
+      "en": "Istanbul",
+      "tr": "İstanbul",
+      "ar": "إسطنبول",
+      "sq": "Stambolli"
+    },
+    "note": {
+      "en": "Abdülmecid I was caliph from 1839 to 1861, seated at Istanbul.",
+      "tr": "Sultan Abdülmecid, 1839–1861 yıllarında İstanbul merkezli halifedir.",
+      "ar": "عبد المجيد الأول خليفة بين 1839 و1861، ومركزه إسطنبول.",
+      "sq": "Abdylmexhidi I qe halife nga 1839 deri në 1861, me qendër në Stambolli."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      },
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hilâfet"
+      }
+    ]
+  },
+  {
+    "id": "abdulaziz",
+    "line": "main",
+    "role": "caliph",
+    "realm": "ottoman",
+    "start": 1861,
+    "end": 1876,
+    "name": {
+      "en": "Abdülaziz",
+      "tr": "Abdülaziz",
+      "ar": "عبد العزيز",
+      "sq": "Abdulazizi"
+    },
+    "capital": {
+      "en": "Istanbul",
+      "tr": "İstanbul",
+      "ar": "إسطنبول",
+      "sq": "Stambolli"
+    },
+    "note": {
+      "en": "Abdülaziz was caliph from 1861 to 1876, seated at Istanbul.",
+      "tr": "Abdülaziz, 1861–1876 yıllarında İstanbul merkezli halifedir.",
+      "ar": "عبد العزيز خليفة بين 1861 و1876، ومركزه إسطنبول.",
+      "sq": "Abdulazizi qe halife nga 1861 deri në 1876, me qendër në Stambolli."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      },
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hilâfet"
+      }
+    ]
+  },
+  {
+    "id": "murad-v",
+    "line": "main",
+    "role": "caliph",
+    "realm": "ottoman",
+    "start": 1876,
+    "end": 1876,
+    "name": {
+      "en": "Murad V",
+      "tr": "V. Murad",
+      "ar": "مراد الخامس",
+      "sq": "Muradi V"
+    },
+    "capital": {
+      "en": "Istanbul",
+      "tr": "İstanbul",
+      "ar": "إسطنبول",
+      "sq": "Stambolli"
+    },
+    "note": {
+      "en": "Murad V was caliph in 1876, seated at Istanbul.",
+      "tr": "V. Murad, 1876 yılında İstanbul merkezli halifedir.",
+      "ar": "مراد الخامس خليفة سنة 1876، ومركزه إسطنبول.",
+      "sq": "Muradi V qe halife më 1876, me qendër në Stambolli."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      },
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hilâfet"
+      }
+    ]
+  },
+  {
+    "id": "abdulhamid-ii",
+    "line": "main",
+    "role": "caliph",
+    "realm": "ottoman",
+    "start": 1876,
+    "end": 1909,
+    "name": {
+      "en": "Abdülhamid II",
+      "tr": "II. Abdülhamid",
+      "ar": "عبد الحميد الثاني",
+      "sq": "Abdylhamidi II"
+    },
+    "capital": {
+      "en": "Istanbul",
+      "tr": "İstanbul",
+      "ar": "إسطنبول",
+      "sq": "Stambolli"
+    },
+    "note": {
+      "en": "Abdülhamid II was caliph from 1876 to 1909, seated at Istanbul.",
+      "tr": "II. Abdülhamid, 1876–1909 yıllarında İstanbul merkezli halifedir.",
+      "ar": "عبد الحميد الثاني خليفة بين 1876 و1909، ومركزه إسطنبول.",
+      "sq": "Abdylhamidi II qe halife nga 1876 deri në 1909, me qendër në Stambolli."
+    },
+    "long": {
+      "en": "Abdülhamid II defended the caliphate as the political bond of Muslims while the empire’s European and African lands were already much reduced.",
+      "tr": "II. Abdülhamid, imparatorluğun Avrupa ve Afrika toprakları hayli daralmışken hilafeti Müslümanların siyasi bağı olarak savundu.",
+      "ar": "دافع عبد الحميد الثاني عن الخلافة بوصفها رابطة المسلمين السياسية بينما كانت بلاد الدولة في أوروبا وإفريقيا قد تقلصت.",
+      "sq": "Abdylhamidi II e mbrojti hilafetin si lidhjen politike të muslimanëve, kur tokat evropiane dhe afrikane të shtetit ishin ngushtuar shumë."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      },
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hilâfet"
+      }
+    ]
+  },
+  {
+    "id": "mehmed-v",
+    "line": "main",
+    "role": "caliph",
+    "realm": "ottoman",
+    "start": 1909,
+    "end": 1918,
+    "name": {
+      "en": "Mehmed V",
+      "tr": "V. Mehmed",
+      "ar": "محمد الخامس",
+      "sq": "Mehmedi V"
+    },
+    "capital": {
+      "en": "Istanbul",
+      "tr": "İstanbul",
+      "ar": "إسطنبول",
+      "sq": "Stambolli"
+    },
+    "note": {
+      "en": "Mehmed V was caliph from 1909 to 1918, seated at Istanbul.",
+      "tr": "V. Mehmed, 1909–1918 yıllarında İstanbul merkezli halifedir.",
+      "ar": "محمد الخامس خليفة بين 1909 و1918، ومركزه إسطنبول.",
+      "sq": "Mehmedi V qe halife nga 1909 deri në 1918, me qendër në Stambolli."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      },
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hilâfet"
+      }
+    ]
+  },
+  {
+    "id": "mehmed-vi",
+    "line": "main",
+    "role": "caliph",
+    "realm": "ottoman",
+    "start": 1918,
+    "end": 1922,
+    "name": {
+      "en": "Mehmed VI",
+      "tr": "VI. Mehmed Vahdettin",
+      "ar": "محمد السادس",
+      "sq": "Mehmedi VI"
+    },
+    "capital": {
+      "en": "Istanbul",
+      "tr": "İstanbul",
+      "ar": "إسطنبول",
+      "sq": "Stambolli"
+    },
+    "note": {
+      "en": "Mehmed VI was caliph from 1918 to 1922, seated at Istanbul.",
+      "tr": "VI. Mehmed Vahdettin, 1918–1922 yıllarında İstanbul merkezli halifedir.",
+      "ar": "محمد السادس خليفة بين 1918 و1922، ومركزه إسطنبول.",
+      "sq": "Mehmedi VI qe halife nga 1918 deri në 1922, me qendër në Stambolli."
+    },
+    "long": {
+      "en": "Mehmed VI was the last sultan. The sultanate was abolished on 1 November 1922; the caliphate continued after him.",
+      "tr": "VI. Mehmed son padişahtır. Saltanat 1 Kasım 1922’de kaldırıldı; hilafet ondan sonra da sürdü.",
+      "ar": "محمد السادس آخر السلاطين. أُلغي السلطان في 1 تشرين الثاني 1922، واستمرت الخلافة بعده.",
+      "sq": "Mehmedi VI ishte sulltani i fundit. Sulltanati u hoq më 1 nëntor 1922; hilafeti vazhdoi pas tij."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      },
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hilâfet"
+      }
+    ]
+  },
+  {
+    "id": "abdulmejid-ii",
+    "line": "main",
+    "role": "caliph",
+    "realm": "ottoman",
+    "start": 1922,
+    "end": 1924,
+    "name": {
+      "en": "Abdülmecid II",
+      "tr": "Halife Abdülmecid Efendi",
+      "ar": "عبد المجيد الثاني",
+      "sq": "Abdylmexhidi II"
+    },
+    "capital": {
+      "en": "Istanbul",
+      "tr": "İstanbul",
+      "ar": "إسطنبول",
+      "sq": "Stambolli"
+    },
+    "note": {
+      "en": "Abdülmecid II was caliph from 1922 to 1924, seated at Istanbul.",
+      "tr": "Halife Abdülmecid Efendi, 1922–1924 yıllarında İstanbul merkezli halifedir.",
+      "ar": "عبد المجيد الثاني خليفة بين 1922 و1924، ومركزه إسطنبول.",
+      "sq": "Abdylmexhidi II qe halife nga 1922 deri në 1924, me qendër në Stambolli."
+    },
+    "long": {
+      "en": "The sultanate ended on 1 November 1922. Abdülmecid Efendi was chosen caliph on 19 November 1922. The Grand National Assembly abolished the caliphate on 3 March 1924. He is the last caliph, and in these years the seat is Istanbul alone.",
+      "tr": "Saltanat 1 Kasım 1922’de sona erdi. Abdülmecid Efendi 19 Kasım 1922’de halife seçildi. Türkiye Büyük Millet Meclisi hilafeti 3 Mart 1924’te kaldırdı. O son halifedir; bu yıllarda makam yalnız İstanbul’dur.",
+      "ar": "انتهى السلطان في 1 تشرين الثاني 1922. اختير عبد المجيد أفندي خليفة في 19 تشرين الثاني 1922. ألغت الجمعية الوطنية الكبرى الخلافة في 3 آذار 1924. هو آخر الخلفاء، وفي هذه السنوات المقرّ إسطنبول وحدها.",
+      "sq": "Sulltanati mbaroi më 1 nëntor 1922. Abdylmexhid Efendiu u zgjodh halife më 19 nëntor 1922. Kuvendi i Madh Kombëtar e hoqi hilafetin më 3 mars 1924. Ai është halifi i fundit, dhe në këto vite selia është vetëm Stambolli."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      },
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Hilâfet"
+      }
+    ]
+  },
+  {
+    "id": "abd-al-rahman-iii",
+    "line": "contemporary",
+    "role": "caliph",
+    "realm": "cordoba",
+    "start": 929,
+    "end": 961,
+    "name": {
+      "en": "Abd al-Rahman III",
+      "tr": "III. Abdurrahman",
+      "ar": "عبد الرحمن الثالث",
+      "sq": "Abdurrahmani III"
+    },
+    "capital": {
+      "en": "Córdoba",
+      "tr": "Kurtuba",
+      "ar": "قرطبة",
+      "sq": "Kordova"
+    },
+    "note": {
+      "en": "Abd al-Rahman III was caliph from 929 to 961, seated at Córdoba.",
+      "tr": "III. Abdurrahman, 929–961 yıllarında Kurtuba merkezli halifedir.",
+      "ar": "عبد الرحمن الثالث خليفة بين 929 و961، ومركزه قرطبة.",
+      "sq": "Abdurrahmani III qe halife nga 929 deri në 961, me qendër në Kordova."
+    },
+    "long": {
+      "en": "Abd al-Rahman III took the title of caliph in Córdoba in 929. His realm is a Muslim caliphate of the west, drawn beside the Abbasid line, not against it.",
+      "tr": "III. Abdurrahman 929’da Kurtuba’da halife unvanını aldı. Ülkesi batının bir Müslüman hilafetidir; Abbasi çizgisinin yanında çizilir, ona karşı değil.",
+      "ar": "اتخذ عبد الرحمن الثالث لقب الخليفة في قرطبة سنة 929. دولته خلافة للمسلمين في الغرب، تُرسم إلى جانب الخط العباسي لا ضده.",
+      "sq": "Abdurrahmani III e mori titullin e halifit në Kordovë më 929. Vendi i tij është një hilafet musliman i perëndimit, i vizatuar përkrah vijës abasite, jo kundër saj."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Endülüs Emevîleri"
+      }
+    ]
+  },
+  {
+    "id": "al-hakam-ii",
+    "line": "contemporary",
+    "role": "caliph",
+    "realm": "cordoba",
+    "start": 961,
+    "end": 976,
+    "name": {
+      "en": "al-Hakam II",
+      "tr": "II. Hakem",
+      "ar": "الحكم الثاني",
+      "sq": "Hakemi II"
+    },
+    "capital": {
+      "en": "Córdoba",
+      "tr": "Kurtuba",
+      "ar": "قرطبة",
+      "sq": "Kordova"
+    },
+    "note": {
+      "en": "al-Hakam II was caliph from 961 to 976, seated at Córdoba.",
+      "tr": "II. Hakem, 961–976 yıllarında Kurtuba merkezli halifedir.",
+      "ar": "الحكم الثاني خليفة بين 961 و976، ومركزه قرطبة.",
+      "sq": "Hakemi II qe halife nga 961 deri në 976, me qendër në Kordova."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Endülüs Emevîleri"
+      }
+    ]
+  },
+  {
+    "id": "hisham-ii",
+    "line": "contemporary",
+    "role": "caliph",
+    "realm": "cordoba",
+    "start": 976,
+    "end": 1009,
+    "name": {
+      "en": "Hisham II",
+      "tr": "II. Hişam",
+      "ar": "هشام الثاني",
+      "sq": "Hishami II"
+    },
+    "capital": {
+      "en": "Córdoba",
+      "tr": "Kurtuba",
+      "ar": "قرطبة",
+      "sq": "Kordova"
+    },
+    "note": {
+      "en": "Hisham II was caliph from 976 to 1009, seated at Córdoba.",
+      "tr": "II. Hişam, 976–1009 yıllarında Kurtuba merkezli halifedir.",
+      "ar": "هشام الثاني خليفة بين 976 و1009، ومركزه قرطبة.",
+      "sq": "Hishami II qe halife nga 976 deri në 1009, me qendër në Kordova."
+    },
+    "long": {
+      "en": "Hisham II became caliph of Córdoba as a boy; real power lay with his chamberlain al-Mansur (Almanzor) until 1002. He was deposed in 1009, and the caliphate fell into civil war between rival claimants until Hisham III, the last Umayyad caliph of Córdoba, was deposed in 1031.",
+      "tr": "II. Hişam çocuk yaşta Kurtuba halifesi oldu; fiili iktidar 1002’ye kadar hâcibi el-Mansur’da (Almanzor) idi. 1009’da tahttan indirildi ve hilafet, Kurtuba’nın son Emevi halifesi III. Hişam’ın 1031’de indirilmesine kadar rakip hak sahipleri arasında iç savaşa sürüklendi.",
+      "ar": "تولى هشام الثاني خلافة قرطبة صبياً، وكانت السلطة الفعلية بيد حاجبه المنصور (المنصور بن أبي عامر) حتى سنة 1002. خُلع سنة 1009 وغرقت الخلافة في حرب أهلية بين مدّعين متنافسين حتى خُلع هشام الثالث، آخر خلفاء بني أمية في قرطبة، سنة 1031.",
+      "sq": "Hishami II u bë halife i Kordovës si djalosh; pushteti real ishte te kryeministri i tij, al-Mansuri (Almanzor), deri më 1002. U rrëzua më 1009 dhe hilafeti u zhyt në luftë civile mes pretendentëve rivalë, deri sa Hishami III, halifi i fundit emevit i Kordovës, u rrëzua më 1031."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Endülüs Emevîleri"
+      }
+    ]
+  },
+  {
+    "id": "hisham-iii",
+    "line": "contemporary",
+    "role": "caliph",
+    "realm": "cordoba",
+    "start": 1027,
+    "end": 1031,
+    "name": {
+      "en": "Hisham III",
+      "tr": "III. Hişam",
+      "ar": "هشام الثالث",
+      "sq": "Hishami III"
+    },
+    "capital": {
+      "en": "Córdoba",
+      "tr": "Kurtuba",
+      "ar": "قرطبة",
+      "sq": "Kordova"
+    },
+    "note": {
+      "en": "Hisham III was caliph from 1027 to 1031, seated at Córdoba.",
+      "tr": "III. Hişam, 1027–1031 yıllarında Kurtuba merkezli halifedir.",
+      "ar": "هشام الثالث خليفة بين 1027 و1031، ومركزه قرطبة.",
+      "sq": "Hishami III qe halife nga 1027 deri në 1031, me qendër në Kordova."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Endülüs Emevîleri"
+      }
+    ]
+  },
+  {
+    "id": "al-mahdi-fatimid",
+    "line": "contemporary",
+    "role": "caliph",
+    "realm": "fatimid",
+    "start": 909,
+    "end": 934,
+    "name": {
+      "en": "al-Mahdi",
+      "tr": "Ubeydullah el-Mehdi",
+      "ar": "المهدي",
+      "sq": "Mehdiu"
+    },
+    "capital": {
+      "en": "Mahdia",
+      "tr": "Mehdiye",
+      "ar": "المهدية",
+      "sq": "Mehdija"
+    },
+    "note": {
+      "en": "al-Mahdi was caliph from 909 to 934, seated at Mahdia.",
+      "tr": "Ubeydullah el-Mehdi, 909–934 yıllarında Mehdiye merkezli halifedir.",
+      "ar": "المهدي خليفة بين 909 و934، ومركزه المهدية.",
+      "sq": "Mehdiu qe halife nga 909 deri në 934, me qendër në Mehdija."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Fâtımîler"
+      }
+    ]
+  },
+  {
+    "id": "al-qaim-fatimid",
+    "line": "contemporary",
+    "role": "caliph",
+    "realm": "fatimid",
+    "start": 934,
+    "end": 946,
+    "name": {
+      "en": "al-Qa'im",
+      "tr": "Kaim",
+      "ar": "القائم",
+      "sq": "Kaimi"
+    },
+    "capital": {
+      "en": "Mahdia",
+      "tr": "Mehdiye",
+      "ar": "المهدية",
+      "sq": "Mehdija"
+    },
+    "note": {
+      "en": "al-Qa'im was caliph from 934 to 946, seated at Mahdia.",
+      "tr": "Kaim, 934–946 yıllarında Mehdiye merkezli halifedir.",
+      "ar": "القائم خليفة بين 934 و946، ومركزه المهدية.",
+      "sq": "Kaimi qe halife nga 934 deri në 946, me qendër në Mehdija."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Fâtımîler"
+      }
+    ]
+  },
+  {
+    "id": "al-mansur-fatimid",
+    "line": "contemporary",
+    "role": "caliph",
+    "realm": "fatimid",
+    "start": 946,
+    "end": 953,
+    "name": {
+      "en": "al-Mansur",
+      "tr": "Mansur",
+      "ar": "المنصور",
+      "sq": "Mensuri"
+    },
+    "capital": {
+      "en": "al-Mansuriyya",
+      "tr": "Mansuriye",
+      "ar": "المنصورية",
+      "sq": "Mansurija"
+    },
+    "note": {
+      "en": "al-Mansur was caliph from 946 to 953, seated at al-Mansuriyya.",
+      "tr": "Mansur, 946–953 yıllarında Mansuriye merkezli halifedir.",
+      "ar": "المنصور خليفة بين 946 و953، ومركزه المنصورية.",
+      "sq": "Mensuri qe halife nga 946 deri në 953, me qendër në Mansurija."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Fâtımîler"
+      }
+    ]
+  },
+  {
+    "id": "al-muizz",
+    "line": "contemporary",
+    "role": "caliph",
+    "realm": "fatimid",
+    "start": 953,
+    "end": 975,
+    "name": {
+      "en": "al-Mu'izz",
+      "tr": "Muiz",
+      "ar": "المعز",
+      "sq": "Muizzi"
+    },
+    "capital": {
+      "en": "Cairo",
+      "tr": "Kahire",
+      "ar": "القاهرة",
+      "sq": "Kajro"
+    },
+    "note": {
+      "en": "al-Mu'izz was caliph from 953 to 975, seated at Cairo.",
+      "tr": "Muiz, 953–975 yıllarında Kahire merkezli halifedir.",
+      "ar": "المعز خليفة بين 953 و975، ومركزه القاهرة.",
+      "sq": "Muizzi qe halife nga 953 deri në 975, me qendër në Kajro."
+    },
+    "long": {
+      "en": "al-Mu’izz moved the Fatimid caliphate from Ifriqiya to Egypt: his general Jawhar conquered it in 969 and founded Cairo, and the caliph arrived in 973. It is drawn as a Muslim caliphate of its own age.",
+      "tr": "Muiz, Fatımi hilafetini İfrikiye’den Mısır’a taşıdı: kumandanı Cevher 969’da Mısır’ı fethedip Kahire’yi kurdu, halife ise 973’te geldi. Kendi çağının bir Müslüman hilafeti olarak çizilir.",
+      "ar": "نقل المعز الخلافة الفاطمية من إفريقية إلى مصر: فتحها قائده جوهر سنة 969 وأسّس القاهرة، ووصل الخليفة إليها سنة 973. تُرسم خلافةً للمسلمين في عصرها.",
+      "sq": "Muizzi e çoi hilafetin fatimit nga Ifrikija në Egjipt: komandanti i tij Xhevhëri e pushtoi më 969 dhe themeloi Kajron, ndërsa halifi mbërriti më 973. Vizatohet si një hilafet musliman i kohës së vet."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Fâtımîler"
+      }
+    ]
+  },
+  {
+    "id": "al-aziz",
+    "line": "contemporary",
+    "role": "caliph",
+    "realm": "fatimid",
+    "start": 975,
+    "end": 996,
+    "name": {
+      "en": "al-Aziz",
+      "tr": "Aziz",
+      "ar": "العزيز",
+      "sq": "Azizi"
+    },
+    "capital": {
+      "en": "Cairo",
+      "tr": "Kahire",
+      "ar": "القاهرة",
+      "sq": "Kajro"
+    },
+    "note": {
+      "en": "al-Aziz was caliph from 975 to 996, seated at Cairo.",
+      "tr": "Aziz, 975–996 yıllarında Kahire merkezli halifedir.",
+      "ar": "العزيز خليفة بين 975 و996، ومركزه القاهرة.",
+      "sq": "Azizi qe halife nga 975 deri në 996, me qendër në Kajro."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Fâtımîler"
+      }
+    ]
+  },
+  {
+    "id": "al-hakim-fatimid",
+    "line": "contemporary",
+    "role": "caliph",
+    "realm": "fatimid",
+    "start": 996,
+    "end": 1021,
+    "name": {
+      "en": "al-Hakim",
+      "tr": "Hakim",
+      "ar": "الحاكم",
+      "sq": "Hakimi"
+    },
+    "capital": {
+      "en": "Cairo",
+      "tr": "Kahire",
+      "ar": "القاهرة",
+      "sq": "Kajro"
+    },
+    "note": {
+      "en": "al-Hakim was caliph from 996 to 1021, seated at Cairo.",
+      "tr": "Hakim, 996–1021 yıllarında Kahire merkezli halifedir.",
+      "ar": "الحاكم خليفة بين 996 و1021، ومركزه القاهرة.",
+      "sq": "Hakimi qe halife nga 996 deri në 1021, me qendër në Kajro."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Fâtımîler"
+      }
+    ]
+  },
+  {
+    "id": "al-zahir-fatimid",
+    "line": "contemporary",
+    "role": "caliph",
+    "realm": "fatimid",
+    "start": 1021,
+    "end": 1036,
+    "name": {
+      "en": "al-Zahir",
+      "tr": "Zahir",
+      "ar": "الظاهر",
+      "sq": "Dhahiri"
+    },
+    "capital": {
+      "en": "Cairo",
+      "tr": "Kahire",
+      "ar": "القاهرة",
+      "sq": "Kajro"
+    },
+    "note": {
+      "en": "al-Zahir was caliph from 1021 to 1036, seated at Cairo.",
+      "tr": "Zahir, 1021–1036 yıllarında Kahire merkezli halifedir.",
+      "ar": "الظاهر خليفة بين 1021 و1036، ومركزه القاهرة.",
+      "sq": "Dhahiri qe halife nga 1021 deri në 1036, me qendër në Kajro."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Fâtımîler"
+      }
+    ]
+  },
+  {
+    "id": "al-mustansir-fatimid",
+    "line": "contemporary",
+    "role": "caliph",
+    "realm": "fatimid",
+    "start": 1036,
+    "end": 1094,
+    "name": {
+      "en": "al-Mustansir",
+      "tr": "Müstansır",
+      "ar": "المستنصر",
+      "sq": "Mustansiri"
+    },
+    "capital": {
+      "en": "Cairo",
+      "tr": "Kahire",
+      "ar": "القاهرة",
+      "sq": "Kajro"
+    },
+    "note": {
+      "en": "al-Mustansir was caliph from 1036 to 1094, seated at Cairo.",
+      "tr": "Müstansır, 1036–1094 yıllarında Kahire merkezli halifedir.",
+      "ar": "المستنصر خليفة بين 1036 و1094، ومركزه القاهرة.",
+      "sq": "Mustansiri qe halife nga 1036 deri në 1094, me qendër në Kajro."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Fâtımîler"
+      }
+    ]
+  },
+  {
+    "id": "al-mustali",
+    "line": "contemporary",
+    "role": "caliph",
+    "realm": "fatimid",
+    "start": 1094,
+    "end": 1101,
+    "name": {
+      "en": "al-Musta'li",
+      "tr": "Müstali",
+      "ar": "المستعلي",
+      "sq": "Mustaliu"
+    },
+    "capital": {
+      "en": "Cairo",
+      "tr": "Kahire",
+      "ar": "القاهرة",
+      "sq": "Kajro"
+    },
+    "note": {
+      "en": "al-Musta'li was caliph from 1094 to 1101, seated at Cairo.",
+      "tr": "Müstali, 1094–1101 yıllarında Kahire merkezli halifedir.",
+      "ar": "المستعلي خليفة بين 1094 و1101، ومركزه القاهرة.",
+      "sq": "Mustaliu qe halife nga 1094 deri në 1101, me qendër në Kajro."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Fâtımîler"
+      }
+    ]
+  },
+  {
+    "id": "al-amir",
+    "line": "contemporary",
+    "role": "caliph",
+    "realm": "fatimid",
+    "start": 1101,
+    "end": 1130,
+    "name": {
+      "en": "al-Amir",
+      "tr": "Amir",
+      "ar": "الآمر",
+      "sq": "Amiri"
+    },
+    "capital": {
+      "en": "Cairo",
+      "tr": "Kahire",
+      "ar": "القاهرة",
+      "sq": "Kajro"
+    },
+    "note": {
+      "en": "al-Amir was caliph from 1101 to 1130, seated at Cairo.",
+      "tr": "Amir, 1101–1130 yıllarında Kahire merkezli halifedir.",
+      "ar": "الآمر خليفة بين 1101 و1130، ومركزه القاهرة.",
+      "sq": "Amiri qe halife nga 1101 deri në 1130, me qendër në Kajro."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Fâtımîler"
+      }
+    ]
+  },
+  {
+    "id": "al-hafiz",
+    "line": "contemporary",
+    "role": "caliph",
+    "realm": "fatimid",
+    "start": 1130,
+    "end": 1149,
+    "name": {
+      "en": "al-Hafiz",
+      "tr": "Hafız",
+      "ar": "الحافظ",
+      "sq": "Hafizi"
+    },
+    "capital": {
+      "en": "Cairo",
+      "tr": "Kahire",
+      "ar": "القاهرة",
+      "sq": "Kajro"
+    },
+    "note": {
+      "en": "al-Hafiz was caliph from 1130 to 1149, seated at Cairo.",
+      "tr": "Hafız, 1130–1149 yıllarında Kahire merkezli halifedir.",
+      "ar": "الحافظ خليفة بين 1130 و1149، ومركزه القاهرة.",
+      "sq": "Hafizi qe halife nga 1130 deri në 1149, me qendër në Kajro."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Fâtımîler"
+      }
+    ]
+  },
+  {
+    "id": "al-zafir",
+    "line": "contemporary",
+    "role": "caliph",
+    "realm": "fatimid",
+    "start": 1149,
+    "end": 1154,
+    "name": {
+      "en": "al-Zafir",
+      "tr": "Zafir",
+      "ar": "الظافر",
+      "sq": "Dhafiri"
+    },
+    "capital": {
+      "en": "Cairo",
+      "tr": "Kahire",
+      "ar": "القاهرة",
+      "sq": "Kajro"
+    },
+    "note": {
+      "en": "al-Zafir was caliph from 1149 to 1154, seated at Cairo.",
+      "tr": "Zafir, 1149–1154 yıllarında Kahire merkezli halifedir.",
+      "ar": "الظافر خليفة بين 1149 و1154، ومركزه القاهرة.",
+      "sq": "Dhafiri qe halife nga 1149 deri në 1154, me qendër në Kajro."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Fâtımîler"
+      }
+    ]
+  },
+  {
+    "id": "al-faiz",
+    "line": "contemporary",
+    "role": "caliph",
+    "realm": "fatimid",
+    "start": 1154,
+    "end": 1160,
+    "name": {
+      "en": "al-Fa'iz",
+      "tr": "Faiz",
+      "ar": "الفائز",
+      "sq": "Faizi"
+    },
+    "capital": {
+      "en": "Cairo",
+      "tr": "Kahire",
+      "ar": "القاهرة",
+      "sq": "Kajro"
+    },
+    "note": {
+      "en": "al-Fa'iz was caliph from 1154 to 1160, seated at Cairo.",
+      "tr": "Faiz, 1154–1160 yıllarında Kahire merkezli halifedir.",
+      "ar": "الفائز خليفة بين 1154 و1160، ومركزه القاهرة.",
+      "sq": "Faizi qe halife nga 1154 deri në 1160, me qendër në Kajro."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Fâtımîler"
+      }
+    ]
+  },
+  {
+    "id": "al-adid",
+    "line": "contemporary",
+    "role": "caliph",
+    "realm": "fatimid",
+    "start": 1160,
+    "end": 1171,
+    "name": {
+      "en": "al-Adid",
+      "tr": "Adid",
+      "ar": "العاضد",
+      "sq": "Adidi"
+    },
+    "capital": {
+      "en": "Cairo",
+      "tr": "Kahire",
+      "ar": "القاهرة",
+      "sq": "Kajro"
+    },
+    "note": {
+      "en": "al-Adid was caliph from 1160 to 1171, seated at Cairo.",
+      "tr": "Adid, 1160–1171 yıllarında Kahire merkezli halifedir.",
+      "ar": "العاضد خليفة بين 1160 و1171، ومركزه القاهرة.",
+      "sq": "Adidi qe halife nga 1160 deri në 1171, me qendër në Kajro."
+    },
+    "long": {
+      "en": "al-Adid was the last Fatimid caliph. Saladin, his vizier in Cairo, ended the dynasty in 1171 and restored allegiance to the Abbasid caliph in Baghdad.",
+      "tr": "Adid son Fatımi halifesidir. Kahire’de vezir olan Selahaddin 1171’de hanedanı sona erdirdi ve Bağdat’taki Abbasi halifesine bağlılığı yeniden kurdu.",
+      "ar": "العاضد آخر الخلفاء الفاطميين. أنهى وزيره صلاح الدين في القاهرة الدولة سنة 1171 وأعاد الدعوة للخليفة العباسي في بغداد.",
+      "sq": "Adidi ishte halifi i fundit fatimit. Saladini, vezir i tij në Kajro, e mbylli dinastinë më 1171 dhe e ktheu besnikërinë te halifi abasit në Bagdad."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Fâtımîler"
+      }
+    ]
+  },
+  {
+    "id": "abd-al-mumin",
+    "line": "contemporary",
+    "role": "caliph",
+    "realm": "almohad",
+    "start": 1147,
+    "end": 1163,
+    "name": {
+      "en": "Abd al-Mu'min",
+      "tr": "Abdülmümin",
+      "ar": "عبد المؤمن",
+      "sq": "Abdulmu’mini"
+    },
+    "capital": {
+      "en": "Marrakesh",
+      "tr": "Merrakeş",
+      "ar": "مراكش",
+      "sq": "Marakeşi"
+    },
+    "note": {
+      "en": "Abd al-Mu'min was caliph from 1147 to 1163, seated at Marrakesh.",
+      "tr": "Abdülmümin, 1147–1163 yıllarında Merrakeş merkezli halifedir.",
+      "ar": "عبد المؤمن خليفة بين 1147 و1163، ومركزه مراكش.",
+      "sq": "Abdulmu’mini qe halife nga 1147 deri në 1163, me qendër në Marakeşi."
+    },
+    "long": {
+      "en": "Abd al-Mu'min led the Almohads, who used the caliphal title across the Maghreb and southern Iberia.",
+      "tr": "Abdülmümin, halife unvanını Mağrip ve güney Endülüs’te kullanan Muvahhidlere başlık etti.",
+      "ar": "قاد عبد المؤمن الموحدين، الذين استعملوا لقب الخلافة في المغرب وجنوب الأندلس.",
+      "sq": "Abdulmu’mini i priu Muvahhidëve, të cilët e përdorën titullin e hilafetit në Magreb dhe në Iberiun jugor."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Muvahhidler"
+      }
+    ]
+  },
+  {
+    "id": "abu-yaqub-yusuf",
+    "line": "contemporary",
+    "role": "caliph",
+    "realm": "almohad",
+    "start": 1163,
+    "end": 1184,
+    "name": {
+      "en": "Abu Yaqub Yusuf",
+      "tr": "Ebu Yakub Yusuf",
+      "ar": "أبو يعقوب يوسف",
+      "sq": "Ebu Jakub Jusufi"
+    },
+    "capital": {
+      "en": "Marrakesh",
+      "tr": "Merrakeş",
+      "ar": "مراكش",
+      "sq": "Marakeşi"
+    },
+    "note": {
+      "en": "Abu Yaqub Yusuf was caliph from 1163 to 1184, seated at Marrakesh.",
+      "tr": "Ebu Yakub Yusuf, 1163–1184 yıllarında Merrakeş merkezli halifedir.",
+      "ar": "أبو يعقوب يوسف خليفة بين 1163 و1184، ومركزه مراكش.",
+      "sq": "Ebu Jakub Jusufi qe halife nga 1163 deri në 1184, me qendër në Marakeşi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Muvahhidler"
+      }
+    ]
+  },
+  {
+    "id": "yaqub-al-mansur",
+    "line": "contemporary",
+    "role": "caliph",
+    "realm": "almohad",
+    "start": 1184,
+    "end": 1199,
+    "name": {
+      "en": "Yaqub al-Mansur",
+      "tr": "Yakub el-Mansur",
+      "ar": "يعقوب المنصور",
+      "sq": "Jakub el-Mansuri"
+    },
+    "capital": {
+      "en": "Marrakesh",
+      "tr": "Merrakeş",
+      "ar": "مراكش",
+      "sq": "Marakeşi"
+    },
+    "note": {
+      "en": "Yaqub al-Mansur was caliph from 1184 to 1199, seated at Marrakesh.",
+      "tr": "Yakub el-Mansur, 1184–1199 yıllarında Merrakeş merkezli halifedir.",
+      "ar": "يعقوب المنصور خليفة بين 1184 و1199، ومركزه مراكش.",
+      "sq": "Jakub el-Mansuri qe halife nga 1184 deri në 1199, me qendër në Marakeşi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Muvahhidler"
+      }
+    ]
+  },
+  {
+    "id": "al-nasir-almohad",
+    "line": "contemporary",
+    "role": "caliph",
+    "realm": "almohad",
+    "start": 1199,
+    "end": 1213,
+    "name": {
+      "en": "al-Nasir",
+      "tr": "Nasır",
+      "ar": "الناصر",
+      "sq": "Nasiri"
+    },
+    "capital": {
+      "en": "Marrakesh",
+      "tr": "Merrakeş",
+      "ar": "مراكش",
+      "sq": "Marakeşi"
+    },
+    "note": {
+      "en": "al-Nasir was caliph from 1199 to 1213, seated at Marrakesh.",
+      "tr": "Nasır, 1199–1213 yıllarında Merrakeş merkezli halifedir.",
+      "ar": "الناصر خليفة بين 1199 و1213، ومركزه مراكش.",
+      "sq": "Nasiri qe halife nga 1199 deri në 1213, me qendër në Marakeşi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Muvahhidler"
+      }
+    ]
+  },
+  {
+    "id": "yusuf-ii-almohad",
+    "line": "contemporary",
+    "role": "caliph",
+    "realm": "almohad",
+    "start": 1213,
+    "end": 1224,
+    "name": {
+      "en": "Yusuf II al-Mustansir",
+      "tr": "II. Yusuf Müstansır",
+      "ar": "يوسف المستنصر",
+      "sq": "Jusufi II"
+    },
+    "capital": {
+      "en": "Marrakesh",
+      "tr": "Merrakeş",
+      "ar": "مراكش",
+      "sq": "Marakeşi"
+    },
+    "note": {
+      "en": "Yusuf II al-Mustansir was caliph from 1213 to 1224, seated at Marrakesh.",
+      "tr": "II. Yusuf Müstansır, 1213–1224 yıllarında Merrakeş merkezli halifedir.",
+      "ar": "يوسف المستنصر خليفة بين 1213 و1224، ومركزه مراكش.",
+      "sq": "Jusufi II qe halife nga 1213 deri në 1224, me qendër në Marakeşi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Muvahhidler"
+      }
+    ]
+  },
+  {
+    "id": "al-adil-almohad",
+    "line": "contemporary",
+    "role": "caliph",
+    "realm": "almohad",
+    "start": 1224,
+    "end": 1227,
+    "name": {
+      "en": "al-Adil",
+      "tr": "Adil",
+      "ar": "العادل",
+      "sq": "Adili"
+    },
+    "capital": {
+      "en": "Marrakesh",
+      "tr": "Merrakeş",
+      "ar": "مراكش",
+      "sq": "Marakeşi"
+    },
+    "note": {
+      "en": "al-Adil was caliph from 1224 to 1227, seated at Marrakesh.",
+      "tr": "Adil, 1224–1227 yıllarında Merrakeş merkezli halifedir.",
+      "ar": "العادل خليفة بين 1224 و1227، ومركزه مراكش.",
+      "sq": "Adili qe halife nga 1224 deri në 1227, me qendër në Marakeşi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Muvahhidler"
+      }
+    ]
+  },
+  {
+    "id": "al-mamun-almohad",
+    "line": "contemporary",
+    "role": "caliph",
+    "realm": "almohad",
+    "start": 1227,
+    "end": 1232,
+    "name": {
+      "en": "al-Ma'mun",
+      "tr": "Me’mun",
+      "ar": "المأمون",
+      "sq": "Me'muni"
+    },
+    "capital": {
+      "en": "Marrakesh",
+      "tr": "Merrakeş",
+      "ar": "مراكش",
+      "sq": "Marakeşi"
+    },
+    "note": {
+      "en": "al-Ma'mun was caliph from 1227 to 1232, seated at Marrakesh.",
+      "tr": "Me’mun, 1227–1232 yıllarında Merrakeş merkezli halifedir.",
+      "ar": "المأمون خليفة بين 1227 و1232، ومركزه مراكش.",
+      "sq": "Me'muni qe halife nga 1227 deri në 1232, me qendër në Marakeşi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Muvahhidler"
+      }
+    ]
+  },
+  {
+    "id": "al-rashid-almohad",
+    "line": "contemporary",
+    "role": "caliph",
+    "realm": "almohad",
+    "start": 1232,
+    "end": 1242,
+    "name": {
+      "en": "al-Rashid",
+      "tr": "Reşid",
+      "ar": "الرشيد",
+      "sq": "Rreshidi"
+    },
+    "capital": {
+      "en": "Marrakesh",
+      "tr": "Merrakeş",
+      "ar": "مراكش",
+      "sq": "Marakeşi"
+    },
+    "note": {
+      "en": "al-Rashid was caliph from 1232 to 1242, seated at Marrakesh.",
+      "tr": "Reşid, 1232–1242 yıllarında Merrakeş merkezli halifedir.",
+      "ar": "الرشيد خليفة بين 1232 و1242، ومركزه مراكش.",
+      "sq": "Rreshidi qe halife nga 1232 deri në 1242, me qendër në Marakeşi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Muvahhidler"
+      }
+    ]
+  },
+  {
+    "id": "al-said-almohad",
+    "line": "contemporary",
+    "role": "caliph",
+    "realm": "almohad",
+    "start": 1242,
+    "end": 1248,
+    "name": {
+      "en": "al-Said",
+      "tr": "Said",
+      "ar": "السعيد",
+      "sq": "Saidi"
+    },
+    "capital": {
+      "en": "Marrakesh",
+      "tr": "Merrakeş",
+      "ar": "مراكش",
+      "sq": "Marakeşi"
+    },
+    "note": {
+      "en": "al-Said was caliph from 1242 to 1248, seated at Marrakesh.",
+      "tr": "Said, 1242–1248 yıllarında Merrakeş merkezli halifedir.",
+      "ar": "السعيد خليفة بين 1242 و1248، ومركزه مراكش.",
+      "sq": "Saidi qe halife nga 1242 deri në 1248, me qendër në Marakeşi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Muvahhidler"
+      }
+    ]
+  },
+  {
+    "id": "al-murtada-almohad",
+    "line": "contemporary",
+    "role": "caliph",
+    "realm": "almohad",
+    "start": 1248,
+    "end": 1266,
+    "name": {
+      "en": "al-Murtada",
+      "tr": "Murtaza",
+      "ar": "المرتضى",
+      "sq": "Murtadaja"
+    },
+    "capital": {
+      "en": "Marrakesh",
+      "tr": "Merrakeş",
+      "ar": "مراكش",
+      "sq": "Marakeşi"
+    },
+    "note": {
+      "en": "al-Murtada was caliph from 1248 to 1266, seated at Marrakesh.",
+      "tr": "Murtaza, 1248–1266 yıllarında Merrakeş merkezli halifedir.",
+      "ar": "المرتضى خليفة بين 1248 و1266، ومركزه مراكش.",
+      "sq": "Murtadaja qe halife nga 1248 deri në 1266, me qendër në Marakeşi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Muvahhidler"
+      }
+    ]
+  },
+  {
+    "id": "al-wathiq-almohad",
+    "line": "contemporary",
+    "role": "caliph",
+    "realm": "almohad",
+    "start": 1266,
+    "end": 1269,
+    "name": {
+      "en": "al-Wathiq",
+      "tr": "Vasık",
+      "ar": "الواثق",
+      "sq": "Vathiku"
+    },
+    "capital": {
+      "en": "Marrakesh",
+      "tr": "Merrakeş",
+      "ar": "مراكش",
+      "sq": "Marakeşi"
+    },
+    "note": {
+      "en": "al-Wathiq was caliph from 1266 to 1269, seated at Marrakesh.",
+      "tr": "Vasık, 1266–1269 yıllarında Merrakeş merkezli halifedir.",
+      "ar": "الواثق خليفة بين 1266 و1269، ومركزه مراكش.",
+      "sq": "Vathiku qe halife nga 1266 deri në 1269, me qendër në Marakeşi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Muvahhidler"
+      }
+    ]
+  },
+  {
+    "id": "tughril",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "seljuk",
+    "start": 1040,
+    "end": 1063,
+    "name": {
+      "en": "Tughril Beg",
+      "tr": "Tuğrul Bey",
+      "ar": "طغرل بك",
+      "sq": "Tugrul Beu"
+    },
+    "capital": {
+      "en": "Rayy",
+      "tr": "Rey",
+      "ar": "الري",
+      "sq": "Rei"
+    },
+    "note": {
+      "en": "Tughril Beg was sultan from 1040 to 1063, seated at Rayy.",
+      "tr": "Tuğrul Bey, 1040–1063 yıllarında Rey merkezli sultandır.",
+      "ar": "طغرل بك سلطان بين 1040 و1063، ومركزه الري.",
+      "sq": "Tugrul Beu qe sulltan nga 1040 deri në 1063, me qendër në Rei."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Büyük Selçuklular"
+      }
+    ]
+  },
+  {
+    "id": "alp-arslan",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "seljuk",
+    "start": 1063,
+    "end": 1072,
+    "name": {
+      "en": "Alp Arslan",
+      "tr": "Alparslan",
+      "ar": "ألب أرسلان",
+      "sq": "Alp Arslani"
+    },
+    "capital": {
+      "en": "Rayy",
+      "tr": "Rey",
+      "ar": "الري",
+      "sq": "Rei"
+    },
+    "note": {
+      "en": "Alp Arslan was sultan from 1063 to 1072, seated at Rayy.",
+      "tr": "Alparslan, 1063–1072 yıllarında Rey merkezli sultandır.",
+      "ar": "ألب أرسلان سلطان بين 1063 و1072، ومركزه الري.",
+      "sq": "Alp Arslani qe sulltan nga 1063 deri në 1072, me qendër në Rei."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Büyük Selçuklular"
+      }
+    ]
+  },
+  {
+    "id": "malik-shah-i",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "seljuk",
+    "start": 1072,
+    "end": 1092,
+    "name": {
+      "en": "Malik-Shah I",
+      "tr": "Melikşah",
+      "ar": "ملكشاه",
+      "sq": "Melikshahu"
+    },
+    "capital": {
+      "en": "Isfahan",
+      "tr": "İsfahan",
+      "ar": "أصفهان",
+      "sq": "Isfahani"
+    },
+    "note": {
+      "en": "Malik-Shah I was sultan from 1072 to 1092, seated at Isfahan.",
+      "tr": "Melikşah, 1072–1092 yıllarında İsfahan merkezli sultandır.",
+      "ar": "ملكشاه سلطان بين 1072 و1092، ومركزه أصفهان.",
+      "sq": "Melikshahu qe sulltan nga 1072 deri në 1092, me qendër në Isfahani."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Büyük Selçuklular"
+      }
+    ]
+  },
+  {
+    "id": "mahmud-seljuk",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "seljuk",
+    "start": 1092,
+    "end": 1094,
+    "name": {
+      "en": "Mahmud I",
+      "tr": "I. Mahmud",
+      "ar": "محمود الأول",
+      "sq": "Mahmudi I"
+    },
+    "capital": {
+      "en": "Isfahan",
+      "tr": "İsfahan",
+      "ar": "أصفهان",
+      "sq": "Isfahani"
+    },
+    "note": {
+      "en": "Mahmud I was sultan from 1092 to 1094, seated at Isfahan.",
+      "tr": "I. Mahmud, 1092–1094 yıllarında İsfahan merkezli sultandır.",
+      "ar": "محمود الأول سلطان بين 1092 و1094، ومركزه أصفهان.",
+      "sq": "Mahmudi I qe sulltan nga 1092 deri në 1094, me qendër në Isfahani."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Büyük Selçuklular"
+      }
+    ]
+  },
+  {
+    "id": "barkiyaruq",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "seljuk",
+    "start": 1094,
+    "end": 1105,
+    "name": {
+      "en": "Barkiyaruq",
+      "tr": "Berkyaruk",
+      "ar": "بركياروق",
+      "sq": "Berkjaruku"
+    },
+    "capital": {
+      "en": "Rayy",
+      "tr": "Rey",
+      "ar": "الري",
+      "sq": "Rei"
+    },
+    "note": {
+      "en": "Barkiyaruq was sultan from 1094 to 1105, seated at Rayy.",
+      "tr": "Berkyaruk, 1094–1105 yıllarında Rey merkezli sultandır.",
+      "ar": "بركياروق سلطان بين 1094 و1105، ومركزه الري.",
+      "sq": "Berkjaruku qe sulltan nga 1094 deri në 1105, me qendër në Rei."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Büyük Selçuklular"
+      }
+    ]
+  },
+  {
+    "id": "muhammad-tapar",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "seljuk",
+    "start": 1105,
+    "end": 1118,
+    "name": {
+      "en": "Muhammad I Tapar",
+      "tr": "Muhammed Tapar",
+      "ar": "محمد تبر",
+      "sq": "Muhamed Tapari"
+    },
+    "capital": {
+      "en": "Isfahan",
+      "tr": "İsfahan",
+      "ar": "أصفهان",
+      "sq": "Isfahani"
+    },
+    "note": {
+      "en": "Muhammad I Tapar was sultan from 1105 to 1118, seated at Isfahan.",
+      "tr": "Muhammed Tapar, 1105–1118 yıllarında İsfahan merkezli sultandır.",
+      "ar": "محمد تبر سلطان بين 1105 و1118، ومركزه أصفهان.",
+      "sq": "Muhamed Tapari qe sulltan nga 1105 deri në 1118, me qendër në Isfahani."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Büyük Selçuklular"
+      }
+    ]
+  },
+  {
+    "id": "sanjar",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "seljuk",
+    "start": 1118,
+    "end": 1157,
+    "name": {
+      "en": "Ahmad Sanjar",
+      "tr": "Sultan Sencer",
+      "ar": "أحمد سنجر",
+      "sq": "Ahmed Senxheri"
+    },
+    "capital": {
+      "en": "Merv",
+      "tr": "Merv",
+      "ar": "مرو",
+      "sq": "Mervi"
+    },
+    "note": {
+      "en": "Ahmad Sanjar was sultan from 1118 to 1157, seated at Merv.",
+      "tr": "Sultan Sencer, 1118–1157 yıllarında Merv merkezli sultandır.",
+      "ar": "أحمد سنجر سلطان بين 1118 و1157، ومركزه مرو.",
+      "sq": "Ahmed Senxheri qe sulltan nga 1118 deri në 1157, me qendër në Mervi."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Büyük Selçuklular"
+      }
+    ]
+  },
+  {
+    "id": "suleyman-rum",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "rum",
+    "start": 1077,
+    "end": 1086,
+    "name": {
+      "en": "Suleiman ibn Qutalmish",
+      "tr": "Kutalmışoğlu Süleyman Şah",
+      "ar": "سليمان بن قتلمش",
+      "sq": "Sulejman ibn Kutalmishi"
+    },
+    "capital": {
+      "en": "Nicaea (İznik)",
+      "tr": "İznik",
+      "ar": "نيقية",
+      "sq": "Nikea (Izniku)"
+    },
+    "note": {
+      "en": "Suleiman ibn Qutalmish was sultan from 1077 to 1086, seated at Nicaea (İznik).",
+      "tr": "Kutalmışoğlu Süleyman Şah, 1077–1086 yıllarında İznik merkezli sultandır.",
+      "ar": "سليمان بن قتلمش سلطان بين 1077 و1086، ومركزه نيقية.",
+      "sq": "Sulejman ibn Kutalmishi qe sulltan nga 1077 deri në 1086, me qendër në Nikea (Izniku)."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Anadolu Selçukluları"
+      }
+    ]
+  },
+  {
+    "id": "kilij-arslan-i",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "rum",
+    "start": 1092,
+    "end": 1107,
+    "name": {
+      "en": "Kilij Arslan I",
+      "tr": "I. Kılıç Arslan",
+      "ar": "قلج أرسلان الأول",
+      "sq": "Kiliç Arslani I"
+    },
+    "capital": {
+      "en": "Nicaea (İznik)",
+      "tr": "İznik",
+      "ar": "نيقية",
+      "sq": "Nikea (Izniku)"
+    },
+    "note": {
+      "en": "Kilij Arslan I was sultan from 1092 to 1107, seated at Nicaea (İznik).",
+      "tr": "I. Kılıç Arslan, 1092–1107 yıllarında İznik merkezli sultandır.",
+      "ar": "قلج أرسلان الأول سلطان بين 1092 و1107، ومركزه نيقية.",
+      "sq": "Kiliç Arslani I qe sulltan nga 1092 deri në 1107, me qendër në Nikea (Izniku)."
+    },
+    "long": {
+      "en": "Kilij Arslan I ruled from Nicaea (İznik) until the First Crusade took it in 1097. After that the Seljuks of Rum made Konya their capital.",
+      "tr": "I. Kılıç Arslan, Birinci Haçlı Seferi 1097’de İznik’i alana kadar buradan yönetti. Bundan sonra Türkiye Selçukluları başkenti Konya’ya taşıdı.",
+      "ar": "حكم قلج أرسلان الأول من نيقية حتى استولت عليها الحملة الصليبية الأولى سنة 1097، ثم جعل سلاجقة الروم قونية عاصمتهم.",
+      "sq": "Kiliç Arslani I sundoi nga Nikea (Izniku) deri sa e mori Kryqëzata e Parë më 1097. Pas kësaj Selxhukët e Rumit e bënë kryeqytet Konjën."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Anadolu Selçukluları"
+      }
+    ]
+  },
+  {
+    "id": "malik-shah-rum",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "rum",
+    "start": 1110,
+    "end": 1116,
+    "name": {
+      "en": "Malik Shah",
+      "tr": "Melikşah",
+      "ar": "ملكشاه",
+      "sq": "Melikshahu"
+    },
+    "capital": {
+      "en": "Konya",
+      "tr": "Konya",
+      "ar": "قونية",
+      "sq": "Konja"
+    },
+    "note": {
+      "en": "Malik Shah was sultan from 1110 to 1116, seated at Konya.",
+      "tr": "Melikşah, 1110–1116 yıllarında Konya merkezli sultandır.",
+      "ar": "ملكشاه سلطان بين 1110 و1116، ومركزه قونية.",
+      "sq": "Melikshahu qe sulltan nga 1110 deri në 1116, me qendër në Konja."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Anadolu Selçukluları"
+      }
+    ]
+  },
+  {
+    "id": "masud-i",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "rum",
+    "start": 1116,
+    "end": 1156,
+    "name": {
+      "en": "Masud I",
+      "tr": "I. Mesud",
+      "ar": "مسعود الأول",
+      "sq": "Mesudi I"
+    },
+    "capital": {
+      "en": "Konya",
+      "tr": "Konya",
+      "ar": "قونية",
+      "sq": "Konja"
+    },
+    "note": {
+      "en": "Masud I was sultan from 1116 to 1156, seated at Konya.",
+      "tr": "I. Mesud, 1116–1156 yıllarında Konya merkezli sultandır.",
+      "ar": "مسعود الأول سلطان بين 1116 و1156، ومركزه قونية.",
+      "sq": "Mesudi I qe sulltan nga 1116 deri në 1156, me qendër në Konja."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Anadolu Selçukluları"
+      }
+    ]
+  },
+  {
+    "id": "kilij-arslan-ii",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "rum",
+    "start": 1156,
+    "end": 1192,
+    "name": {
+      "en": "Kilij Arslan II",
+      "tr": "II. Kılıç Arslan",
+      "ar": "قلج أرسلان الثاني",
+      "sq": "Kiliç Arslani II"
+    },
+    "capital": {
+      "en": "Konya",
+      "tr": "Konya",
+      "ar": "قونية",
+      "sq": "Konja"
+    },
+    "note": {
+      "en": "Kilij Arslan II was sultan from 1156 to 1192, seated at Konya.",
+      "tr": "II. Kılıç Arslan, 1156–1192 yıllarında Konya merkezli sultandır.",
+      "ar": "قلج أرسلان الثاني سلطان بين 1156 و1192، ومركزه قونية.",
+      "sq": "Kiliç Arslani II qe sulltan nga 1156 deri në 1192, me qendër në Konja."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Anadolu Selçukluları"
+      }
+    ]
+  },
+  {
+    "id": "kaykhusraw-i",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "rum",
+    "start": 1192,
+    "end": 1196,
+    "name": {
+      "en": "Kaykhusraw I",
+      "tr": "I. Gıyaseddin Keyhüsrev",
+      "ar": "كيخسرو الأول",
+      "sq": "Kejhusrevi I"
+    },
+    "capital": {
+      "en": "Konya",
+      "tr": "Konya",
+      "ar": "قونية",
+      "sq": "Konja"
+    },
+    "note": {
+      "en": "Kaykhusraw I was sultan from 1192 to 1196, seated at Konya.",
+      "tr": "I. Gıyaseddin Keyhüsrev, 1192–1196 yıllarında Konya merkezli sultandır.",
+      "ar": "كيخسرو الأول سلطان بين 1192 و1196، ومركزه قونية.",
+      "sq": "Kejhusrevi I qe sulltan nga 1192 deri në 1196, me qendër në Konja."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Anadolu Selçukluları"
+      }
+    ]
+  },
+  {
+    "id": "suleyman-ii-rum",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "rum",
+    "start": 1196,
+    "end": 1204,
+    "name": {
+      "en": "Suleiman II",
+      "tr": "II. Süleyman Şah",
+      "ar": "سليمان الثاني",
+      "sq": "Sulejmani II"
+    },
+    "capital": {
+      "en": "Konya",
+      "tr": "Konya",
+      "ar": "قونية",
+      "sq": "Konja"
+    },
+    "note": {
+      "en": "Suleiman II was sultan from 1196 to 1204, seated at Konya.",
+      "tr": "II. Süleyman Şah, 1196–1204 yıllarında Konya merkezli sultandır.",
+      "ar": "سليمان الثاني سلطان بين 1196 و1204، ومركزه قونية.",
+      "sq": "Sulejmani II qe sulltan nga 1196 deri në 1204, me qendër në Konja."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Anadolu Selçukluları"
+      }
+    ]
+  },
+  {
+    "id": "kilij-arslan-iii",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "rum",
+    "start": 1204,
+    "end": 1205,
+    "name": {
+      "en": "Kilij Arslan III",
+      "tr": "III. Kılıç Arslan",
+      "ar": "قلج أرسلان الثالث",
+      "sq": "Kiliç Arslani III"
+    },
+    "capital": {
+      "en": "Konya",
+      "tr": "Konya",
+      "ar": "قونية",
+      "sq": "Konja"
+    },
+    "note": {
+      "en": "Kilij Arslan III was sultan from 1204 to 1205, seated at Konya.",
+      "tr": "III. Kılıç Arslan, 1204–1205 yıllarında Konya merkezli sultandır.",
+      "ar": "قلج أرسلان الثالث سلطان بين 1204 و1205، ومركزه قونية.",
+      "sq": "Kiliç Arslani III qe sulltan nga 1204 deri në 1205, me qendër në Konja."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Anadolu Selçukluları"
+      }
+    ]
+  },
+  {
+    "id": "kaykhusraw-i-restored",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "rum",
+    "start": 1205,
+    "end": 1211,
+    "name": {
+      "en": "Kaykhusraw I",
+      "tr": "I. Gıyaseddin Keyhüsrev",
+      "ar": "كيخسرو الأول",
+      "sq": "Kejhusrevi I"
+    },
+    "capital": {
+      "en": "Konya",
+      "tr": "Konya",
+      "ar": "قونية",
+      "sq": "Konja"
+    },
+    "note": {
+      "en": "Kaykhusraw I was sultan from 1205 to 1211, seated at Konya.",
+      "tr": "I. Gıyaseddin Keyhüsrev, 1205–1211 yıllarında Konya merkezli sultandır.",
+      "ar": "كيخسرو الأول سلطان بين 1205 و1211، ومركزه قونية.",
+      "sq": "Kejhusrevi I qe sulltan nga 1205 deri në 1211, me qendër në Konja."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Anadolu Selçukluları"
+      }
+    ]
+  },
+  {
+    "id": "kaykawus-i",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "rum",
+    "start": 1211,
+    "end": 1220,
+    "name": {
+      "en": "Kaykawus I",
+      "tr": "I. İzzeddin Keykâvus",
+      "ar": "كيكاوس الأول",
+      "sq": "Kejkavusi I"
+    },
+    "capital": {
+      "en": "Konya",
+      "tr": "Konya",
+      "ar": "قونية",
+      "sq": "Konja"
+    },
+    "note": {
+      "en": "Kaykawus I was sultan from 1211 to 1220, seated at Konya.",
+      "tr": "I. İzzeddin Keykâvus, 1211–1220 yıllarında Konya merkezli sultandır.",
+      "ar": "كيكاوس الأول سلطان بين 1211 و1220، ومركزه قونية.",
+      "sq": "Kejkavusi I qe sulltan nga 1211 deri në 1220, me qendër në Konja."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Anadolu Selçukluları"
+      }
+    ]
+  },
+  {
+    "id": "kayqubad-i",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "rum",
+    "start": 1220,
+    "end": 1237,
+    "name": {
+      "en": "Kayqubad I",
+      "tr": "I. Alâeddin Keykubad",
+      "ar": "كيقباد الأول",
+      "sq": "Kejkubadi I"
+    },
+    "capital": {
+      "en": "Konya",
+      "tr": "Konya",
+      "ar": "قونية",
+      "sq": "Konja"
+    },
+    "note": {
+      "en": "Kayqubad I was sultan from 1220 to 1237, seated at Konya.",
+      "tr": "I. Alâeddin Keykubad, 1220–1237 yıllarında Konya merkezli sultandır.",
+      "ar": "كيقباد الأول سلطان بين 1220 و1237، ومركزه قونية.",
+      "sq": "Kejkubadi I qe sulltan nga 1220 deri në 1237, me qendër në Konja."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Anadolu Selçukluları"
+      }
+    ]
+  },
+  {
+    "id": "kaykhusraw-ii",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "rum",
+    "start": 1237,
+    "end": 1246,
+    "name": {
+      "en": "Kaykhusraw II",
+      "tr": "II. Gıyaseddin Keyhüsrev",
+      "ar": "كيخسرو الثاني",
+      "sq": "Kejhusrevi II"
+    },
+    "capital": {
+      "en": "Konya",
+      "tr": "Konya",
+      "ar": "قونية",
+      "sq": "Konja"
+    },
+    "note": {
+      "en": "Kaykhusraw II was sultan from 1237 to 1246, seated at Konya.",
+      "tr": "II. Gıyaseddin Keyhüsrev, 1237–1246 yıllarında Konya merkezli sultandır.",
+      "ar": "كيخسرو الثاني سلطان بين 1237 و1246، ومركزه قونية.",
+      "sq": "Kejhusrevi II qe sulltan nga 1237 deri në 1246, me qendër në Konja."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Anadolu Selçukluları"
+      }
+    ]
+  },
+  {
+    "id": "kaykawus-ii",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "rum",
+    "start": 1246,
+    "end": 1262,
+    "name": {
+      "en": "Kaykawus II",
+      "tr": "II. İzzeddin Keykâvus",
+      "ar": "كيكاوس الثاني",
+      "sq": "Kejkavusi II"
+    },
+    "capital": {
+      "en": "Konya",
+      "tr": "Konya",
+      "ar": "قونية",
+      "sq": "Konja"
+    },
+    "note": {
+      "en": "Kaykawus II was sultan from 1246 to 1262, seated at Konya.",
+      "tr": "II. İzzeddin Keykâvus, 1246–1262 yıllarında Konya merkezli sultandır.",
+      "ar": "كيكاوس الثاني سلطان بين 1246 و1262، ومركزه قونية.",
+      "sq": "Kejkavusi II qe sulltan nga 1246 deri në 1262, me qendër në Konja."
+    },
+    "long": {
+      "en": "After the Mongol victory at Köse Dağ in 1243 the sultans of Rum ruled as Mongol vassals. Kaykawus II shared the throne with his brothers for part of this period, so the dates here show only his overall span.",
+      "tr": "1243’te Kösedağ’da Moğollar kazandıktan sonra Rum sultanları Moğol tâbii olarak hüküm sürdü. II. Keykâvus bu dönemin bir kısmında tahtı kardeşleriyle paylaştı; buradaki tarihler yalnızca genel süresini gösterir.",
+      "ar": "بعد انتصار المغول في كوسه داغ سنة 1243 حكم سلاطين الروم تابعين للمغول. شارك كيكاوس الثاني إخوته العرش في جزء من هذه الفترة، فالتواريخ هنا تبيّن مدته الإجمالية فقط.",
+      "sq": "Pas fitores së mongolëve në Kose Dag më 1243, sulltanët e Rumit sunduan si vasalë të mongolëve. Kejkavusi II e ndau fronin me vëllezërit për një pjesë të kësaj kohe, kështu që datat këtu tregojnë vetëm kohëzgjatjen e përgjithshme."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Anadolu Selçukluları"
+      }
+    ]
+  },
+  {
+    "id": "kilij-arslan-iv",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "rum",
+    "start": 1262,
+    "end": 1265,
+    "name": {
+      "en": "Kilij Arslan IV",
+      "tr": "IV. Kılıç Arslan",
+      "ar": "قلج أرسلان الرابع",
+      "sq": "Kiliç Arslani IV"
+    },
+    "capital": {
+      "en": "Konya",
+      "tr": "Konya",
+      "ar": "قونية",
+      "sq": "Konja"
+    },
+    "note": {
+      "en": "Kilij Arslan IV was sultan from 1262 to 1265, seated at Konya.",
+      "tr": "IV. Kılıç Arslan, 1262–1265 yıllarında Konya merkezli sultandır.",
+      "ar": "قلج أرسلان الرابع سلطان بين 1262 و1265، ومركزه قونية.",
+      "sq": "Kiliç Arslani IV qe sulltan nga 1262 deri në 1265, me qendër në Konja."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Anadolu Selçukluları"
+      }
+    ]
+  },
+  {
+    "id": "kaykhusraw-iii",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "rum",
+    "start": 1265,
+    "end": 1284,
+    "name": {
+      "en": "Kaykhusraw III",
+      "tr": "III. Gıyaseddin Keyhüsrev",
+      "ar": "كيخسرو الثالث",
+      "sq": "Kejhusrevi III"
+    },
+    "capital": {
+      "en": "Konya",
+      "tr": "Konya",
+      "ar": "قونية",
+      "sq": "Konja"
+    },
+    "note": {
+      "en": "Kaykhusraw III was sultan from 1265 to 1284, seated at Konya.",
+      "tr": "III. Gıyaseddin Keyhüsrev, 1265–1284 yıllarında Konya merkezli sultandır.",
+      "ar": "كيخسرو الثالث سلطان بين 1265 و1284، ومركزه قونية.",
+      "sq": "Kejhusrevi III qe sulltan nga 1265 deri në 1284, me qendër në Konja."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Anadolu Selçukluları"
+      }
+    ]
+  },
+  {
+    "id": "masud-ii",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "rum",
+    "start": 1284,
+    "end": 1297,
+    "name": {
+      "en": "Masud II",
+      "tr": "II. Mesud",
+      "ar": "مسعود الثاني",
+      "sq": "Mesudi II"
+    },
+    "capital": {
+      "en": "Konya",
+      "tr": "Konya",
+      "ar": "قونية",
+      "sq": "Konja"
+    },
+    "note": {
+      "en": "Masud II was sultan from 1284 to 1297, seated at Konya.",
+      "tr": "II. Mesud, 1284–1297 yıllarında Konya merkezli sultandır.",
+      "ar": "مسعود الثاني سلطان بين 1284 و1297، ومركزه قونية.",
+      "sq": "Mesudi II qe sulltan nga 1284 deri në 1297, me qendër në Konja."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Anadolu Selçukluları"
+      }
+    ]
+  },
+  {
+    "id": "kayqubad-iii",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "rum",
+    "start": 1298,
+    "end": 1302,
+    "name": {
+      "en": "Kayqubad III",
+      "tr": "III. Alâeddin Keykubad",
+      "ar": "كيقباد الثالث",
+      "sq": "Kejkubadi III"
+    },
+    "capital": {
+      "en": "Konya",
+      "tr": "Konya",
+      "ar": "قونية",
+      "sq": "Konja"
+    },
+    "note": {
+      "en": "Kayqubad III was sultan from 1298 to 1302, seated at Konya.",
+      "tr": "III. Alâeddin Keykubad, 1298–1302 yıllarında Konya merkezli sultandır.",
+      "ar": "كيقباد الثالث سلطان بين 1298 و1302، ومركزه قونية.",
+      "sq": "Kejkubadi III qe sulltan nga 1298 deri në 1302, me qendër në Konja."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Anadolu Selçukluları"
+      }
+    ]
+  },
+  {
+    "id": "masud-ii-restored",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "rum",
+    "start": 1303,
+    "end": 1308,
+    "name": {
+      "en": "Masud II",
+      "tr": "II. Mesud",
+      "ar": "مسعود الثاني",
+      "sq": "Mesudi II"
+    },
+    "capital": {
+      "en": "Konya",
+      "tr": "Konya",
+      "ar": "قونية",
+      "sq": "Konja"
+    },
+    "note": {
+      "en": "Masud II was sultan from 1303 to 1308, seated at Konya.",
+      "tr": "II. Mesud, 1303–1308 yıllarında Konya merkezli sultandır.",
+      "ar": "مسعود الثاني سلطان بين 1303 و1308، ومركزه قونية.",
+      "sq": "Mesudi II qe sulltan nga 1303 deri në 1308, me qendër në Konja."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Anadolu Selçukluları"
+      }
+    ]
+  },
+  {
+    "id": "osman-i",
+    "line": "contemporary",
+    "role": "bey",
+    "realm": "ottoman-state",
+    "start": 1299,
+    "end": 1324,
+    "name": {
+      "en": "Osman I",
+      "tr": "Osman Gazi",
+      "ar": "عثمان الأول",
+      "sq": "Osmani I"
+    },
+    "capital": {
+      "en": "Söğüt",
+      "tr": "Söğüt",
+      "ar": "سوغوت",
+      "sq": "Sogyti"
+    },
+    "note": {
+      "en": "Osman I was bey from 1299 to 1324, seated at Söğüt.",
+      "tr": "Osman Gazi, 1299–1324 yıllarında Söğüt merkezli beydir.",
+      "ar": "عثمان الأول بك بين 1299 و1324، ومركزه سوغوت.",
+      "sq": "Osmani I qe bej nga 1299 deri në 1324, me qendër në Sogyti."
+    },
+    "long": {
+      "en": "The traditional founding date of the Ottoman state is 1299, but no source fixes it that precisely. Historians treat 1299 and Osman’s death in 1323 or 1324 as approximate, because the earliest Ottoman chronicles were written more than a century later.",
+      "tr": "Osmanlı Devleti’nin geleneksel kuruluş tarihi 1299’dur, ancak hiçbir kaynak bunu bu kadar kesin belirlemez. İlk Osmanlı kroniklerinin bir asırdan fazla sonra yazılması nedeniyle tarihçiler 1299’u ve Osman’ın 1323 ya da 1324’teki ölümünü yaklaşık kabul eder.",
+      "ar": "التاريخ التقليدي لتأسيس الدولة العثمانية هو 1299، لكن لا مصدر يحدده بهذه الدقة. يعدّ المؤرخون 1299 ووفاة عثمان سنة 1323 أو 1324 تواريخ تقريبية، لأن أقدم الحوليات العثمانية كُتبت بعد أكثر من قرن.",
+      "sq": "Data tradicionale e themelimit të shtetit osman është 1299, por asnjë burim nuk e përcakton aq saktë. Historianët e konsiderojnë 1299-n dhe vdekjen e Osmanit më 1323 ose 1324 si të përafërta, sepse kronikat më të hershme osmane u shkruan më shumë se një shekull më vonë."
+    },
+    "contested": true,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      }
+    ],
+    "views": [
+      {
+        "perspective": {
+          "en": "The frontier holy-war thesis",
+          "tr": "Gazâ tezi",
+          "ar": "أطروحة الجهاد على الثغور",
+          "sq": "Teza e luftës së shenjtë kufitare"
+        },
+        "text": {
+          "en": "The first Ottomans were warriors of the faith (ghazis) on the Byzantine frontier. Their drive to fight for Islam gave the state its purpose and fuelled its growth.",
+          "tr": "İlk Osmanlılar Bizans sınırında gazilerdi. İslâm uğruna savaşma azmi devlete amaç verdi ve büyümesini besledi.",
+          "ar": "كان العثمانيون الأوائل غزاةً مجاهدين على الثغر البيزنطي. وقد منح حماسهم للقتال في سبيل الإسلام الدولةَ غايتها وغذّى نموها.",
+          "sq": "Osmanët e parë ishin luftëtarë të besimit (gazi) në kufirin bizantin. Dëshira e tyre për të luftuar për Islamin i dha shtetit qëllim dhe ushqeu rritjen e tij."
+        },
+        "source": {
+          "work": "The Rise of the Ottoman Empire",
+          "author": "Paul Wittek",
+          "year": 1938
+        }
+      },
+      {
+        "perspective": {
+          "en": "Later critiques",
+          "tr": "Sonraki eleştiriler",
+          "ar": "النقد اللاحق",
+          "sq": "Kritikat e mëvonshme"
+        },
+        "text": {
+          "en": "Frontier society was mixed and pragmatic: Muslims and Christians fought and cooperated on both sides. The warrior-of-the-faith picture comes largely from chronicles written long after Osman.",
+          "tr": "Sınır toplumu karışık ve pragmatikti: Müslümanlar ve Hıristiyanlar her iki yanda hem savaştı hem iş birliği yaptı. Gazi tablosu büyük ölçüde Osman’dan çok sonra yazılan kroniklerden gelir.",
+          "ar": "كان مجتمع الثغور مختلطاً وعملياً: قاتل المسلمون والنصارى وتعاونوا في الجانبين. وصورة المجاهد في سبيل الدين مصدرها في معظمه حوليات كُتبت بعد عثمان بزمن طويل.",
+          "sq": "Shoqëria kufitare ishte e përzier dhe pragmatike: myslimanët dhe të krishterët luftuan dhe bashkëpunuan në të dyja anët. Pamja e luftëtarit të besimit vjen kryesisht nga kronika të shkruara shumë kohë pas Osmanit."
+        },
+        "source": {
+          "work": "Between Two Worlds: The Construction of the Ottoman State",
+          "author": "Cemal Kafadar",
+          "year": 1995
+        }
+      }
+    ]
+  },
+  {
+    "id": "orhan",
+    "line": "contemporary",
+    "role": "bey",
+    "realm": "ottoman-state",
+    "start": 1324,
+    "end": 1362,
+    "name": {
+      "en": "Orhan",
+      "tr": "Orhan Gazi",
+      "ar": "أورخان",
+      "sq": "Orhani"
+    },
+    "capital": {
+      "en": "Bursa",
+      "tr": "Bursa",
+      "ar": "بورصة",
+      "sq": "Bursa"
+    },
+    "note": {
+      "en": "Orhan was bey from 1324 to 1362, seated at Bursa.",
+      "tr": "Orhan Gazi, 1324–1362 yıllarında Bursa merkezli beydir.",
+      "ar": "أورخان بك بين 1324 و1362، ومركزه بورصة.",
+      "sq": "Orhani qe bej nga 1324 deri në 1362, me qendër në Bursa."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      }
+    ]
+  },
+  {
+    "id": "murad-i",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "ottoman-state",
+    "start": 1362,
+    "end": 1389,
+    "name": {
+      "en": "Murad I",
+      "tr": "I. Murad",
+      "ar": "مراد الأول",
+      "sq": "Muradi I"
+    },
+    "capital": {
+      "en": "Edirne",
+      "tr": "Edirne",
+      "ar": "أدرنة",
+      "sq": "Edreneja"
+    },
+    "note": {
+      "en": "Murad I was sultan from 1362 to 1389, seated at Edirne.",
+      "tr": "I. Murad, 1362–1389 yıllarında Edirne merkezli sultandır.",
+      "ar": "مراد الأول سلطان بين 1362 و1389، ومركزه أدرنة.",
+      "sq": "Muradi I qe sulltan nga 1362 deri në 1389, me qendër në Edreneja."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      }
+    ]
+  },
+  {
+    "id": "bayezid-i",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "ottoman-state",
+    "start": 1389,
+    "end": 1402,
+    "name": {
+      "en": "Bayezid I",
+      "tr": "Yıldırım Bayezid",
+      "ar": "بايزيد الأول",
+      "sq": "Bajaziti I"
+    },
+    "capital": {
+      "en": "Edirne",
+      "tr": "Edirne",
+      "ar": "أدرنة",
+      "sq": "Edreneja"
+    },
+    "note": {
+      "en": "Bayezid I was sultan from 1389 to 1402, seated at Edirne.",
+      "tr": "Yıldırım Bayezid, 1389–1402 yıllarında Edirne merkezli sultandır.",
+      "ar": "بايزيد الأول سلطان بين 1389 و1402، ومركزه أدرنة.",
+      "sq": "Bajaziti I qe sulltan nga 1389 deri në 1402, me qendër në Edreneja."
+    },
+    "long": {
+      "en": "Timur defeated and captured Bayezid at Ankara in 1402, and he died in captivity in 1403. His sons then fought each other for about eleven years, the period Turkish historians call the Interregnum (Fetret Devri), until Mehmed I reunited the state in 1413.",
+      "tr": "Timur 1402’de Ankara’da Bayezid’i yenip esir aldı; Bayezid 1403’te esirlikte öldü. Oğulları yaklaşık on bir yıl birbiriyle savaştı; Türk tarihçilerin Fetret Devri dediği bu dönem, I. Mehmed’in 1413’te devleti yeniden birleştirmesiyle sona erdi.",
+      "ar": "هزم تيمور بايزيد وأسره في أنقرة سنة 1402، ومات في الأسر سنة 1403. ثم تقاتل أبناؤه نحو إحدى عشرة سنة، وهي الفترة التي يسميها المؤرخون الأتراك فترة الفتنة، حتى وحّد محمد الأول الدولة سنة 1413.",
+      "sq": "Timuri e mundi dhe e zuri rob Bajazitin në Ankara më 1402, dhe ai vdiq në robëri më 1403. Pastaj bijtë e tij luftuan mes tyre rreth njëmbëdhjetë vjet, periudhë që historianët turq e quajnë Fetret Devri, deri sa Mehmedi I e ribashkoi shtetin më 1413."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      }
+    ]
+  },
+  {
+    "id": "mehmed-i",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "ottoman-state",
+    "start": 1413,
+    "end": 1421,
+    "name": {
+      "en": "Mehmed I",
+      "tr": "Çelebi Mehmed",
+      "ar": "محمد الأول",
+      "sq": "Mehmedi I"
+    },
+    "capital": {
+      "en": "Edirne",
+      "tr": "Edirne",
+      "ar": "أدرنة",
+      "sq": "Edreneja"
+    },
+    "note": {
+      "en": "Mehmed I was sultan from 1413 to 1421, seated at Edirne.",
+      "tr": "Çelebi Mehmed, 1413–1421 yıllarında Edirne merkezli sultandır.",
+      "ar": "محمد الأول سلطان بين 1413 و1421، ومركزه أدرنة.",
+      "sq": "Mehmedi I qe sulltan nga 1413 deri në 1421, me qendër në Edreneja."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      }
+    ]
+  },
+  {
+    "id": "murad-ii",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "ottoman-state",
+    "start": 1421,
+    "end": 1444,
+    "name": {
+      "en": "Murad II",
+      "tr": "II. Murad",
+      "ar": "مراد الثاني",
+      "sq": "Muradi II"
+    },
+    "capital": {
+      "en": "Edirne",
+      "tr": "Edirne",
+      "ar": "أدرنة",
+      "sq": "Edreneja"
+    },
+    "note": {
+      "en": "Murad II was sultan from 1421 to 1444, seated at Edirne.",
+      "tr": "II. Murad, 1421–1444 yıllarında Edirne merkezli sultandır.",
+      "ar": "مراد الثاني سلطان بين 1421 و1444، ومركزه أدرنة.",
+      "sq": "Muradi II qe sulltan nga 1421 deri në 1444, me qendër në Edreneja."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      }
+    ]
+  },
+  {
+    "id": "mehmed-ii-first",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "ottoman-state",
+    "start": 1444,
+    "end": 1446,
+    "name": {
+      "en": "Mehmed II",
+      "tr": "II. Mehmed",
+      "ar": "محمد الثاني",
+      "sq": "Mehmedi II"
+    },
+    "capital": {
+      "en": "Edirne",
+      "tr": "Edirne",
+      "ar": "أدرنة",
+      "sq": "Edreneja"
+    },
+    "note": {
+      "en": "Mehmed II was sultan from 1444 to 1446, seated at Edirne.",
+      "tr": "II. Mehmed, 1444–1446 yıllarında Edirne merkezli sultandır.",
+      "ar": "محمد الثاني سلطان بين 1444 و1446، ومركزه أدرنة.",
+      "sq": "Mehmedi II qe sulltan nga 1444 deri në 1446, me qendër në Edreneja."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      }
+    ]
+  },
+  {
+    "id": "murad-ii-restored",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "ottoman-state",
+    "start": 1446,
+    "end": 1451,
+    "name": {
+      "en": "Murad II",
+      "tr": "II. Murad",
+      "ar": "مراد الثاني",
+      "sq": "Muradi II"
+    },
+    "capital": {
+      "en": "Edirne",
+      "tr": "Edirne",
+      "ar": "أدرنة",
+      "sq": "Edreneja"
+    },
+    "note": {
+      "en": "Murad II was sultan from 1446 to 1451, seated at Edirne.",
+      "tr": "II. Murad, 1446–1451 yıllarında Edirne merkezli sultandır.",
+      "ar": "مراد الثاني سلطان بين 1446 و1451، ومركزه أدرنة.",
+      "sq": "Muradi II qe sulltan nga 1446 deri në 1451, me qendër në Edreneja."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      }
+    ]
+  },
+  {
+    "id": "mehmed-ii",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "ottoman-state",
+    "start": 1451,
+    "end": 1481,
+    "name": {
+      "en": "Mehmed II",
+      "tr": "Fatih Sultan Mehmed",
+      "ar": "محمد الفاتح",
+      "sq": "Mehmedi II"
+    },
+    "capital": {
+      "en": "Istanbul",
+      "tr": "İstanbul",
+      "ar": "إسطنبول",
+      "sq": "Stambolli"
+    },
+    "note": {
+      "en": "Mehmed II was sultan from 1451 to 1481, seated at Istanbul.",
+      "tr": "Fatih Sultan Mehmed, 1451–1481 yıllarında İstanbul merkezli sultandır.",
+      "ar": "محمد الفاتح سلطان بين 1451 و1481، ومركزه إسطنبول.",
+      "sq": "Mehmedi II qe sulltan nga 1451 deri në 1481, me qendër në Stambolli."
+    },
+    "long": {
+      "en": "Mehmed II ruled from Edirne until he took Constantinople on 29 May 1453 and made it the capital, so for 1451 to 1453 the court was still at Edirne. His second reign began in 1451 after his father Murad II died.",
+      "tr": "II. Mehmed, 29 Mayıs 1453’te İstanbul’u alıp başkent yapana kadar Edirne’den yönetti; yani 1451–1453 arasında saray hâlâ Edirne’deydi. İkinci saltanatı, babası II. Murad’ın ölümüyle 1451’de başladı.",
+      "ar": "حكم محمد الثاني من أدرنة إلى أن فتح القسطنطينية في 29 أيار 1453 وجعلها عاصمة، فكان البلاط في أدرنة بين 1451 و1453. بدأ حكمه الثاني سنة 1451 بعد وفاة أبيه مراد الثاني.",
+      "sq": "Mehmedi II sundoi nga Edrenja deri sa pushtoi Kostandinopojën më 29 maj 1453 dhe e bëri kryeqytet, kështu që nga 1451 deri më 1453 oborri ishte ende në Edrene. Mbretërimi i tij i dytë nisi më 1451, pas vdekjes së të atit, Muradit II."
+    },
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      }
+    ]
+  },
+  {
+    "id": "bayezid-ii",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "ottoman-state",
+    "start": 1481,
+    "end": 1512,
+    "name": {
+      "en": "Bayezid II",
+      "tr": "II. Bayezid",
+      "ar": "بايزيد الثاني",
+      "sq": "Bajaziti II"
+    },
+    "capital": {
+      "en": "Istanbul",
+      "tr": "İstanbul",
+      "ar": "إسطنبول",
+      "sq": "Stambolli"
+    },
+    "note": {
+      "en": "Bayezid II was sultan from 1481 to 1512, seated at Istanbul.",
+      "tr": "II. Bayezid, 1481–1512 yıllarında İstanbul merkezli sultandır.",
+      "ar": "بايزيد الثاني سلطان بين 1481 و1512، ومركزه إسطنبول.",
+      "sq": "Bajaziti II qe sulltan nga 1481 deri në 1512, me qendër në Stambolli."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      }
+    ]
+  },
+  {
+    "id": "selim-i-sultan",
+    "line": "contemporary",
+    "role": "sultan",
+    "realm": "ottoman-state",
+    "start": 1512,
+    "end": 1516,
+    "name": {
+      "en": "Selim I",
+      "tr": "Yavuz Sultan Selim",
+      "ar": "سليم الأول",
+      "sq": "Selimi I"
+    },
+    "capital": {
+      "en": "Istanbul",
+      "tr": "İstanbul",
+      "ar": "إسطنبول",
+      "sq": "Stambolli"
+    },
+    "note": {
+      "en": "Selim I became sultan in 1512. After he took Cairo in 1517 he appears in the caliph line as well; see his next entry.",
+      "tr": "Yavuz Sultan Selim 1512’de padişah oldu. 1517’de Kahire’yi alınca halifeler çizgisinde de yer alır; bir sonraki kaydına bakın.",
+      "ar": "أصبح سليم الأول سلطاناً سنة 1512. وبعد فتحه القاهرة سنة 1517 يظهر في خط الخلفاء أيضاً؛ انظر قيده التالي.",
+      "sq": "Selimi I u bë sulltan më 1512. Pasi mori Kajron më 1517, ai shfaqet edhe në vijën e halifëve; shihni shënimin e tij të radhës."
+    },
+    "long": null,
+    "sources": [
+      {
+        "work": "TDV İslâm Ansiklopedisi",
+        "entry": "Osmanlılar"
+      }
+    ]
+  }
+]
