@@ -1,132 +1,80 @@
 # Prophets of the Quran
 
-An interactive atlas of the 25 prophets named in the Quran, in English, Albanian,
-Arabic (right-to-left) and Turkish.
+An interactive atlas of Islamic history. Follow a guided story from the first prophets to the end of the caliphate, find the 25 prophets named in the Quran on the map, and watch the caliphates, the Seljuks and the Ottomans rise and fall between 632 and 1924.
 
-- **Prophets view** – a territory and marker for each prophet, the verse that
-  names them, references, and animated routes for those who migrated (Ibrahim,
-  Lut, Musa, Yunus, Muhammad). Search by name in any language or in the familiar
-  English forms (`moses`, `jesus`), filter by region or by places the Quran itself
-  names, and step through the chronology with the arrow keys.
-- **Quiz** – three question types (tap the territory, which people, which
-  reference). Score and best streak are kept in the browser.
-- **Story** – a guided tour in eight chapters (the prophets, the Rightly-Guided
-  Caliphs, Umayyads, Abbasids, Seljuks, the Ottoman rise, peak and end). Each
-  step moves the map, pins the event and cites its source. First-time visitors
-  start here; `?mode=story&c=seljuk&s=2` links to a step, and the arrow keys
-  move between steps. Chapters live in `src/data/story/` and are built from
-  `scripts/story/` with `node scripts/seed-story.mjs`. At the end of each
-  chapter, **Test yourself** asks five questions built from that chapter
-  (the year of an event, which event happened in a year, which prophet was sent
-  to a people); the best score per chapter is kept in the browser.
-- **Events and sources** – in the History view, white dots mark events within
-  12 years of the chosen year (`src/data/events.json`, 39 events); click one for
-  its note and source. Where historians disagree (the 1517 caliphate, Osman's
-  line) a "What historians say" panel lists each position with its source.
-- **Offline** – the hosted web app installs as a PWA and its pages, data and
-  fonts work offline after the first visit. Map tiles need a connection. A new
-  version takes over once old tabs are closed.
-- **History view** – a play-able timeline from 632 to 1924 with historical
-  borders and a card for every caliph, plus the Great Seljuks (1040–1157), the
-  Seljuks of Rum (1077–1308) and the Ottoman state before the caliphate
-  (1299–1516) beside them. Sultans and beys are labelled as such, never as
-  caliphs. It loads on demand (about 2.4 MB, 220 kB compressed).
-- Shareable links: `?p=14` opens Musa, `?mode=caliphs&y=900` opens the year 900,
-  `lang=ar|sq|tr|en` sets the language.
+It works in English, Albanian, Arabic (right to left) and Turkish, on phones and computers, and it can be installed and used offline.
 
-## Run it
+[![Watch the one-minute tour](docs/04-history.jpg)](docs/demo.mp4)
 
-Requires Node 20.19 or newer.
+*Click the picture to watch the one-minute tour (MP4, no sound).*
 
-```powershell
-npm install
-npm run dev          # http://localhost:5173
-npm run check        # verify data, run tests, build
-```
+## What it does
 
-| Script                | What it does                                              |
-| --------------------- | --------------------------------------------------------- |
-| `npm run dev`         | Vite dev server with hot reload                           |
-| `npm run build`       | Production build into `dist/`                             |
-| `npm run build:single`| One self-contained `dist/index.html` (Streamlit, offline) |
-| `npm run verify`      | Validates `src/data` (all four languages, geometry, years)|
-| `npm test`            | Unit tests for search, quiz, geometry and translations    |
+| View | What you get |
+| --- | --- |
+| **Story** | Eight guided chapters, 55 short steps: the prophets, the Rightly-Guided Caliphs, the Umayyads, the Abbasids, the Seljuks, the rise of the Ottomans, their peak, and their decline. Each step moves the map to the place, pins the event and names its source. |
+| **Prophets** | A map of the 25 prophets named in the Quran: each one's territory, the verse that names them, references, and animated routes for those who travelled. Search, filter by region, or take a geography quiz. |
+| **History** | A timeline from 632 to 1924 with the borders of each state, a card for every caliph, dated events on the map, and a "What historians say" panel wherever the sources disagree. |
 
-## Deploy
+Every caliph, event and story step cites a source. Where the sources disagree, the card says so rather than choosing a side.
 
-- **Netlify** – `netlify.toml` is ready: it builds, serves `dist/` (with the
-  service worker and manifest, re-checked on every visit), and sets
-  security headers (including a Content-Security-Policy that allows only the
-  tile servers listed below) and long-lived caching for hashed assets.
-  If you add another map or tile host, add it to `img-src` and `connect-src`.
-- **Streamlit** – `npm run build:single`, then
-  `pip install -r requirements.txt` and `streamlit run streamlit_app.py`.
-- **Android (Capacitor)** – `npm run build`, then `npx cap add android` and
-  `npx cap sync` (the `android/` folder is generated and git-ignored).
+## How to use it
 
-## Project layout
+### Follow the story
 
-```
-src/App.jsx              state, URL sync, keyboard shortcuts
-src/components/          Controls, MapView (MapLibre), sheets, quiz, timeline
-src/data/prophets.json   the 25 prophets – edit here, then `npm run verify`
-src/data/caliphs.json    caliphs and phases (lazy-loaded with realm-frames.json)
-src/data/search.js       forgiving multilingual search
-src/data/quiz.js         question generator (prophets quiz)
-src/data/chapterQuiz.js  chapter quiz generator and saved best scores
-scripts/pwa-plugin.mjs   writes dist/sw.js; `node scripts/make-icons.mjs` redraws the icons
-src/data/i18n.js         interface strings (every key needs all four languages)
-scripts/                 data builders and the verifier
-tests/                   `node --test` suites
-```
+Open **Story**. Read the card, then press **Next** (or the right arrow key). The map flies to each place as you go. **Chapters** lists all eight, and **Open on the map** hands you the map to explore at that moment. First-time visitors start here.
 
-When you edit a prophet, the verse in `ayah` must come from the *first* entry in
-`refs`; that reference is also the answer to the quiz's reference question, so
-first references must be unique (`npm run verify` checks this).
+![A story step: the Battle of Kosovo, 1389](docs/01-story.jpg)
 
-## Historical accuracy
+At the end of each chapter, **Test yourself** asks five questions about what you just read. Your best score for each chapter is kept in your browser.
 
-- Caliph dates, seats and successions follow standard references (the main line
-  is checked for continuity from 632 to 1924 in `tests/chronology.test.mjs`).
-  The Fatimid, Córdoba and Almohad lines run beside it, with the Umayyad
-  Córdoba interregnum (1009–1027) left as a gap rather than invented. The
-  Ottoman interregnum after Ankara (1402–1413) is a gap too, explained on
-  Bayezid I's card.
-- Every border on the History map is a Cliopatria frame: polity outlines drawn
-  by hand for a new year every few years (274 frames, 632 to 1921). Where
-  Cliopatria draws no separate shape the map shows the seat only: 632 (before its
-  first Rashidun frame), the Abbasid caliph under Buyid and Seljuk control
-  (970–1201), the first Fatimid years (909–910), the last Almohad caliphs
-  (1260–1269), Rum from 1260 to 1308 (a Mongol protectorate since 1243, drawn as
-  Mongol land in the source), the Ottoman state at Söğüt in 1299–1304 (its first
-  frame is 1305) and the caliph in Istanbul (1922–1924). The source's coasts are
-  hand-drawn and coarse (Istanbul itself lies just off the Ottoman outline), and
-  it draws Egypt under Muhammad Ali as his own state, not as Ottoman.
-- `src/data/events.json` (built by `scripts/seed-events.mjs`) lists dated events;
-  every event, and every caliph, names a source. Citations marked TDV are
-  article titles in the TDV İslâm Ansiklopedisi and still need a reviewer to
-  confirm them.
-- Where the record is contested the card says so: the Ottoman claim to the
-  caliphate from 1517, the ceremonial Abbasid caliphs of Cairo, the Abbasids
-  under Buyid and Seljuk control after 945, and Hasan ibn Ali's months in 661.
-- Prophet locations are labelled as Quranic or traditional. Bios say when a
-  place comes from tradition or earlier scriptures rather than the Quran
-  (Ur, Harran and Hebron for Ibrahim; Bethlehem for Isa; Al-Ahqaf for Hud).
-- `scripts/seed-caliphs.mjs` generates `caliphs.json` and `phases.json`; edit
-  the generator, then run `node scripts/seed-caliphs.mjs` and `npm run check`.
+![A chapter quiz](docs/09-chapter-quiz.jpg)
 
-## Data, tiles and licences
+### Explore the prophets
 
-- **Borders** (`src/data/realm-frames.json`) come from
-  [Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria)
-  (Seshat Global History Databank), licensed **CC BY 4.0**; paper:
-  <https://doi.org/10.1038/s41597-025-04516-9>. Changes made: cut to the years
-  used, simplified (2 to 4.5 km) and rounded. The 177 MB source is not in the repo;
-  `scripts/extract-cliopatria.mjs` explains how to rebuild the frames. See
-  `src/data/CLIOPATRIA.txt`. The app no longer uses any GPL data.
-- **Base map** tiles and fonts: [OpenFreeMap](https://openfreemap.org) with
-  OpenStreetMap data. If those fail to load, a raster fallback from CARTO is used;
-  check CARTO's terms before using the fallback commercially.
-- **Prophet locations** are traditional or approximate; the app says so wherever
-  the Quran does not name the place. Review the religious content with a qualified
-  reader before publishing widely.
+Open **Prophets**. Tap a name in the strip along the bottom, tap a marker, or type in the search box (names work in any language, and familiar forms such as `moses` or `jesus` too). The side panel shows who they were sent to, the verse and its reference. Press **Follow the route** to watch a journey, or **Quranic places** to show only places the Quran itself names.
+
+![Musa, with his route across Sinai](docs/02-prophets.jpg)
+
+Press **Quiz** to be asked to tap a prophet's territory, name their people, or pick the right Quranic reference. Your score and best streak are kept in your browser.
+
+![The geography quiz](docs/03-quiz.jpg)
+
+### Travel through history
+
+Open **History**. Drag the year slider, or press **Play** to watch the borders change. Tap any ruler in the strip along the bottom to jump to their reign. The card on the left tells you who they were and where they ruled from.
+
+![The Ottoman realm in 1600](docs/04-history.jpg)
+
+White dots on the map are events near the chosen year, such as battles and conquests. Tap one for its note and source, or tap a button under "Events around this year".
+
+![Events around 1400: Kosovo and Ankara](docs/06-events.jpg)
+
+Where historians disagree, open **What historians say** on the card to see each position with its source. Ottoman claims to the caliphate from 1517 are the main example.
+
+![The 1517 caliphate transfer, with the historians' views](docs/05-historians.jpg)
+
+### Use your own language
+
+Switch between **EN**, **SQ**, **عربي** and **TR** at the top right. Arabic reads right to left, and the whole screen mirrors. The moon button changes the map between light and dark.
+
+![The prophets view in Arabic](docs/07-arabic.jpg)
+
+On a phone the cards sit along the bottom of the screen.
+
+<img src="docs/08-mobile.jpg" alt="The story on a phone" width="320">
+
+## Handy to know
+
+- **Keyboard:** the left and right arrows move through story steps, prophets, or years. In History, Space plays and pauses. Esc closes a card.
+- **Share a moment:** the address bar always matches what you are looking at, so copy it to share a prophet, a year or a story step.
+- **Offline:** after the first visit the pages, text and fonts work without a connection. Map tiles need one.
+- **Install it:** use your browser's "Install app" or "Add to Home screen" option.
+
+## Credits
+
+Borders come from [Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria) (Seshat Global History Databank, CC BY 4.0, [doi:10.1038/s41597-025-04516-9](https://doi.org/10.1038/s41597-025-04516-9)), simplified for this app. Map tiles are from [OpenFreeMap](https://openfreemap.org) and OpenStreetMap contributors. Historical citations point to the TDV İslâm Ansiklopedisi and other works named on each card.
+
+The borders are historical reconstructions, not a modern survey, and prophet locations are traditional or approximate wherever the Quran does not name a place.
+
+To run, build or extend the app, see [docs/DEVELOPING.md](docs/DEVELOPING.md).

@@ -507,6 +507,7 @@ export function MapView(props) {
     const map = mapRef.current
     if (!map) return
     let tries = 0
+    let waitingForIdle = false
     const attempt = () => {
       if (!mapRef.current) return
       map.resize()
@@ -514,6 +515,14 @@ export function MapView(props) {
         if (tries < 24) {
           tries += 1
           window.setTimeout(attempt, 100)
+        } else if (!waitingForIdle) {
+          // Slow connection or renderer: tiles are still loading, so try again
+          // once the map goes idle instead of dropping the move.
+          waitingForIdle = true
+          map.once('idle', () => {
+            waitingForIdle = false
+            attempt()
+          })
         }
         return
       }
@@ -624,6 +633,11 @@ export function MapView(props) {
     }
     placePopupRef.current = placePopup
     map.on('style.load', sync)
+    // Backstop for slow tile loads: the layers must still appear once the map
+    // goes idle, even after the short retry window in the effect below has ended.
+    map.on('idle', () => {
+      if (!map.getSource('phases')) sync()
+    })
     if (map.isStyleLoaded()) sync()
     map.on('error', (event) => {
       if (fallback.current) return
